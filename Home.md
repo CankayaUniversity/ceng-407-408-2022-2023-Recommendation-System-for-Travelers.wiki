@@ -1,10 +1,10 @@
 Welcome to the ceng-407-408-2022-2023-Recommendation-System-for-Travelers wiki!
 
-#Advisor:
+# Advisor:
 
 Prof. Dr.Ahmet Coşar
 
-#Team Members:
+# Team Members:
 
 Taha Koyutürk - 201811044
 
@@ -15,6 +15,6 @@ Pelin Su Gök - 202011405
 Ceren Eroğlu - 201811029
 
 Hüseyin Dikbasan - 201611014
-#Contents:
+# Contents:
 
 
