@@ -17,4 +17,4 @@ Ceren Eroğlu - 201811029
 Hüseyin Dikbasan - 201611014
 # Contents:
 
-Project Work Plan
+[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Project-Work-Plan)
