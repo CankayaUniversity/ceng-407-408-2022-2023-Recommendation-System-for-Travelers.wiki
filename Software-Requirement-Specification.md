@@ -1,7 +1,7 @@
-1.	Introduction
+1. 1.Introduction
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
-1.1	 Purpose
+2. 1.1	 Purpose
 The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail.
 
 
