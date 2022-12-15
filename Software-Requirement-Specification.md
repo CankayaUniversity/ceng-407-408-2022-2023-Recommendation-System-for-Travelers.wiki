@@ -1,16 +1,16 @@
-1. 1.Introduction
+# 1.Introduction
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
-2. 1.1	 Purpose
+## 1.1.Purpose
 The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail.
 
 
-1.2	 Scope of Project
+## 1.2 Scope of Project
 “Recommendation system for Travelers” is a GPS-Based mobile application that helps users to find and discover new historical places or natural areas based on the user's current GPS location and recommending places to go. There are other features such as the application drawing a route for the specified location and users can upload and share photos to the system. This information will form the basis for the recommended results displayed to the user. The administrator also uses this application to manage the system and limit inappropriate or prohibited posts by the social platform and delete users from the platform when necessary. In addition, if there is a malfunction in the application structure, the administrator can directly handle and manage the situation.
 System information is stored in a web-based data store. System information is stored in a web-based data store. The stored data is filtered and transferred to the user interface and used. In addition, the GPS of the device used by the user must be turned on for the user's instant location to be known by the system. While the GPS shows the instant location, the system suggests and shows the details of the nearby areas by taking the instant location data from the user according to the radius range determined by the user.
 
 
-1.3	 Glossary
+## 1.3 Glossary
 API –API stands for Application Programming Interface.
 Geolocation – the process or technique of identifying the geographical location of a person or device by means of digital information processed via the internet.
 User-A person who uses or operates something.
@@ -20,29 +20,29 @@ Android- A mobile operating system created by America; Google.
 Dart-Dart is an Open-Source, client-side programming language.
 
 
-1.4	 Overview of Document
+##1.4 Overview of Document
 The second part of the document describes the functionalities of the Recommendation System for Travelers. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
-2.	Overall Description
+# 2. Overall Description
 
 
-2.1	Product Perspective
+## 2.1 Product Perspective
 Recommendation System for Travelers project that has the purpose of recommending places to visit such as historical places, natural environments, etc. This section will give an overview of the system. The system is made to specify and organize the details to be done in the project. 
 
 
-2.1.1	Development Methodology
+### 2.1.1 Development Methodology
 For developing the project, we have planned to use the Waterfall software development methodology, as known as the Waterfall model. The waterfall model uses a logical progression of SDLC steps for a project, similar to the direction water flows over the edge of a cliff. The main advantages of the Waterfall Model can be summarized as follows; Simple planning and control possibilities. Using this solution, we planned to divide the project into equal parts in our group and to unite it after everyone did the task given in their field according to the determined requirements.
 
 
 
-2.2	User Characteristics
+## 2.2 User Characteristics
 There are two types of users that interact with the system: admin and user.
 
-2.2.1	Admin
+### 2.2.1 Admin
 •	Admin should know the system well and be able to intervene when necessary.
 •	Admin must know how to use a computer and phone.
 •	Admins must have internet access and have any mobile device to use the application.
 
-2.2.2	User
+### 2.2.2 User
 •	Users must have internet access and any mobile device to use the application.
 •	The user must activate GPS for giving the system to the current location.
 
@@ -53,24 +53,24 @@ There are two types of users that interact with the system: admin and user.
 
 
 
-3.	Requirements Specification
+# 3 Requirements Specification
 
-3.1	External Interface Requirements 
+## 3.1 External Interface Requirements 
 
 
-3.1.1. User Interface
+### 3.1.1 User Interface
 The user interface must be easy-to-use and clear, because the app's target users are general users, and for that reason, the possible errors should be minimized. In case of an error, error messages should be clear and understandable. The user interface should be designed in such a way that user can clearly show their current location on the map and the places they want to go or are recommended by the app. The target user of this app are people who are indecisive about where to see when traveling. 
 
 
-3.1.2. Hardware Interfaces 
+### 3.1.2 Hardware Interfaces 
 The project is a mobile-based application. The client-side application will be developed as an Android and IOS application. To use the application user must have an Android or IOS-based operating system device. Also, if the user wants to add a photo of the places they visited, a camera may be needed. There will also be a database to store the places that will be recommended to the users.
 
 
-3.1.3. Software Interfaces 
+### 3.1.3 Software Interfaces 
 To develop the application, Flutter is the main programming language for the app because the application will support Android and IOS. Also, Visual Studio Code will be used as IDE. To develop this application, Google’s own database Google API will be used. 
 
 
-3.1.4. Communications Interfaces 
+### 3.1.4 Communications Interfaces 
 There is an internet connection and enabled GPS service is required to run this software.
 
 
@@ -78,8 +78,8 @@ There is an internet connection and enabled GPS service is required to run this 
 
 
 
-3.2	 Functional Requirements
-3.2.1 Open Page
+## 3.2 Functional Requirements
+### 3.2.1 Open Page
 •	Register
 •	Login as User
 •	Login as Admin
@@ -107,7 +107,7 @@ Alternative Flow Description:
 
 
 
-3.2.2	Register Page
+### 3.2.2 Register Page
 •	Register
 •	Exit
 
@@ -132,7 +132,7 @@ Flow Description:
 
 
 
-3.2.3	Member Login Page
+### 3.2.3 Member Login Page
 •	Login
 •	Forgot My Password
 •	Exit
@@ -158,7 +158,7 @@ Flow Description:
 - The system sends a password change mail to the user’s e-mail.
 - The user can reset his password in line with the incoming mail.
 
-3.2.4	Admin Login
+### 3.2.4 Admin Login
 •	Login as Admin
 •	Exit
 Use Case Diagram:
@@ -187,7 +187,7 @@ Flow Description:
 
 
 
-3.2.5	Setting Profile
+### 3.2.5 Setting Profile
 •	Add Photo
 •	Add Nickname
 •	Add Social Media Link
@@ -211,7 +211,7 @@ Flow Description:
 Alternative Flow Description
 - If the user does not press on the “save” button the settings they have changed, the system will continue to use the user’s default settings.
 
-3.2.6	Recent Places 
+### 3.2.6 Recent Places 
 •	Showing Recent Places
 Use Case Diagram:
  
@@ -234,7 +234,7 @@ Flow Description:
 - If users want, they can stop sharing with the close “Share Recent Places” button in the profile settings section.
 Alternative Flow Description:
 - Users cannot see the last visited GPS feature and the internet connection on their phones is not turned on.
-3.2.7	Add Favorites To Visit
+### 3.2.7 Add Favorites To Visit
 •	Adding Places to Visit
 Use Case Diagram:
  
@@ -270,7 +270,7 @@ Alternative Flow Description:
 
 
 
-3.2.8	Showing Current Location
+### 3.2.8 Showing Current Location
 •	Current Location
 
 Use Case Diagram: 
@@ -301,7 +301,7 @@ Alternative Flow Description:
 
 
 
-3.2.9	Setting Radius Value
+### 3.2.9 Setting Radius Value
 •	Setting value
 
 Use Case Diagram:
@@ -334,7 +334,7 @@ Alternative Flow Description:
 
 
 
-3.2.10	GPS Services
+### 3.2.10 GPS Services
 •	Scanning Places
 Use Case Diagram:
  
@@ -361,7 +361,7 @@ Alternative Flow Description:
 
 
 
-3.2.11	Showing Recommended Places
+### 3.2.11 Showing Recommended Places
 •	Pick
 •	Unpick
 •	Places
@@ -391,7 +391,7 @@ Alternative Flow Description:
 - If the GPS service and internet connection on the user’s phone is not turned on, the system cannot recommend places to visit
 
 
-3.2.12	Creating Path
+### 3.2.12 Creating Path
 •	Creating path
 
 Use Case Diagram:
@@ -423,7 +423,7 @@ Alternative Flow Description:
 - If the user does not have an internet connection, the route of the place they want to go cannot be created.
 - If the GPS service is not turned on, it cannot see the location of the destination and the location of the user.
 
-3.2.13	Add Stop
+### 3.2.13 Add Stop
 •	Adding wanted stop location
 Use Case Diagram: 
  
@@ -450,7 +450,7 @@ Alternative Flow Description:
 - If the user has not created a path, s/he cannot add stops.
 
 	
-3.2.14	Commenting and Rating
+### 3.2.14 Commenting and Rating
 •	Comment & Rate
 •	Publish
 Use Case Diagram: 
@@ -477,7 +477,7 @@ Flow Description:
 Alternative Flow Description:
 -If the user has not visited that place before, they cannot make comments or give ratings.
 
-3.2.15	Deleting Comments and Ratings
+### 3.2.15 Deleting Comments and Ratings
 •	Delete Comment
 •	Delete Rating
 Use Case Diagram:
@@ -505,7 +505,7 @@ Alternative Flow Description:
 
 
 
-3.2.16	Add Place Photo
+### 3.2.16 Add Place Photo
 •	Add Place Photo
 
 Use Case Diagram:
@@ -537,7 +537,7 @@ Alternative Flow Description:
 -If the photo cannot be uploaded due to internet connection problems or the resolution of the photo an error message will appear on the screen.
 
 
-3.2.17	Delete Inappropriate Content
+### 3.2.17 Delete Inappropriate Content
 •	Deleting inappropriate content
 
 Use Case Diagram:
@@ -561,7 +561,7 @@ Flow Description:
 Alternative Flow Description:
 -If the user has already been blacklisted, the user’s account will be deleted.
 
-3.2.18	Adding to the Blacklist
+### 3.2.18 Adding to the Blacklist
 •	Add user to the Blacklist
 Use Case Diagram:
  
@@ -585,25 +585,25 @@ Alternative Flow Description:
 	
 
 
-3.3	Software System Attributes
+## 3.3 Software System Attributes
 
-3.3.1 Portability
+### 3.3.1 Portability
 The system will be a mobile application, it will be able to be used on all mobile devices.
-3.3.2 Usability
+### 3.3.2 Usability
 This application is user-friendly. 
-3.3.3 Reliability
+### 3.3.3 Reliability
 Reliability is one of the key attributes of the system. Back-ups will be made regularly so that restoration with minimal data loss is possible in the event of unforeseen events. The system will also be thoroughly tested by all team members to ensure reliability.
-3.3.4 Availability
+### 3.3.4 Availability
 This application will be available on Google Play Store and also AppStore.
-3.3.5 Security
+### 3.3.5 Security
 The system shall be designed with a level of security appropriate for the sensitivity of information enclosed in the database. More interaction is needed with client about the volatility of the information. The only requirements that could be implemented are encrypting the database and/or making the database password-protected, by user’s request.
 
-4.	References
+# 4 References
 
-5.	[1] Google Maps Platform | https://developers.google.com/maps/documentation
-6.	[2] Overview of GPS-Based Mobile Apps | https://www.cogniteq.com/blog/overview-gps-based-mobile-apps-types-features-technologies#:~:text=GPS%20technology%20in%20mobile%20app,Uber%2C%20Lyft%2C%20and%20Curb.
-7.	[3] SDLC Waterfall Model | https://www.projectmanager.com/guides/waterfall-methodology
-8.	[4] Flutter Documentation | https://docs.flutter.dev/
+	[1] Google Maps Platform | https://developers.google.com/maps/documentation
+	[2] Overview of GPS-Based Mobile Apps | https://www.cogniteq.com/blog/overview-gps-based-mobile-apps-types-features-technologies#:~:text=GPS%20technology%20in%20mobile%20app,Uber%2C%20Lyft%2C%20and%20Curb.
+	[3] SDLC Waterfall Model | https://www.projectmanager.com/guides/waterfall-methodology
+	[4] Flutter Documentation | https://docs.flutter.dev/
 
 
 
