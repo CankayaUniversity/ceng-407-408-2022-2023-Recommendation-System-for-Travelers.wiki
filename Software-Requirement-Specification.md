@@ -46,17 +46,9 @@ There are two types of users that interact with the system: admin and user.
 •	Users must have internet access and any mobile device to use the application.
 •	The user must activate GPS for giving the system to the current location.
 
-
-
-
-
-
-
-
 # 3 Requirements Specification
 
 ## 3.1 External Interface Requirements 
-
 
 ### 3.1.1 User Interface
 The user interface must be easy-to-use and clear, because the app's target users are general users, and for that reason, the possible errors should be minimized. In case of an error, error messages should be clear and understandable. The user interface should be designed in such a way that user can clearly show their current location on the map and the places they want to go or are recommended by the app. The target user of this app are people who are indecisive about where to see when traveling. 
@@ -69,14 +61,8 @@ The project is a mobile-based application. The client-side application will be d
 ### 3.1.3 Software Interfaces 
 To develop the application, Flutter is the main programming language for the app because the application will support Android and IOS. Also, Visual Studio Code will be used as IDE. To develop this application, Google’s own database Google API will be used. 
 
-
 ### 3.1.4 Communications Interfaces 
 There is an internet connection and enabled GPS service is required to run this software.
-
-
-
-
-
 
 ## 3.2 Functional Requirements
 ### 3.2.1 Open Page
@@ -129,8 +115,6 @@ Flow Description:
 - The system expects users to enter their “Username”, “Email” and “Password” correctly.
 - The system checks whether the users have this information in the database.
 - If there is an error, it is indicated on the screen. Re-enters user information.
-
-
 
 ### 3.2.3 Member Login Page
 •	Login
@@ -234,6 +218,7 @@ Flow Description:
 - If users want, they can stop sharing with the close “Share Recent Places” button in the profile settings section.
 Alternative Flow Description:
 - Users cannot see the last visited GPS feature and the internet connection on their phones is not turned on.
+
 ### 3.2.7 Add Favorites To Visit
 •	Adding Places to Visit
 Use Case Diagram:
@@ -258,16 +243,6 @@ Flow Description:
 - When the user clicks on the heart symbol, the system automatically creates a “My Favorites Places” folder in the user’s profile.
 Alternative Flow Description:
 - Users cannot see the last visited GPS feature and the internet connection on their phones is not turned on.
-
-
-
-
-
-
-
-
-
-
 
 
 ### 3.2.8 Showing Current Location
@@ -295,11 +270,6 @@ Flow Description:
 Alternative Flow Description:
 - If the user does not have an internet connection, they cannot see their location on the map.
 - If the GPS feature of the users is not turned on, they cannot see their location.
-
-
-
-
-
 
 ### 3.2.9 Setting Radius Value
 •	Setting value
@@ -329,11 +299,6 @@ Alternative Flow Description:
 -If there is no place to show within the selected radius, a warning message is shown to the user to select a wider radius.
 
 
-
-
-
-
-
 ### 3.2.10 GPS Services
 •	Scanning Places
 Use Case Diagram:
@@ -357,9 +322,6 @@ Flow Description:
 - After the user chooses the place to go, the system draws the shortest distance to be traveled and can see the nearby recommended places with the GPS services.
 Alternative Flow Description:
 - If the user’s GPS service is not turned on, the system cannot create a route to the destination and cannot scan for nearby places.
-
-
-
 
 ### 3.2.11 Showing Recommended Places
 •	Pick
