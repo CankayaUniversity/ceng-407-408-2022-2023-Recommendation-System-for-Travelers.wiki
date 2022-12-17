@@ -21,4 +21,4 @@ Hüseyin Dikbasan - 201611014
 
 [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Literature-Review)
 
-[Software Requirement Specification(SRS)] (https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Requirement-Specification)
+[Software Requirement Specification-SRS] (https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Requirement-Specification)
