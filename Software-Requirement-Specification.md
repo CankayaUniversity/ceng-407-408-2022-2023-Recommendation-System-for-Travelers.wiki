@@ -413,6 +413,7 @@ Alternative Flow Description:
 •	Creating path
 
 Use Case Diagram:
+
 ![createpath](https://user-images.githubusercontent.com/59308946/208319176-d8754d44-653e-4fa1-a066-4aadb80f1c0e.JPG)
 
 Use Case Name: Creating Path
@@ -447,7 +448,9 @@ Alternative Flow Description:
 ### 3.2.13 Add Stop
 •	Adding wanted stop location
 Use Case Diagram: 
+
  ![addstop](https://user-images.githubusercontent.com/59308946/208319220-42bb1414-098b-49e0-861a-412c283e1795.JPG)
+
 Use Case Name: Add Stop
 
 Use Case Number: UC-13
@@ -513,6 +516,7 @@ Alternative Flow Description:
 ### 3.2.15 Deleting Comments and Ratings
 •	Delete Comment
 •	Delete Rating
+
 Use Case Diagram:
  
 ![deletingcommentsrates](https://user-images.githubusercontent.com/59308946/208319253-3f21b9a0-f087-4824-a731-fed4f62c272f.JPG)
@@ -611,6 +615,7 @@ Alternative Flow Description:
 
 ### 3.2.18 Adding to the Blacklist
 •	Add user to the Blacklist
+
 Use Case Diagram:
  
 ![blacklist](https://user-images.githubusercontent.com/59308946/208319272-69582b1b-757b-40c4-b77c-b4317446aab0.JPG)
