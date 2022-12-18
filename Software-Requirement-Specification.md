@@ -66,9 +66,13 @@ There is an internet connection and enabled GPS service is required to run this 
 
 ## 3.2 Functional Requirements
 ### 3.2.1 Open Page
+
 •	Register
+
 •	Login as User
+
 •	Login as Admin
+
 •	Exit
 
 Use Case Diagram:
@@ -82,8 +86,9 @@ Use Case Number: UC-1
 Actors: User, Admin
 
 Overview:
+
 Users will use this use case to log in to the page.
-Related Use Cases: -
+
 Pre-Conditions:
 - An Internet connection is required to open the page.
 Post-Conditions:
@@ -98,7 +103,9 @@ Alternative Flow Description:
 
 
 ### 3.2.2 Register Page
+
 •	Register
+
 •	Exit
 
 Use Case Diagram:
@@ -112,8 +119,11 @@ Use Case Number: UC – 2
 Actors: User
 
 Overview:
+
 - In this use case, users register to the system.
+
 Related Use Cases: UC – 1
+
 Pre-Conditions:
 - Users must login to the register page.
 - Users should not be registered in the system before
@@ -125,12 +135,16 @@ Flow Description:
 - If there is an error, it is indicated on the screen. Re-enters user information.
 
 ### 3.2.3 Member Login Page
+
 •	Login
+
 •	Forgot My Password
+
 •	Exit
+
 Use Case Diagram: 
  
-![adminlogin](https://user-images.githubusercontent.com/59308946/208318823-d7965675-5b21-454a-906a-dafbd271b1db.JPG)
+![memberlogin](https://user-images.githubusercontent.com/59308946/208320135-e774ce53-15e1-4ab0-bd72-8a9b06497cd8.JPG)
 
 Use Case Name: Member Login Page
 
@@ -139,9 +153,11 @@ Use Case Number: UC – 3
 Actors: Users
 
 Overview:
+
 In this use case, users log into the system.
 
 Related Use Cases: UC – 1
+
 Pre-Conditions:
 - Users must enter user information correctly.
 Post-Conditions:
@@ -157,19 +173,23 @@ Flow Description:
 - The user can reset his password in line with the incoming mail.
 
 ### 3.2.4 Admin Login
+
 •	Login as Admin
+
 •	Exit
+
 Use Case Diagram:
 
 ![adminlogin](https://user-images.githubusercontent.com/59308946/208318840-7cfe7ded-dce0-4896-83af-d9fa1453e63e.JPG)
-Use Case Name: Admin Login
 
+Use Case Name: Admin Login
 
 Use Case Number: UC-4
 
 Actors: Admin, System
 
 Overview:
+
 In this use case, admins log into the system.
 
 Related Use Cases: UC-1
@@ -184,9 +204,13 @@ Flow Description:
 - If there is an error, it is indicated on the screen. Re-enters admin information.
 
 ### 3.2.5 Setting Profile
+
 •	Add Photo
+
 •	Add Nickname
+
 •	Add Social Media Link
+
 Use Case Diagram: 
  
 ![settingprofile](https://user-images.githubusercontent.com/59308946/208318853-49184e87-6aa6-4282-823c-3f05403689f4.JPG)
@@ -198,6 +222,7 @@ Use Case Number: UC-5
 Actors: Users
 
 Overview:
+
 In this use case, users are redirected to the “Settings Profile” page, where users can share their photos, add a nickname for themselves and share links to other social media platforms.
 
 Related Use Case: UC-1, UC-3
@@ -215,7 +240,9 @@ Alternative Flow Description
 - If the user does not press on the “save” button the settings they have changed, the system will continue to use the user’s default settings.
 
 ### 3.2.6 Recent Places 
+
 •	Showing Recent Places
+
 Use Case Diagram:
  
 ![recentplaces](https://user-images.githubusercontent.com/59308946/208318867-f56eb463-e357-4ff9-83aa-c59efbe13eb6.JPG)
@@ -227,6 +254,7 @@ Use Case Number: UC-6
 Actors: Users, System
 
 Overview:
+
 In this use case, users can see the recent places visited by other users or themselves.
 
 Related Use Cases: UC-1, UC-3
@@ -246,7 +274,9 @@ Alternative Flow Description:
 - Users cannot see the last visited GPS feature and the internet connection on their phones is not turned on.
 
 ### 3.2.7 Add Favorites To Visit
+
 •	Adding Places to Visit
+
 Use Case Diagram:
  
 ![addfavorites](https://user-images.githubusercontent.com/59308946/208318910-ac8eb99f-234a-4297-92a6-088e6d23b8d9.JPG)
@@ -258,6 +288,7 @@ Use Case Number: UC-7
 Actors: Users
 
 Overview:
+
 In this use case, users can create collages and share them on the “Add Favorites to Visit” page.
 
 Related Use Cases: UC-1, UC-3
@@ -277,6 +308,7 @@ Alternative Flow Description:
 
 
 ### 3.2.8 Showing Current Location
+
 •	Current Location
 
 Use Case Diagram: 
@@ -290,6 +322,7 @@ Use Case Number: UC-8
 Actors: Users, System
 
 Overview:
+
 In this use case, after logging into the application, users can find their location on the map on the main screen with the GPS feature on their phones.
 
 Related Use Cases: UC-1, UC-3
@@ -309,6 +342,7 @@ Alternative Flow Description:
 - If the GPS feature of the users is not turned on, they cannot see their location.
 
 ### 3.2.9 Setting Radius Value
+
 •	Setting value
 
 Use Case Diagram:
@@ -322,6 +356,7 @@ Use Case Number: UC-9
 Actors: Users, System
 
 Overview:
+
 In this use case, the user sets how many kilometers in diameter they want to see places around them.
 
 Related Use Cases: UC-1, UC-3, UC-8
@@ -342,11 +377,12 @@ Alternative Flow Description:
 
 
 ### 3.2.10 GPS Services
+
 •	Scanning Places
+
 Use Case Diagram:
  
 ![gpsserv](https://user-images.githubusercontent.com/59308946/208319887-05f6da74-367c-4690-8fac-3775ecb2deff.JPG)
-
 
 Use Case Name: GPS Services
 
@@ -355,6 +391,7 @@ Use Case Number: UC-10
 Actors: Admin, Users, System, Google Maps
 
 Overview:
+
 In this use case, after the user opens the application and logs in, the GPS service activation warning message appears on the screen of the system.
 
 Related Use Cases: UC-1, UC-3, UC-4, UC-6, UC-7, UC-8 
@@ -373,8 +410,11 @@ Alternative Flow Description:
 - If the user’s GPS service is not turned on, the system cannot create a route to the destination and cannot scan for nearby places.
 
 ### 3.2.11 Showing Recommended Places
+
 •	Pick
+
 •	Unpick
+
 •	Places
 
 Use Case Diagram:
@@ -388,6 +428,7 @@ Use Case Number: UC-11
 Actors: Users, System
 
 Overview:
+
 In this use case, the system recommends places to users according to the places they visit.
 
 Related Use Cases: UC-1, UC-3, UC-10, UC-9, UC-8, UC-6
@@ -410,6 +451,7 @@ Alternative Flow Description:
 
 
 ### 3.2.12 Creating Path
+
 •	Creating path
 
 Use Case Diagram:
@@ -423,6 +465,7 @@ Use Case Number: UC-12
 Actors: System
 
 Overview:
+
 In this use case, the system creates the route of the place where the user wants to go on the map used by the application in the shortest way.
 
 Related Use Cases: UC-1, UC-3, UC-6, UC-8, UC-9, UC-10
@@ -446,7 +489,9 @@ Alternative Flow Description:
 - If the GPS service is not turned on, it cannot see the location of the destination and the location of the user.
 
 ### 3.2.13 Add Stop
+
 •	Adding wanted stop location
+
 Use Case Diagram: 
 
  ![addstop](https://user-images.githubusercontent.com/59308946/208319220-42bb1414-098b-49e0-861a-412c283e1795.JPG)
@@ -458,6 +503,7 @@ Use Case Number: UC-13
 Actors: Users
 
 Overview:
+
 In this use case, the user can add stop points on the creating path s/he has created by pressing and holding the selected locations with the “Add stop point” button.
 
 Related Use Cases: UC-1, UC-3, UC-6, UC-8, UC-9, UC-10, UC-12
@@ -480,8 +526,11 @@ Alternative Flow Description:
 
 	
 ### 3.2.14 Commenting and Rating
+
 •	Comment & Rate
+
 •	Publish
+
 Use Case Diagram: 
  
 ![commentandratinmg](https://user-images.githubusercontent.com/59308946/208319242-78cc6c68-24ef-4544-9fb3-5e7264ec1b12.JPG)
@@ -493,6 +542,7 @@ Use Case Number: UC-14
 Actors: Users, System
 
 Overview:
+
 In this use case, users can comment and rate the places they go and publish these comments, and rate with other users.
 
 Related Use Cases: UC- 1, UC-3
@@ -514,7 +564,9 @@ Alternative Flow Description:
 -If the user has not visited that place before, they cannot make comments or give ratings.
 
 ### 3.2.15 Deleting Comments and Ratings
+
 •	Delete Comment
+
 •	Delete Rating
 
 Use Case Diagram:
@@ -528,6 +580,7 @@ Use Case Number: UC-15
 Actors: User, System
 
 Overview:
+
 In this use case, users can delete the comments they have made before or the ratings they have given.
 
 Related Use Cases: UC-1, UC-3, UC-14
@@ -548,6 +601,7 @@ Alternative Flow Description:
 - If the user's comment has been deleted by the admin, a message should be sent to the user stating this.
 
 ### 3.2.16 Add Place Photo
+
 •	Add Place Photo
 
 Use Case Diagram:
@@ -561,6 +615,7 @@ Use Case Number: UC-16
 Actors: User
 
 Overview:
+
 In this use case, the user adds a photo to the location they have visited.
 
 Related Use Cases: UC-1, UC-3, UC-6
@@ -583,6 +638,7 @@ Alternative Flow Description:
 
 
 ### 3.2.17 Delete Inappropriate Content
+
 •	Deleting inappropriate content
 
 Use Case Diagram:
@@ -596,6 +652,7 @@ Use Case Number: UC-17
 Actors: Admin
 
 Overview: 
+
 In this use case, the admin can delete inappropriate content that may disturb other users.
 
 Related Use Cases: UC-4
@@ -614,6 +671,7 @@ Alternative Flow Description:
 -If the user has already been blacklisted, the user’s account will be deleted.
 
 ### 3.2.18 Adding to the Blacklist
+
 •	Add user to the Blacklist
 
 Use Case Diagram:
@@ -626,7 +684,8 @@ Use Case Number: UC-18
 
 Actors: Admin, System
 
-Overview: In this case, Admin can delete users if user makes an inappropriate action on the system.
+Overview:
+In this case, Admin can delete users if user makes an inappropriate action on the system.
 
 Related Use Cases: UC-4, UC-17
 
