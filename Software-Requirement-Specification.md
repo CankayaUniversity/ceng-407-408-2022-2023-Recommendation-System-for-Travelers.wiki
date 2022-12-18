@@ -101,6 +101,8 @@ Alternative Flow Description:
 
 Use Case Diagram:
  
+![register](https://user-images.githubusercontent.com/59308946/208318811-597a7abf-a8db-4682-8bc4-b6613547956b.JPG)
+
 Use Case Name: Register Page
 
 Use Case Number: UC – 2
@@ -124,8 +126,12 @@ Flow Description:
 •	Exit
 Use Case Diagram: 
  
+![adminlogin](https://user-images.githubusercontent.com/59308946/208318823-d7965675-5b21-454a-906a-dafbd271b1db.JPG)
+
 Use Case Name: Member Login Page
+
 Use Case Number: UC – 3
+
 Actors: Users
 Overview:
 In this use case, users log into the system.
@@ -149,7 +155,7 @@ Flow Description:
 •	Exit
 Use Case Diagram:
 
- 
+![adminlogin](https://user-images.githubusercontent.com/59308946/208318840-7cfe7ded-dce0-4896-83af-d9fa1453e63e.JPG)
 Use Case Name: Admin Login
 
 
@@ -167,19 +173,16 @@ Flow Description:
 - Admin enters “Username” and “Password” correctly.
 - If there is an error, it is indicated on the screen. Re-enters admin information.
 
-
-
-
-
-
-
 ### 3.2.5 Setting Profile
 •	Add Photo
 •	Add Nickname
 •	Add Social Media Link
 Use Case Diagram: 
  
+![settingprofile](https://user-images.githubusercontent.com/59308946/208318853-49184e87-6aa6-4282-823c-3f05403689f4.JPG)
+
 Use Case Name: Setting Profile
+
 Use Case Number: UC-5
 Actors: Users
 Overview:
@@ -201,7 +204,10 @@ Alternative Flow Description
 •	Showing Recent Places
 Use Case Diagram:
  
+![recentplaces](https://user-images.githubusercontent.com/59308946/208318867-f56eb463-e357-4ff9-83aa-c59efbe13eb6.JPG)
+
 Use Case Name: Recent Places
+
 Use Case Number: UC-6
 Actors: Users, System
 Overview:
@@ -225,7 +231,6 @@ Alternative Flow Description:
 •	Adding Places to Visit
 Use Case Diagram:
  
-
 Use Case Name: Add Favorites To Visit
 
 Use Case Number: UC-7
