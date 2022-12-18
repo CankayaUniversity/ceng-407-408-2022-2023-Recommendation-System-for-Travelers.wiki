@@ -231,6 +231,8 @@ Alternative Flow Description:
 •	Adding Places to Visit
 Use Case Diagram:
  
+![addfavorites](https://user-images.githubusercontent.com/59308946/208318910-ac8eb99f-234a-4297-92a6-088e6d23b8d9.JPG)
+
 Use Case Name: Add Favorites To Visit
 
 Use Case Number: UC-7
