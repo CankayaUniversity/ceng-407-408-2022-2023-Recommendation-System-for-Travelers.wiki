@@ -259,8 +259,10 @@ Alternative Flow Description:
 
 Use Case Diagram: 
  
+![showcurrent](https://user-images.githubusercontent.com/59308946/208318978-8b9823fb-c933-4964-81c0-582efc85ceb5.JPG)
 
 Use Case Name: Showing Current Location
+
 Use Case Number: UC-8
 Actors: Users, System
 Overview:
@@ -285,6 +287,8 @@ Alternative Flow Description:
 
 Use Case Diagram:
  
+![settingprofile](https://user-images.githubusercontent.com/59308946/208318980-71a3d0c9-ba4b-46ba-af9e-fb7682e3c1eb.JPG)
+
 Use Case Name: Setting Radius Value
 
 
@@ -312,8 +316,10 @@ Alternative Flow Description:
 •	Scanning Places
 Use Case Diagram:
  
+![gpsserv](https://user-images.githubusercontent.com/59308946/208319131-e0830836-9f24-427c-9190-6307a6a264ed.JPG)
 
 Use Case Name: GPS Services
+
 Use Case Number: UC-10
 Actors: Admin, Users, System, Google Maps
 Overview:
@@ -339,7 +345,10 @@ Alternative Flow Description:
 
 Use Case Diagram:
  
+![showingrec](https://user-images.githubusercontent.com/59308946/208319160-39aec03e-0ba8-433b-bc66-c78e17a2bc2d.JPG)
+
 Use Case Name: Showing Recommended Places
+
 Use Case Number: UC-11
 Actors: Users, System
 Overview:
@@ -366,10 +375,9 @@ Alternative Flow Description:
 •	Creating path
 
 Use Case Diagram:
+![createpath](https://user-images.githubusercontent.com/59308946/208319176-d8754d44-653e-4fa1-a066-4aadb80f1c0e.JPG)
 
- 
 Use Case Name: Creating Path
-
 
 Use Case Number: UC-12
 Actors: System
@@ -397,8 +405,9 @@ Alternative Flow Description:
 ### 3.2.13 Add Stop
 •	Adding wanted stop location
 Use Case Diagram: 
- 
+ ![addstop](https://user-images.githubusercontent.com/59308946/208319220-42bb1414-098b-49e0-861a-412c283e1795.JPG)
 Use Case Name: Add Stop
+
 Use Case Number: UC-13
 Actors: Users
 Overview:
@@ -426,7 +435,10 @@ Alternative Flow Description:
 •	Publish
 Use Case Diagram: 
  
+![commentandratinmg](https://user-images.githubusercontent.com/59308946/208319242-78cc6c68-24ef-4544-9fb3-5e7264ec1b12.JPG)
+
 Use Case Name: Commenting and Rating
+
 Use Case Number: UC-14
 Actors: Users, System
 Overview:
@@ -453,7 +465,10 @@ Alternative Flow Description:
 •	Delete Rating
 Use Case Diagram:
  
+![deletingcommentsrates](https://user-images.githubusercontent.com/59308946/208319253-3f21b9a0-f087-4824-a731-fed4f62c272f.JPG)
+
 Use Case Name: Deleting Comments and Ratings
+
 Use Case Number: UC-15
 Actors: User, System
 Overview:
@@ -474,14 +489,12 @@ Flow Description:
 Alternative Flow Description:
 - If the user's comment has been deleted by the admin, a message should be sent to the user stating this.
 
-
-
 ### 3.2.16 Add Place Photo
 •	Add Place Photo
 
 Use Case Diagram:
  
-
+![addplacesphotos](https://user-images.githubusercontent.com/59308946/208319263-f8792074-10ba-4046-aefa-b3463f4cd936.JPG)
 
 Use Case Name: Add Place Photo
 
@@ -513,7 +526,10 @@ Alternative Flow Description:
 
 Use Case Diagram:
  
+![deleteinapprop](https://user-images.githubusercontent.com/59308946/208319266-f9b4151b-b5da-4bdb-8514-fb60685b90e6.JPG)
+
 Use Case Name: Delete Inappropriate Content
+
 Use Case Number: UC-17
 Actors: Admin
 Overview: 
@@ -536,7 +552,10 @@ Alternative Flow Description:
 •	Add user to the Blacklist
 Use Case Diagram:
  
+![blacklist](https://user-images.githubusercontent.com/59308946/208319272-69582b1b-757b-40c4-b77c-b4317446aab0.JPG)
+
 Use Case Name: Adding to the Blacklist
+
 Use Case Number: UC-18
 Actors: Admin, System
 Overview: In this case, Admin can delete users if user makes an inappropriate action on the system.
