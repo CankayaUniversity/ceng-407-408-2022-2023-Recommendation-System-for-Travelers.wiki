@@ -140,6 +140,7 @@ Actors: Users
 
 Overview:
 In this use case, users log into the system.
+
 Related Use Cases: UC – 1
 Pre-Conditions:
 - Users must enter user information correctly.
@@ -170,7 +171,9 @@ Actors: Admin, System
 
 Overview:
 In this use case, admins log into the system.
+
 Related Use Cases: UC-1
+
 Pre-Conditions:
 - Admins must have an internet connection.
 Post-Conditions:
@@ -196,7 +199,9 @@ Actors: Users
 
 Overview:
 In this use case, users are redirected to the “Settings Profile” page, where users can share their photos, add a nickname for themselves and share links to other social media platforms.
+
 Related Use Case: UC-1, UC-3
+
 Pre-Conditions:
 - Users must be registered in the system.
 Post-Conditions:
@@ -223,7 +228,9 @@ Actors: Users, System
 
 Overview:
 In this use case, users can see the recent places visited by other users or themselves.
+
 Related Use Cases: UC-1, UC-3
+
 Pre-Conditions:
 - Users must be registered in the system.
 - Users must have an internet connection.
@@ -252,7 +259,9 @@ Actors: Users
 
 Overview:
 In this use case, users can create collages and share them on the “Add Favorites to Visit” page.
+
 Related Use Cases: UC-1, UC-3
+
 Pre-Conditions:
 - Users must be registered in the system.
 - Users must have an internet connection.
@@ -282,7 +291,9 @@ Actors: Users, System
 
 Overview:
 In this use case, after logging into the application, users can find their location on the map on the main screen with the GPS feature on their phones.
+
 Related Use Cases: UC-1, UC-3
+
 Pre-Conditions:
 - Users must be registered in the system.
 - Users must have an internet connection.
@@ -312,7 +323,9 @@ Actors: Users, System
 
 Overview:
 In this use case, the user sets how many kilometers in diameter they want to see places around them.
+
 Related Use Cases: UC-1, UC-3, UC-8
+
 Pre-Conditions:
 - Users must be registered in the system.
 - Users must have an internet connection.
@@ -343,7 +356,9 @@ Actors: Admin, Users, System, Google Maps
 
 Overview:
 In this use case, after the user opens the application and logs in, the GPS service activation warning message appears on the screen of the system.
+
 Related Use Cases: UC-1, UC-3, UC-4, UC-6, UC-7, UC-8 
+
 Pre-Conditions:
 - Users must be registered in the system.
 - Users must have an internet connection.
@@ -374,7 +389,9 @@ Actors: Users, System
 
 Overview:
 In this use case, the system recommends places to users according to the places they visit.
+
 Related Use Cases: UC-1, UC-3, UC-10, UC-9, UC-8, UC-6
+
 Pre-Conditions:
 - Users must be registered in the system
 - Users must have an internet connection.
@@ -406,7 +423,9 @@ Actors: System
 
 Overview:
 In this use case, the system creates the route of the place where the user wants to go on the map used by the application in the shortest way.
+
 Related Use Cases: UC-1, UC-3, UC-6, UC-8, UC-9, UC-10
+
 Pre-Conditions:
 - Users must be registered in the system
 - Users must have an internet connection.
@@ -437,7 +456,9 @@ Actors: Users
 
 Overview:
 In this use case, the user can add stop points on the creating path s/he has created by pressing and holding the selected locations with the “Add stop point” button.
+
 Related Use Cases: UC-1, UC-3, UC-6, UC-8, UC-9, UC-10, UC-12
+
 Pre-Conditions:
 - Users must be registered in the system
 - Users must have an internet connection.
@@ -470,7 +491,9 @@ Actors: Users, System
 
 Overview:
 In this use case, users can comment and rate the places they go and publish these comments, and rate with other users.
+
 Related Use Cases: UC- 1, UC-3
+
 Pre-Conditions:
 - Users must be registered in the system
 - Users must have an internet connection.
@@ -502,7 +525,9 @@ Actors: User, System
 
 Overview:
 In this use case, users can delete the comments they have made before or the ratings they have given.
+
 Related Use Cases: UC-1, UC-3, UC-14
+
 Pre-Conditions:
 -The user must be registered in the system.
 -User must have an internet connection
@@ -533,6 +558,7 @@ Actors: User
 
 Overview:
 In this use case, the user adds a photo to the location they have visited.
+
 Related Use Cases: UC-1, UC-3, UC-6
 
 Pre-Conditions:
@@ -567,7 +593,9 @@ Actors: Admin
 
 Overview: 
 In this use case, the admin can delete inappropriate content that may disturb other users.
+
 Related Use Cases: UC-4
+
 Pre-Conditions:
 -Admin must be logged into the system.
 -Admin must have an internet connection.
