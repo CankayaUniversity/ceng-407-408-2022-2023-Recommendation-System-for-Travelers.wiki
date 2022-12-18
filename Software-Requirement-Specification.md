@@ -78,7 +78,9 @@ Use Case Diagram:
 Use Case Name: Open Page
 
 Use Case Number: UC-1
+
 Actors: User, Admin
+
 Overview:
 Users will use this use case to log in to the page.
 Related Use Cases: -
@@ -106,7 +108,9 @@ Use Case Diagram:
 Use Case Name: Register Page
 
 Use Case Number: UC – 2
+
 Actors: User
+
 Overview:
 - In this use case, users register to the system.
 Related Use Cases: UC – 1
@@ -133,6 +137,7 @@ Use Case Name: Member Login Page
 Use Case Number: UC – 3
 
 Actors: Users
+
 Overview:
 In this use case, users log into the system.
 Related Use Cases: UC – 1
@@ -160,7 +165,9 @@ Use Case Name: Admin Login
 
 
 Use Case Number: UC-4
+
 Actors: Admin, System
+
 Overview:
 In this use case, admins log into the system.
 Related Use Cases: UC-1
@@ -184,7 +191,9 @@ Use Case Diagram:
 Use Case Name: Setting Profile
 
 Use Case Number: UC-5
+
 Actors: Users
+
 Overview:
 In this use case, users are redirected to the “Settings Profile” page, where users can share their photos, add a nickname for themselves and share links to other social media platforms.
 Related Use Case: UC-1, UC-3
@@ -209,7 +218,9 @@ Use Case Diagram:
 Use Case Name: Recent Places
 
 Use Case Number: UC-6
+
 Actors: Users, System
+
 Overview:
 In this use case, users can see the recent places visited by other users or themselves.
 Related Use Cases: UC-1, UC-3
@@ -236,7 +247,9 @@ Use Case Diagram:
 Use Case Name: Add Favorites To Visit
 
 Use Case Number: UC-7
+
 Actors: Users
+
 Overview:
 In this use case, users can create collages and share them on the “Add Favorites to Visit” page.
 Related Use Cases: UC-1, UC-3
@@ -264,7 +277,9 @@ Use Case Diagram:
 Use Case Name: Showing Current Location
 
 Use Case Number: UC-8
+
 Actors: Users, System
+
 Overview:
 In this use case, after logging into the application, users can find their location on the map on the main screen with the GPS feature on their phones.
 Related Use Cases: UC-1, UC-3
@@ -292,7 +307,9 @@ Use Case Diagram:
 Use Case Name: Setting Radius Value
 
 Use Case Number: UC-9
+
 Actors: Users, System
+
 Overview:
 In this use case, the user sets how many kilometers in diameter they want to see places around them.
 Related Use Cases: UC-1, UC-3, UC-8
@@ -315,12 +332,15 @@ Alternative Flow Description:
 •	Scanning Places
 Use Case Diagram:
  
-![gpsserv](https://user-images.githubusercontent.com/59308946/208319131-e0830836-9f24-427c-9190-6307a6a264ed.JPG)
+![gpsserv](https://user-images.githubusercontent.com/59308946/208319887-05f6da74-367c-4690-8fac-3775ecb2deff.JPG)
+
 
 Use Case Name: GPS Services
 
 Use Case Number: UC-10
+
 Actors: Admin, Users, System, Google Maps
+
 Overview:
 In this use case, after the user opens the application and logs in, the GPS service activation warning message appears on the screen of the system.
 Related Use Cases: UC-1, UC-3, UC-4, UC-6, UC-7, UC-8 
@@ -349,7 +369,9 @@ Use Case Diagram:
 Use Case Name: Showing Recommended Places
 
 Use Case Number: UC-11
+
 Actors: Users, System
+
 Overview:
 In this use case, the system recommends places to users according to the places they visit.
 Related Use Cases: UC-1, UC-3, UC-10, UC-9, UC-8, UC-6
@@ -379,7 +401,9 @@ Use Case Diagram:
 Use Case Name: Creating Path
 
 Use Case Number: UC-12
+
 Actors: System
+
 Overview:
 In this use case, the system creates the route of the place where the user wants to go on the map used by the application in the shortest way.
 Related Use Cases: UC-1, UC-3, UC-6, UC-8, UC-9, UC-10
@@ -408,7 +432,9 @@ Use Case Diagram:
 Use Case Name: Add Stop
 
 Use Case Number: UC-13
+
 Actors: Users
+
 Overview:
 In this use case, the user can add stop points on the creating path s/he has created by pressing and holding the selected locations with the “Add stop point” button.
 Related Use Cases: UC-1, UC-3, UC-6, UC-8, UC-9, UC-10, UC-12
@@ -439,7 +465,9 @@ Use Case Diagram:
 Use Case Name: Commenting and Rating
 
 Use Case Number: UC-14
+
 Actors: Users, System
+
 Overview:
 In this use case, users can comment and rate the places they go and publish these comments, and rate with other users.
 Related Use Cases: UC- 1, UC-3
@@ -469,7 +497,9 @@ Use Case Diagram:
 Use Case Name: Deleting Comments and Ratings
 
 Use Case Number: UC-15
+
 Actors: User, System
+
 Overview:
 In this use case, users can delete the comments they have made before or the ratings they have given.
 Related Use Cases: UC-1, UC-3, UC-14
@@ -498,7 +528,9 @@ Use Case Diagram:
 Use Case Name: Add Place Photo
 
 Use Case Number: UC-16
+
 Actors: User
+
 Overview:
 In this use case, the user adds a photo to the location they have visited.
 Related Use Cases: UC-1, UC-3, UC-6
@@ -530,7 +562,9 @@ Use Case Diagram:
 Use Case Name: Delete Inappropriate Content
 
 Use Case Number: UC-17
+
 Actors: Admin
+
 Overview: 
 In this use case, the admin can delete inappropriate content that may disturb other users.
 Related Use Cases: UC-4
@@ -556,9 +590,13 @@ Use Case Diagram:
 Use Case Name: Adding to the Blacklist
 
 Use Case Number: UC-18
+
 Actors: Admin, System
+
 Overview: In this case, Admin can delete users if user makes an inappropriate action on the system.
+
 Related Use Cases: UC-4, UC-17
+
 Pre-Conditions:
 -Admin must be logged into the system.
 -Admin must have an internet connection.
