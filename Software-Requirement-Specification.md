@@ -21,7 +21,7 @@ Dart-Dart is an Open-Source, client-side programming language.
 
 
 ##1.4 Overview of Document
-The second part of the document describes the functionalities of the Recommendation System for Travelers. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
+The second part of the document describes the functionalities of the Recommendation System for Travelers. Informal requirements are described, and it is a context for technical requirement specification in the Requirement Specification chapter.
 # 2. Overall Description
 
 
@@ -366,7 +366,7 @@ Pre-Conditions:
 - Users must have an internet connection.
 - Users must have the GPS turned on, on their phones.
 Post-Conditions: 
-- When the user clicks on the “Set Radius Value” button on the map, they enter the desired value and the surrounding places are shown according to the entered value.
+- When the user clicks on the “Set Radius Value” button on the map, they enter the desired value, and the surrounding places are shown according to the entered value.
 Flow Description:
 - After the user logs into the application, the map appears on the main screen.
 -The user's current location is shown on the map.
@@ -662,7 +662,7 @@ Pre-Conditions:
 -Admin must have an internet connection.
 -When the admin clicks on the "Delete Comment" or "Delete Photo" button, the chosen content will be deleted.
 Post-Conditions:
-- If the admin clicks the button, the selected comment or photo will be deleted and the user will be added to the blacklist.
+- If the admin clicks the button, the selected comment or photo will be deleted, and the user will be added to the blacklist.
 Flow Description:
 -Admin clicks "Delete Comment/Photo"
 -The selected comment or photo will be deleted from the system.
@@ -692,7 +692,7 @@ Related Use Cases: UC-4, UC-17
 Pre-Conditions:
 -Admin must be logged into the system.
 -Admin must have an internet connection.
--The admin must have previously deleted the user's inappropriate content or the user must have been reported to the admin.
+-The admin must have previously deleted the user's inappropriate content, or the user must have been reported to the admin.
 Post-Conditions:
 - If the admin clicks the "Blacklist User" button, the user's account will be suspended.
 Flow Description:
