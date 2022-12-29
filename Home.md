@@ -25,4 +25,4 @@ Hüseyin Dikbasan - 201611014
 
 [Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
 
-[Software Design Documentation - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/sdd)
+[Software Design Documentation - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Design-Documentation---SDD)
