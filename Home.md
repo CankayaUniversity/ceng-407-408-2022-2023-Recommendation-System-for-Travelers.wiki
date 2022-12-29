@@ -2,7 +2,7 @@ Welcome to the CENG-407-408-2022-2023-Recommendation-System-for-Travelers wiki!
 
 # Advisor:
 
-Prof. Dr.Ahmet Coşar
+Prof. Dr. Ahmet Coşar
 
 # Team Members:
 
