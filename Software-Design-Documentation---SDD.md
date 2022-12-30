@@ -202,59 +202,65 @@ Functions:
 
 ### 2.3.1 Register Page
 
-![RegisterPage](https://user-images.githubusercontent.com/59308946/210108768-9cb81d57-ca50-4b0a-9ba2-c37cb37f94e7.JPG)
+![RegisterPage](https://user-images.githubusercontent.com/59308946/210111279-7d503e15-5dca-4cc7-87f1-15c9b91da328.JPG)
+
 
 ### 2.3.2 Login Page
 
-![LoginPage](https://user-images.githubusercontent.com/59308946/210108824-3e32b58c-21a8-4c07-a19a-2086a8cd128d.JPG)
+![LoginPage](https://user-images.githubusercontent.com/59308946/210111278-8689ccd7-70c8-47e8-90ba-98316d30637b.JPG)
+
 
 ## 2.4 Activity Diagram
 
 ### 2.4.1 Admin 
 
-![Admin](https://user-images.githubusercontent.com/59308946/210109210-f3bf2bdd-057a-4c2d-a2b5-7b710029bc04.jpeg)
+![Admin](https://user-images.githubusercontent.com/59308946/210111341-db5e7870-fa07-4ea7-9edb-bcebfa58e7aa.jpg)
+
 
 ### 2.4.2 Profile
 
-![Profile](https://user-images.githubusercontent.com/59308946/210109211-02e3b417-209c-4e75-9a73-151d506f2058.jpeg)
+![Profile (1)](https://user-images.githubusercontent.com/59308946/210111348-4a5a84b3-2ef1-43d2-b9ca-3cec0fbba85f.jpg)
+
 
 ### 2.4.3 Visit Place
 
-![Visit Place](https://user-images.githubusercontent.com/59308946/210109219-ccae4735-3767-4d87-bca6-313e2631906e.jpeg)
+![Visit Place](https://user-images.githubusercontent.com/59308946/210111354-9353e093-6953-47ac-8ed9-f779bd3d2fb0.jpg)
+
 
 # 3 User Interface Design
 
 ## 3.1 Open Page 
 
-![enterpage](https://user-images.githubusercontent.com/59308946/210110566-d05894e0-2fe6-421d-bc51-6dacb8f665d8.jpeg)
+![enterpage](https://user-images.githubusercontent.com/59308946/210110907-9735b42e-432c-4052-b2b7-a33700b2af6b.jpg)
 
 ## 3.2 Register Page
 
-![register](https://user-images.githubusercontent.com/59308946/210110591-b3fa9e5d-3a2c-462e-8a96-b5dcc1841ee5.jpeg)
+![register](https://user-images.githubusercontent.com/59308946/210111029-5f67881c-f716-428a-82a7-f0685c15c6d6.jpg)
 
 ## 3.3 Login Page
 
-![login](https://user-images.githubusercontent.com/59308946/210110605-0bb6ae08-92dc-4913-8618-dcfefc9995f2.jpeg)
+![login](https://user-images.githubusercontent.com/59308946/210111039-32cbfe5c-d893-4730-85be-1ae7bd502de2.jpg)
 
 ## 3.4 Main Page Top
 
-![MainPageTop](https://user-images.githubusercontent.com/59308946/210110630-7b582c89-ef83-4e99-a759-e816a772c5c1.jpeg)
+![MainPageTop](https://user-images.githubusercontent.com/59308946/210111050-fd4b546b-f36f-4148-bf8b-4e8ee402cb19.jpg)
 
 ## 3.5 Main Page Down
 
-![MainPageDown](https://user-images.githubusercontent.com/59308946/210110627-f9e7c2eb-a5b4-4657-9f3d-3401b1264d60.jpeg)
+![MainPageDown](https://user-images.githubusercontent.com/59308946/210111065-e2a802a5-126a-4000-aeb8-4d6f8bcea193.jpg)
 
 ## 3.6 Message
 
-![Messages](https://user-images.githubusercontent.com/59308946/210110644-7f9157fd-42fa-4ef7-ac62-e053ad6c2855.jpeg)
+![Messages](https://user-images.githubusercontent.com/59308946/210111079-8aec5a3d-fac1-423c-9772-c99ca737e808.jpg)
 
 ## 3.7 Profile
 
-![Profile](https://user-images.githubusercontent.com/59308946/210110659-9e489944-b759-4348-82c0-3eabe3bcb6f9.jpeg)
+![Profile](https://user-images.githubusercontent.com/59308946/210111081-da306c1f-0cc9-4515-9dfa-e83516dd5c6d.jpg)
 
 ## 3.8 Settings
 
-![Settings](https://user-images.githubusercontent.com/59308946/210110685-112a4fb9-38c6-4985-a1c3-1b11e1161860.jpeg)
+![Settings](https://user-images.githubusercontent.com/59308946/210111090-937e7685-3140-47b0-ab85-753157fe1571.jpg)
+
 
 
 # 4 Constraints
