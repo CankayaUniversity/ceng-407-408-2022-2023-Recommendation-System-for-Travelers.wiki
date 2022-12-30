@@ -1,6 +1,6 @@
 # 1.Introduction
 
-   A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
+A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
 
 ## 1.1. Purpose
@@ -14,23 +14,23 @@
 
 ## 1.3. Definitions and Acronyms. Abbreviations
 
-SDD:   Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
+•	SDD:   Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
 
-UML:  UML (Unified Modeling Language) is an emerging language for modeling business systems. Although it is generally used in the software industry, it is used by those who want to explain business systems, a process, or any job with graphics.
+•	UML:  UML (Unified Modeling Language) is an emerging language for modeling business systems. Although it is generally used in the software industry, it is used by those who want to explain business systems, a process, or any job with graphics.
 
-DFD:   Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
+•	DFD:   Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
 
-User:   Any user character that is yet to register to the system.
+•	User:   Any user character that is yet to register to the system.
 
-Admin: The user character that supervised the system and a registered administration user.
+•	Admin: The user character that supervised the system and a registered administration user.
 
-Anonymous:  A user who can use the system in a limited way without being a member of the system.
+•	Anonymous:  A user who can use the system in a limited way without being a member of the system.
 
-Database:  The database where the registered users of the system are stored with their personal information.
+•	Database:  The database where the registered users of the system are stored with their personal information.
 
-Class Diagram:  A modeling language that is used in the software development process.
+•	Class Diagram:  A modeling language that is used in the software development process.
 
-GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.
+•	GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.
 
 ## 1.4. References
 
@@ -45,19 +45,19 @@ GPS: The Global Positioning System is a satellite-based radio navigation system 
 The entire system is actually propagated through the database. Currently, the system is only considered as a term project. 'Recommendation system for travelers'; It is a GPS based mobile application that helps the user find and explore new historical places or natural areas and suggest places to go based on their current GPS location. It also has other features such as the application that draws a route for the determined location and the ability for users to upload and share photos to the system. This information will form the basis of the recommended results displayed to the user. The administrator also uses this application to manage the system and limit inappropriate or prohibited posts by the social platform and delete users from the platform when necessary. In addition, the administrator can add and delete restaurants and update restaurant information. In addition, in case of a malfunction in the application structure, the administrator can directly handle and manage the situation. System information is stored in a web-based data warehouse. System information is stored in a web-based data warehouse. The stored data is filtered and transferred to the user interface and used. In addition, as a result of logging into the system, it is possible for the user to write comments and evaluate the restaurants or historical places he has actually visited. In addition, the GPS of the device used by the user must be turned on in order for the user's instant location to be known by the system. While the GPS shows the instant location, the system suggests and shows the details of the nearby areas by taking the instant location data from the user according to the radius range determined by the user.
 
 Briefly,
-Admin can view/upload/modify/delete User, Anonymous User and Restaurant information.
+•	Admin can view/upload/modify/delete User, Anonymous User and Restaurant information.
 
-Admin can view all feedback posted by customers, identify negative comments and users to be restricted.
+•	Admin can view all feedback posted by customers, identify negative comments and users to be restricted.
 
-The user can log in to the system after entering the registration information.
+•	The user can log in to the system after entering the registration information.
 
-User can search restaurant purely by rating and restaurant type.
+•	User can search restaurant purely by rating and restaurant type.
 
-When the user is going somewhere, GPS must be turned on.
+•	When the user is going somewhere, GPS must be turned on.
 
-The user can evaluate and write a comment about that place according to where he actually went.
+•	The user can evaluate and write a comment about that place according to where he actually went.
 
-The user can post comments and reviews about a particular food place. It can also provide photo sharing related to that place.
+•	The user can post comments and reviews about a particular food place. It can also provide photo sharing related to that place.
 
 # 3 System Design
 
@@ -204,11 +204,11 @@ Functions:
 
 ![RegisterPage](https://user-images.githubusercontent.com/59308946/210108768-9cb81d57-ca50-4b0a-9ba2-c37cb37f94e7.JPG)
 
-### 3.2.2
+### 3.2.2 Login Page
 
 ![LoginPage](https://user-images.githubusercontent.com/59308946/210108824-3e32b58c-21a8-4c07-a19a-2086a8cd128d.JPG)
 
-## 3.3
+## 3.3 Activity Diagram
 
 ### 3.3.1 Admin 
 
