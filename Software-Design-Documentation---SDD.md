@@ -1,18 +1,18 @@
-# 1. INTRODUCTION
+# 1 INTRODUCTION
 
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
 
-## 1.1. Purpose
+## 1.1 Purpose
 
    The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share, and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail. For better understanding, this SDD includes various diagrams of the project such as UML diagram, activity diagram and block diagram.
 
-## 1.2. Overview
+## 1.2 Overview
 
    In the introduction, information about the purpose of use of our product, what it contains, and its design are given. In the Approach section, the approach we will use while designing the product is emphasized. In the System Design section, the current class diagram, sequence diagram and flowcharts of the product are designed.
 
 
-## 1.3. Definitions and Acronyms. Abbreviations
+## 1.3 Definitions and Acronyms. Abbreviations
 
 •	SDD:   Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
 
@@ -32,7 +32,7 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 •	GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.
 
-## 1.4. References
+## 1.4 References
 
 •	https://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
 
@@ -274,15 +274,15 @@ We got limited Time to Create this project so we will be using 3 step to finish 
 
 -3rd step is Completing the hardest part (which is Creating a map, showing restaurants around user, etc...) and completing the project which should take around 2 weeks.
 
-## 4.2. Performance
+## 4.2 Performance
 As our project is a mobile project that is going to run in Users phones our project's performance will be dependent on User's internet, and Android, IOS phone's Memory and Their Android, IOS version.
 
-## 4.3. Application Constraints
+## 4.3 Application Constraints
 
 -User can only use approximately 5000 words when giving a review. Real value of word to be confirmed later.
 
 -The maximum distance that a map can be drawn is approximately 20 kilometers. Real value of distance to be confirmed later.
 
-## 4.4. Assumption and Dependencies
+## 4.4 Assumption and Dependencies
 
 Assumption and Dependencies are written in the SRS file please check from there.
