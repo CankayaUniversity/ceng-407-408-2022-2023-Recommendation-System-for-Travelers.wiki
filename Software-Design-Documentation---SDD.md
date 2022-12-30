@@ -1,4 +1,4 @@
-# 1.Introduction
+# 1. INTRODUCTION
 
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
@@ -227,7 +227,7 @@ Functions:
 ![Visit Place](https://user-images.githubusercontent.com/59308946/210111354-9353e093-6953-47ac-8ed9-f779bd3d2fb0.jpg)
 
 
-# 3 User Interface Design
+# 3 USER INTERFACE DESIGN
 
 ## 3.1 Open Page 
 
@@ -263,7 +263,7 @@ Functions:
 
 
 
-# 4 Constraints
+# 4 CONSTRAINTS
 
 ## 4.1 Time
 We got limited Time to Create this project so we will be using 3 step to finish method.
