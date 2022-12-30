@@ -1,28 +1,35 @@
 # 1.Introduction
 
-A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
+   A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
 
 ## 1.1. Purpose
 
-The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share, and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail. For better understanding, this SDD includes various diagrams of the project such as UML diagram, activity diagram and block diagram.
+   The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share, and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail. For better understanding, this SDD includes various diagrams of the project such as UML diagram, activity diagram and block diagram.
 
 ## 1.2. Overview
 
-In the introduction, information about the purpose of use of our product, what it contains, and its design are given. In the Approach section, the approach we will use while designing the product is emphasized. In the System Design section, the current class diagram, sequence diagram and flowcharts of the product are designed.
+   In the introduction, information about the purpose of use of our product, what it contains, and its design are given. In the Approach section, the approach we will use while designing the product is emphasized. In the System Design section, the current class diagram, sequence diagram and flowcharts of the product are designed.
 
 
 ## 1.3. Definitions and Acronyms. Abbreviations
 
 SDD:   Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
+
 UML:  UML (Unified Modeling Language) is an emerging language for modeling business systems. Although it is generally used in the software industry, it is used by those who want to explain business systems, a process, or any job with graphics.
+
 DFD:   Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
 
 User:   Any user character that is yet to register to the system.
+
 Admin: The user character that supervised the system and a registered administration user.
+
 Anonymous:  A user who can use the system in a limited way without being a member of the system.
+
 Database:  The database where the registered users of the system are stored with their personal information.
+
 Class Diagram:  A modeling language that is used in the software development process.
+
 GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.
 
 ## 1.4. References
@@ -39,19 +46,26 @@ The entire system is actually propagated through the database. Currently, the sy
 
 Briefly,
 Admin can view/upload/modify/delete User, Anonymous User and Restaurant information.
+
 Admin can view all feedback posted by customers, identify negative comments and users to be restricted.
+
 The user can log in to the system after entering the registration information.
+
 User can search restaurant purely by rating and restaurant type.
+
 When the user is going somewhere, GPS must be turned on.
+
 The user can evaluate and write a comment about that place according to where he actually went.
+
 The user can post comments and reviews about a particular food place. It can also provide photo sharing related to that place.
+
 # 3 System Design
 
 ## 3.1 Class Diagram
 
 ![WhatsApp Image 2022-12-29 at 20 09 50](https://user-images.githubusercontent.com/59308946/210102066-688403e7-ec7d-4954-b33f-66c6c5eade21.jpeg)
 
-## 3.1.1 Registration	
+### 3.1.1 Registration	
  
 ![register](https://user-images.githubusercontent.com/59308946/210107837-9d16e521-7c05-4db5-958d-f5f1a1b842c1.jpeg)
 
@@ -62,7 +76,7 @@ Fields:
 Functions:
 -	verify_email(): This function checks the connection sent by email from the system and provides the transition.
 
-## 3.1.2 Account
+### 3.1.2 Account
 
 ![account](https://user-images.githubusercontent.com/59308946/210107886-decaa374-abb9-4e96-b731-d2873ed9c7a7.jpeg)
 
@@ -76,7 +90,7 @@ Functions:
 -	accept_friend_request(): Member can accept sent request.
 -	upload_profile_photo(): Member can upload photo to the system.
 
-## 3.1.3 Profile
+### 3.1.3 Profile
 
 ![profile](https://user-images.githubusercontent.com/59308946/210108043-d7b52777-8df0-409e-8cc0-8e7ef7f736b4.jpeg)
 
@@ -89,7 +103,7 @@ Functions:
 o	send_friend_request(): A function where a user can send requests to other users.
 -	report_profile(): Function where the user can report other users to the system.
 
-## 3.1.4 Administrator
+### 3.1.4 Administrator
 
 ![admin](https://user-images.githubusercontent.com/59308946/210108108-cba969b1-cbc1-424d-b9c0-978775717776.jpeg)
 
@@ -98,11 +112,11 @@ Functions:
 -	delete_account(): Admin can delete account from the system when it must.
 -	delete_post(): Admin can delete inappropriate posts came from any user.
 
-## 3.1.5 User
+### 3.1.5 User
  
 ![user](https://user-images.githubusercontent.com/59308946/210108205-94f231c7-f646-44b6-9f3b-d2ffb14ea997.jpeg)
 
-## 3.1.6 Favorites
+### 3.1.6 Favorites
 
 ![favorites](https://user-images.githubusercontent.com/59308946/210108218-81c5bba3-7274-454e-8410-e4f8be4afa2c.jpeg)
 
@@ -112,7 +126,7 @@ Functions:
 -	add_favorites(): The function where the user pre-determines the places they want to go and adds them to the list.
 -	delete_favorites(): A function that allows the user to pre-determine the places they want to go and to extract the places they add to the list.
 
-## 3.1.7 Message
+### 3.1.7 Message
 
 ![message](https://user-images.githubusercontent.com/59308946/210108237-3bf57f90-325f-4687-81a7-4a9baad77616.jpeg)
 
@@ -122,7 +136,7 @@ Functions:
 -	send_message(): function that allows the user to chat with other users.
 
 
-## 3.1.8 Recent Places
+### 3.1.8 Recent Places
 
 ![recent](https://user-images.githubusercontent.com/59308946/210108249-37abe82c-893c-46b1-95b1-660200cf9ca0.jpeg)
 
@@ -131,8 +145,7 @@ Fields:
 Functions:
 -	add_recent_places():Function where the user adds previously visited places.
 
-
-## 3.1.9 Recommended Places
+### 3.1.9 Recommended Places
 
 ![recomm](https://user-images.githubusercontent.com/59308946/210108263-bce7a591-8a1f-4699-a747-66b936132ac4.jpeg)
 
@@ -141,7 +154,7 @@ Fields:
 Functions:
 -	set_radius():The function that determines the radius of the area that the user will evaluate and suggest by the system.
 
-## 3.1.10 Post
+### 3.1.10 Post
 
 ![post](https://user-images.githubusercontent.com/59308946/210108282-344dc971-b1c4-4dc8-854a-a5013e2c4e16.jpeg)
 
@@ -154,7 +167,7 @@ Functions:
 -	post_message(): The function of the user-submitted message inside the user-submitted post.
 
 
-## 3.1.11 Location Manager
+### 3.1.11 Location Manager
 
 ![locationManager](https://user-images.githubusercontent.com/59308946/210108296-4c00900f-d7b0-40c1-bdd9-71324a477a0c.jpeg)
 
@@ -169,7 +182,7 @@ Fields:
 Functions:
 -	get_Location(): function that returns the location of the location.
 
-## 3.1.12 Location
+### 3.1.12 Location
  
 ![locationü](https://user-images.githubusercontent.com/59308946/210108310-9b771031-1169-40a2-ba15-d96ffdcd7487.jpeg)
 
@@ -177,7 +190,7 @@ Fields:
 -	latitude: the latitude of the location.
 -	longitude: the longitude of the location.
 
-## 3.1.13 Network
+### 3.1.13 Network
 
 ![network](https://user-images.githubusercontent.com/59308946/210108325-191f8d19-f6da-4d8e-bf02-0c8502cf93f6.jpeg)
 
@@ -185,6 +198,29 @@ Functions:
 -	checkNetwork():Function that controls the system's internet access.
 -	checkGPS():function that controls the location access of the system.
 
+## 3.2 Sequence Diagrams
+
+### 3.2.1 Register Page
+
+![RegisterPage](https://user-images.githubusercontent.com/59308946/210108768-9cb81d57-ca50-4b0a-9ba2-c37cb37f94e7.JPG)
+
+### 3.2.2
+
+![LoginPage](https://user-images.githubusercontent.com/59308946/210108824-3e32b58c-21a8-4c07-a19a-2086a8cd128d.JPG)
+
+## 3.3
+
+### 3.3.1 Admin 
+
+![Admin](https://user-images.githubusercontent.com/59308946/210109210-f3bf2bdd-057a-4c2d-a2b5-7b710029bc04.jpeg)
+
+### 3.3.2 Profile
+
+![Profile](https://user-images.githubusercontent.com/59308946/210109211-02e3b417-209c-4e75-9a73-151d506f2058.jpeg)
+
+### 3.3.3 Visit Place
+
+![Visit Place](https://user-images.githubusercontent.com/59308946/210109219-ccae4735-3767-4d87-bca6-313e2631906e.jpeg)
 
 # 4 Constraints
 
