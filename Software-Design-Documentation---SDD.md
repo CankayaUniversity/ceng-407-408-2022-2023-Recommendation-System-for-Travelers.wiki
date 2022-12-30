@@ -51,7 +51,7 @@ The user can post comments and reviews about a particular food place. It can als
 
 ![WhatsApp Image 2022-12-29 at 20 09 50](https://user-images.githubusercontent.com/59308946/210102066-688403e7-ec7d-4954-b33f-66c6c5eade21.jpeg)
 
-## 3.1.1 
+## 3.1.1 Registration	
  
 ![register](https://user-images.githubusercontent.com/59308946/210107837-9d16e521-7c05-4db5-958d-f5f1a1b842c1.jpeg)
 
@@ -62,7 +62,7 @@ Fields:
 Functions:
 -	verify_email(): This function checks the connection sent by email from the system and provides the transition.
 
-## 3.1.2
+## 3.1.2 Account
 
 ![account](https://user-images.githubusercontent.com/59308946/210107886-decaa374-abb9-4e96-b731-d2873ed9c7a7.jpeg)
 
@@ -76,7 +76,7 @@ Functions:
 -	accept_friend_request(): Member can accept sent request.
 -	upload_profile_photo(): Member can upload photo to the system.
 
-## 3.1.3
+## 3.1.3 Profile
 
 ![profile](https://user-images.githubusercontent.com/59308946/210108043-d7b52777-8df0-409e-8cc0-8e7ef7f736b4.jpeg)
 
@@ -89,7 +89,7 @@ Functions:
 o	send_friend_request(): A function where a user can send requests to other users.
 -	report_profile(): Function where the user can report other users to the system.
 
-## 3.1.4
+## 3.1.4 Administrator
 
 ![admin](https://user-images.githubusercontent.com/59308946/210108108-cba969b1-cbc1-424d-b9c0-978775717776.jpeg)
 
@@ -98,11 +98,11 @@ Functions:
 -	delete_account(): Admin can delete account from the system when it must.
 -	delete_post(): Admin can delete inappropriate posts came from any user.
 
-## 3.1.5
-
+## 3.1.5 User
+ 
 ![user](https://user-images.githubusercontent.com/59308946/210108205-94f231c7-f646-44b6-9f3b-d2ffb14ea997.jpeg)
 
-## 3.1.6
+## 3.1.6 Favorites
 
 ![favorites](https://user-images.githubusercontent.com/59308946/210108218-81c5bba3-7274-454e-8410-e4f8be4afa2c.jpeg)
 
@@ -112,7 +112,7 @@ Functions:
 -	add_favorites(): The function where the user pre-determines the places they want to go and adds them to the list.
 -	delete_favorites(): A function that allows the user to pre-determine the places they want to go and to extract the places they add to the list.
 
-## 3.1.7
+## 3.1.7 Message
 
 ![message](https://user-images.githubusercontent.com/59308946/210108237-3bf57f90-325f-4687-81a7-4a9baad77616.jpeg)
 
@@ -122,7 +122,7 @@ Functions:
 -	send_message(): function that allows the user to chat with other users.
 
 
-## 3.1.8
+## 3.1.8 Recent Places
 
 ![recent](https://user-images.githubusercontent.com/59308946/210108249-37abe82c-893c-46b1-95b1-660200cf9ca0.jpeg)
 
@@ -132,7 +132,7 @@ Functions:
 -	add_recent_places():Function where the user adds previously visited places.
 
 
-## 3.1.9
+## 3.1.9 Recommended Places
 
 ![recomm](https://user-images.githubusercontent.com/59308946/210108263-bce7a591-8a1f-4699-a747-66b936132ac4.jpeg)
 
@@ -141,7 +141,7 @@ Fields:
 Functions:
 -	set_radius():The function that determines the radius of the area that the user will evaluate and suggest by the system.
 
-## 3.1.10
+## 3.1.10 Post
 
 ![post](https://user-images.githubusercontent.com/59308946/210108282-344dc971-b1c4-4dc8-854a-a5013e2c4e16.jpeg)
 
@@ -154,7 +154,7 @@ Functions:
 -	post_message(): The function of the user-submitted message inside the user-submitted post.
 
 
-## 3.1.11
+## 3.1.11 Location Manager
 
 ![locationManager](https://user-images.githubusercontent.com/59308946/210108296-4c00900f-d7b0-40c1-bdd9-71324a477a0c.jpeg)
 
@@ -169,24 +169,21 @@ Fields:
 Functions:
 -	get_Location(): function that returns the location of the location.
 
-## 3.1.12
-
+## 3.1.12 Location
+ 
 ![locationü](https://user-images.githubusercontent.com/59308946/210108310-9b771031-1169-40a2-ba15-d96ffdcd7487.jpeg)
 
 Fields:
 -	latitude: the latitude of the location.
 -	longitude: the longitude of the location.
 
-
-## 3.1.13
+## 3.1.13 Network
 
 ![network](https://user-images.githubusercontent.com/59308946/210108325-191f8d19-f6da-4d8e-bf02-0c8502cf93f6.jpeg)
 
 Functions:
 -	checkNetwork():Function that controls the system's internet access.
 -	checkGPS():function that controls the location access of the system.
-
-
 
 
 # 4 Constraints
