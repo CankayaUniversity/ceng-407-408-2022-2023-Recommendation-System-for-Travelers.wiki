@@ -24,8 +24,6 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 •	Admin: The user character that supervised the system and a registered administration user.
 
-•	Anonymous:  A user who can use the system in a limited way without being a member of the system.
-
 •	Database:  The database where the registered users of the system are stored with their personal information.
 
 •	Class Diagram:  A modeling language that is used in the software development process.
@@ -44,23 +42,23 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 ## 2.1 Approach
 
-The entire system is actually propagated through the database. Currently, the system is only considered as a term project. 'Recommendation system for travelers'; It is a GPS based mobile application that helps the user find and explore new historical places or natural areas and suggest places to go based on their current GPS location. It also has other features such as the application that draws a route for the determined location and the ability for users to upload and share photos to the system. This information will form the basis of the recommended results displayed to the user. The administrator also uses this application to manage the system and limit inappropriate or prohibited posts by the social platform and delete users from the platform when necessary. In addition, the administrator can add and delete restaurants and update restaurant information. In addition, in case of a malfunction in the application structure, the administrator can directly handle and manage the situation. System information is stored in a web-based data warehouse. System information is stored in a web-based data warehouse. The stored data is filtered and transferred to the user interface and used. In addition, as a result of logging into the system, it is possible for the user to write comments and evaluate the restaurants or historical places he has actually visited. In addition, the GPS of the device used by the user must be turned on in order for the user's instant location to be known by the system. While the GPS shows the instant location, the system suggests and shows the details of the nearby areas by taking the instant location data from the user according to the radius range determined by the user.
+'Recommendation system for travelers' is  propagated through the database and the system is only considered as a term project. 'Recommendation system for travelers'; It is a GPS based mobile application that helps the user find and explore new historical places or natural areas and suggest places to go based on their current GPS location. It also has other features such as the application that draws a route for the determined location and the ability for users to upload and share photos to the system. This information will form the basis of the recommended results displayed to the user. The administrator also uses this application to manage the system and limit inappropriate or prohibited posts by the social platform and delete users from the platform when necessary. In addition, the administrator can add and delete restaurants, places and update restaurant, places information. In addition, in case of a malfunction in the application structure, the administrator can directly handle and manage the situation. System information is stored in a web-based data warehouse. System information is stored in a web-based data warehouse. The stored data is filtered and transferred to the user interface and used. In addition, as a result of logging into the system, it is possible for the user to write comments and evaluate the restaurants or places he has actually visited. In addition, the GPS of the device used by the user must be turned on in order for the user's instant location to be known by the system. While the GPS shows the instant location, the system suggests and shows the details of the nearby areas by taking the instant location data from the user according to the radius range determined by the user.
 
 Briefly:
 
-•	Admin can view/upload/modify/delete User, Anonymous User and Restaurant information.
+•	Admin can view/upload/modify/delete User, and Restaurant and places information.
 
 •	Admin can view all feedback posted by customers, identify negative comments and users to be restricted.
 
 •	The user can log in to the system after entering the registration information.
 
-•	User can search restaurant purely by rating and restaurant type.
+•	User can search restaurant and places purely by rating and restaurant, places type.
 
 •	When the user is going somewhere, GPS must be turned on.
 
 •	The user can evaluate and write a comment about that place according to where he actually went.
 
-•	The user can post comments and reviews about a particular food place. It can also provide photo sharing related to that place.
+•	The user can post comments and reviews about a particular place. It can also provide photo sharing related to that place.
 
 ## 2.2 Class Diagram
 
@@ -272,7 +270,7 @@ We got limited Time to Create this project so we will be using 3 step to finish 
 
 -2nd step is Adding details step which is Creating under layers of project (Giving votes, calculating average, banning user etc.) which should again take 1 week,
 
--3rd step is Completing the hardest part (which is Creating a map, showing restaurants around user, etc...) and completing the project which should take around 2 weeks.
+-3rd step is Completing the hardest part (which is Creating a map, showing restaurants and places around user, etc...) and completing the project which should take around 2 weeks.
 
 ## 4.2 Performance
 As our project is a mobile project that is going to run in Users phones our project's performance will be dependent on User's internet, and Android, IOS phone's Memory and Their Android, IOS version.
@@ -283,6 +281,3 @@ As our project is a mobile project that is going to run in Users phones our proj
 
 -The maximum distance that a map can be drawn is approximately 20 kilometers. Real value of distance to be confirmed later.
 
-## 4.4 Assumption and Dependencies
-
-Assumption and Dependencies are written in the SRS file please check from there.
