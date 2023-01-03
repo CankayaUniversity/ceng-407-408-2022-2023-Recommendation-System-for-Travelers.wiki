@@ -280,7 +280,7 @@ As our project is a mobile project that is going to run in Users phones our proj
 
 -The maximum distance that a map can be drawn is approximately 20 kilometers. Real value of distance to be confirmed later.
 
-# 5 References
+# 5 REFERENCES
 
 •	https://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
 
