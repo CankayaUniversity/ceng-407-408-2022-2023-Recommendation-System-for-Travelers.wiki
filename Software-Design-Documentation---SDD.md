@@ -12,18 +12,17 @@ A recommendation system for travelers is a mobile application that learns the lo
    In the introduction, information about the purpose of use of our product, what it contains, and its design is given. In the Approach section, the approach we will use while designing the product is emphasized. In the System Design section, the current class diagram, sequence diagram, and flowcharts of the product are designed.
 
 
-## 1.3 Definitions and Acronyms. Abbreviations
-•	SDD:   Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
+## 1.3 Definitions and Acronyms Abbreviations
 
-•	UML:  UML (Unified Modeling Language) is an emerging language for modeling business systems. Although it is generally used in the software industry, it is used by those who want to explain business systems, a process, or any job with graphics.
+•	Android:
 
-•	DFD:   Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
+•	IOS: 
 
-•	User:   Any user character that is yet to register to the system.
+•	User: Any user character that is yet to register to the system.
 
 •	Administrator: The user character that supervised the system and a registered administration user.
 
-•	Firebase:  
+•	Firebase:  Provides detailed documentation and cross-platform SDKs to help you build and ship apps on Android, iOS, the web, C++, and Unity.
 
 •	GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.
 
@@ -31,7 +30,7 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 •	Flutter: Mobile app development platform created by Google.
 
-•	Dart: 
+•	Dart: Client-optimized language for developing fast apps on any platform.
 
 •	UI: UI design stands for "user interface".
 
