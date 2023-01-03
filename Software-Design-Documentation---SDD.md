@@ -68,10 +68,15 @@ Briefly:
 ![register](https://user-images.githubusercontent.com/59308946/210107837-9d16e521-7c05-4db5-958d-f5f1a1b842c1.jpeg)
 
 Fields:
+
 -	new_user_name : This is the name of the user.
+
 -	new_password: This is the password of the user.
+
 -	email_address: This is the email of the user.
+
 Functions:
+
 -	verify_email(): This function checks the connection sent by email from the system and provides the transition.
 
 ### 2.2.2 Account
@@ -79,13 +84,19 @@ Functions:
 ![account](https://user-images.githubusercontent.com/59308946/210107886-decaa374-abb9-4e96-b731-d2873ed9c7a7.jpeg)
 
 Fields:
+
 -	account_id : The field that holds the private number of everyone randomly assigned by the system.
+
 -	username : The field is an actual email address for login to the system.
+
 -	password : The field where the user specifies his/her password.
 
 Functions:
+
 -	search_friend(): Member can search friend from the system and can send request.
+
 -	accept_friend_request(): Member can accept sent request.
+
 -	upload_profile_photo(): Member can upload photo to the system.
 
 ### 2.2.3 Profile
@@ -93,8 +104,11 @@ Functions:
 ![profile](https://user-images.githubusercontent.com/59308946/210108043-d7b52777-8df0-409e-8cc0-8e7ef7f736b4.jpeg)
 
 Fields:
+
 -	user_name: where the user determines their name in the profile.
+
 -	user_last_name: where the user determines their lastname in the profile.
+
 -	picture: where the user's profile picture is determined.
 
 Functions:
@@ -106,8 +120,11 @@ o	send_friend_request(): A function where a user can send requests to other user
 ![admin](https://user-images.githubusercontent.com/59308946/210108108-cba969b1-cbc1-424d-b9c0-978775717776.jpeg)
 
 Functions:
+
 -	view_account(): Admin can see the accounts into the system. 
+
 -	delete_account(): Admin can delete account from the system when it must.
+
 -	delete_post(): Admin can delete inappropriate posts came from any user.
 
 ### 2.2.5 User
@@ -119,9 +136,13 @@ Functions:
 ![favorites](https://user-images.githubusercontent.com/59308946/210108218-81c5bba3-7274-454e-8410-e4f8be4afa2c.jpeg)
 
 Fields:
+
 -	favorites: The field where the user pre-determines the places they want to go and adds them.
+
 Functions:
+
 -	add_favorites(): The function where the user pre-determines the places they want to go and adds them to the list.
+
 -	delete_favorites(): A function that allows the user to pre-determine the places they want to go and to extract the places they add to the list.
 
 ### 2.2.7 Message
@@ -129,8 +150,11 @@ Functions:
 ![message](https://user-images.githubusercontent.com/59308946/210108237-3bf57f90-325f-4687-81a7-4a9baad77616.jpeg)
 
 Fields:
+
 -	message: chat of the user with other users.
+
 Functions:
+
 -	send_message(): function that allows the user to chat with other users.
 
 ### 2.2.8 Recent Places
@@ -138,8 +162,11 @@ Functions:
 ![recent](https://user-images.githubusercontent.com/59308946/210108249-37abe82c-893c-46b1-95b1-660200cf9ca0.jpeg)
 
 Fields:
+
 -	recent_places: a list where the user has added previously visited places.
+
 Functions:
+
 -	add_recent_places():Function where the user adds previously visited places.
 
 ### 2.2.9 Recommended Places
@@ -147,8 +174,11 @@ Functions:
 ![recomm](https://user-images.githubusercontent.com/59308946/210108263-bce7a591-8a1f-4699-a747-66b936132ac4.jpeg)
 
 Fields:
+
 -	radius: The radius of the area that the user will evaluate and suggest by the system.
+
 Functions:
+
 -	set_radius():The function that determines the radius of the area that the user will evaluate and suggest by the system.
 
 ### 2.2.10 Post
@@ -156,12 +186,19 @@ Functions:
 ![post](https://user-images.githubusercontent.com/59308946/210108282-344dc971-b1c4-4dc8-854a-a5013e2c4e16.jpeg)
 
 Fields:
+
 -	post_id: The system-issued unique number of the user-submitted post.
+
 -	post_message: The message written by the user in the post sent by the user.
+
 -	post_picture: User-submitted image inside user-submitted post.
+
 Functions:
+
 -	upload_photo(): The function of the user-submitted image inside the user-submitted post.
+
 -	post_message(): The function of the user-submitted message inside the user-submitted post.
+
 
 
 ### 2.2.11 Location Manager
@@ -170,13 +207,21 @@ Functions:
 
 Fields:
 -	id: unique number of the location.
+
 -	name: the name of the location.
+
 -	city: city of location.
+
 -	picture: picture of location.
+
 -	detail: details of the location previously written by another system.
+
 -	rate: prior evaluation of the location by another system.
+
 -	type: the type of place found in the location.
+
 Functions:
+
 -	get_Location(): function that returns the location of the location.
 
 ### 2.2.12 Location
@@ -184,7 +229,9 @@ Functions:
 ![locationü](https://user-images.githubusercontent.com/59308946/210108310-9b771031-1169-40a2-ba15-d96ffdcd7487.jpeg)
 
 Fields:
+
 -	latitude: the latitude of the location.
+
 -	longitude: the longitude of the location.
 
 ### 2.2.13 Network
@@ -192,7 +239,9 @@ Fields:
 ![network](https://user-images.githubusercontent.com/59308946/210108325-191f8d19-f6da-4d8e-bf02-0c8502cf93f6.jpeg)
 
 Functions:
+
 -	checkNetwork():Function that controls the system's internet access.
+
 -	checkGPS():function that controls the location access of the system.
 
 ## 2.3 Sequence Diagrams
@@ -263,6 +312,7 @@ Functions:
 # 4 CONSTRAINTS
 
 ## 4.1 Time
+
 We got limited Time to Create this project so we will be using 3 step to finish method.
 
 -1st step is creating the general parts of project (Creating UI, adding new user activating mail system etc..) which should take 1 week,
@@ -272,6 +322,7 @@ We got limited Time to Create this project so we will be using 3 step to finish 
 -3rd step is Completing the hardest part (which is Creating a map, showing restaurants and places around user, etc...) and completing the project which should take around 2 weeks.
 
 ## 4.2 Performance
+
 As our project is a mobile project that is going to run in Users phones our project's performance will be dependent on User's internet, and Android, IOS phone's Memory and Their Android, IOS version.
 
 ## 4.3 Application Constraints
