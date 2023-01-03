@@ -5,20 +5,20 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 ## 1.1 Purpose
 
-   The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share, and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail. For better understanding, this SDD includes various diagrams of the project such as UML diagram, activity diagram and block diagram.
+   The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share, and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail. For better understanding, this SDD includes various diagrams of the project such as a UML diagram, activity diagram, and block diagram.
 
 ## 1.2 Overview
 
-   In the introduction, information about the purpose of use of our product, what it contains, and its design are given. In the Approach section, the approach we will use while designing the product is emphasized. In the System Design section, the current class diagram, sequence diagram and flowcharts of the product are designed.
+   In the introduction, information about the purpose of use of our product, what it contains, and its design is given. In the Approach section, the approach we will use while designing the product is emphasized. In the System Design section, the current class diagram, sequence diagram, and flowcharts of the product are designed.
 
 
 ## 1.3 Definitions and Acronyms. Abbreviations
 
-•	SDD:   Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
+•	SDD:   Software design document is a written description of the software product. The software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
 
 •	UML:  UML (Unified Modeling Language) is an emerging language for modeling business systems. Although it is generally used in the software industry, it is used by those who want to explain business systems, a process, or any job with graphics.
 
-•	DFD:   Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
+•	DFD:   Data flow diagram is a form of a diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
 
 •	User:   Any user character that is yet to register to the system.
 
@@ -42,17 +42,17 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 ## 2.1 Approach
 
-'Recommendation system for travelers' is  propagated through the database and the system is only considered as a term project. 'Recommendation system for travelers'; It is a GPS based mobile application that helps the user find and explore new historical places or natural areas and suggest places to go based on their current GPS location. It also has other features such as the application that draws a route for the determined location and the ability for users to upload and share photos to the system. This information will form the basis of the recommended results displayed to the user. The administrator also uses this application to manage the system and limit inappropriate or prohibited posts by the social platform and delete users from the platform when necessary. In addition, the administrator can add and delete restaurants, places and update restaurant, places information. In addition, in case of a malfunction in the application structure, the administrator can directly handle and manage the situation. System information is stored in a web-based data warehouse. System information is stored in a web-based data warehouse. The stored data is filtered and transferred to the user interface and used. In addition, as a result of logging into the system, it is possible for the user to write comments and evaluate the restaurants or places he has actually visited. In addition, the GPS of the device used by the user must be turned on in order for the user's instant location to be known by the system. While the GPS shows the instant location, the system suggests and shows the details of the nearby areas by taking the instant location data from the user according to the radius range determined by the user.
+'Recommendation system for travelers' is propagated through the database and the system is only considered as a term project. 'Recommendation system for travelers'; It is a GPS based mobile application that helps the user find and explore new historical places or natural areas and suggest places to go based on their current GPS location. It also has other features such as the application that draws a route for the determined location and the ability for users to upload and share photos to the system. This information will form the basis of the recommended results displayed to the user. The administrator also uses this application to manage the system and limit inappropriate or prohibited posts by the social platform and delete users from the platform when necessary. In addition, the administrator can add and delete restaurants, places and update restaurant, places information. In addition, in case of a malfunction in the application structure, the administrator can directly handle and manage the situation. System information is stored in a web-based data warehouse. System information is stored in a web-based data warehouse. The stored data is filtered and transferred to the user interface and used. In addition, as a result of logging into the system, it is possible for the user to write comments and evaluate the restaurants or places he has actually visited. In addition, the GPS of the device used by the user must be turned on in order for the user's instant location to be known by the system. While the GPS shows the instant location, the system suggests and shows the details of the nearby areas by taking the instant location data from the user according to the radius range determined by the user.
 
 Briefly:
 
-•	Admin can view/upload/modify/delete User, and Restaurant and places information.
+•	Admin can view/modify/delete User, upload places information.
 
-•	Admin can view all feedback posted by customers, identify negative comments and users to be restricted.
+•	Admin can view all feedback posted by customers, and identify negative comments and users to be restricted.
 
 •	The user can log in to the system after entering the registration information.
 
-•	User can search restaurant and places purely by rating and restaurant, places type.
+•	Users can search places by rating and place type.
 
 •	When the user is going somewhere, GPS must be turned on.
 
