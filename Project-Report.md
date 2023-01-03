@@ -1199,3 +1199,38 @@ As our project is a mobile project that is going to run on users' phones our pro
 # 5. CONCLUSION
 
 ## REFERENCES
+[1] V.K, Muneer & K P, Dr. (2020). The evolution of travel recommender systems: A comprehensive review. Malaya Journal of Matematik. 8. 10.26637/MJM0804/0075.
+
+[2] C. A. Gomez-Uribe and N. Hunt, The Netflix recommender system: Algorithms, business value, and innovation, TMIS, 2016.
+
+[3] Kenteris, Michael & Gavalas, Damianos & Mpitziopoulos, Aristides. (2010). A Mobile tourism recommender system. Proceedings - IEEE Symposium on Computers and Communications. 840-845. 10.1109/ISCC.2010.5546758.
+
+[4] L R, Roopesh & Bomatpalli, Tulasi. (2019). A Survey of Travel Recommender System. 10.13140/RG.2.2.34775.32168.
+
+[5] https://bujuyollarda.com/en-iyi-seyahat-uygulamalari/
+
+[6] https://travelshopturkey.com/
+
+[7] https://www.neredekal.com/blog/her-gezginin-mutlaka-kullanmasi-gereken-16-seyahat-uygulamasi/
+
+[8] https://www.bizevdeyokuz.com/en-iyi-seyahat-uygulamalari/
+
+[9] Gavalas, Damianos & Konstantopoulos, Charalampos & Mastakas, Konstantinos & Pantziou, Grammati. (2014). Mobile Recommender Systems in Tourism. Journal of Network and Computer Applications. 39. 319–333. 10.1016/j.jnca.2013.04.006.
+
+[10] Park, Deuk-Hee & Kim, Hyea-Kyeong & Choi, Il-Young & Kim, Jae Kyeong. (2011). A Literature Review and Classification of Recommender Systems on Academic Journals. Journal of Intelligence and Information Systems. 17.
+
+[11] Gironacci, Irene. (2021). Literature Review of Recommendation Systems. 10.4018/978-1-7998-4339-9.ch009.
+
+[12] Google Maps Platform | https://developers.google.com/maps/documentation
+
+[13] Overview of GPS-Based Mobile Apps | https://www.cogniteq.com/blog/overview-gps-based-mobile-apps-types-features-technologies#:~:text=GPS%20technology%20in%20mobile%20app,Uber%2C%20Lyft%2C%20and%20Curb.
+
+[14] SDLC Waterfall Model | https://www.projectmanager.com/guides/waterfall-methodology
+
+[15] Flutter Documentation | https://docs.flutter.dev/
+
+[16] IEEE Standard for Information Technology - Systems Design - Software Design Descriptions | https://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+
+[17] SOFTWARE DESIGN DOCUMENT | https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf
+
+[18] Lucid | https://lucid.app/documents#/documents?folder_id=home
