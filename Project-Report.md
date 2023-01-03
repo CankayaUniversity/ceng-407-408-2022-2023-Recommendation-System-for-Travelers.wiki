@@ -1,22 +1,39 @@
 # Table of Contents
 Abstract 
 1. Introduction
+
 1.1 Motivation
+
 1.2 Problem Statement
+
 1.3 Solution Statement
+
 2. Literature Review
+
 2.1 Introduction
+
 2.2 Related Work Overview
+
 2.2.1 Google Maps
+
 2.2.2 Travel Shop Turkey
+
 2.2.3 City Mapper
+
 2.2.4 LiveTrekker
+
 2.2.5 Time Out
+
 2.2.6 Zomato
+
 2.3. Summary
+
 3. Software Requirement Spesification(SRS)
+
 3.1 Introduction
+
 3.1.1 Purpose
+
 3.1.2 Scope of Project
 3.1.3 Glossary
 3.2 Overall Description
