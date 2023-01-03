@@ -1,7 +1,7 @@
-# 1.Introduction
+# 1 INTRODUCTION
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
-## 1.1.Purpose
+## 1.1 Purpose
 The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail.
 
 
@@ -20,9 +20,10 @@ Android- A mobile operating system created by America; Google.
 Dart-Dart is an Open-Source, client-side programming language.
 
 
-##1.4 Overview of Document
+## 1.4 Overview of Document
 The second part of the document describes the functionalities of the Recommendation System for Travelers. Informal requirements are described, and it is a context for technical requirement specification in the Requirement Specification chapter.
-# 2. Overall Description
+
+# 2 OVERALL DESCRIPTION
 
 
 ## 2.1 Product Perspective
@@ -46,7 +47,7 @@ There are two types of users that interact with the system: admin and user.
 •	Users must have internet access and any mobile device to use the application.
 •	The user must activate GPS for giving the system to the current location.
 
-# 3 Requirements Specification
+# 3 REQUIREMENTS SPECIFICATION
 
 ## 3.1 External Interface Requirements 
 
