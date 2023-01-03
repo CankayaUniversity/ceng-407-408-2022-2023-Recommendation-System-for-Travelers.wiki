@@ -44,7 +44,7 @@ TripAdvisor, and Trivago. [4]
 Navigation is the first thing that comes to mind when it comes to route planning, Google Maps is an
 indispensable part of our travels. Features such as adding your destination to the favorites on the application,
 and adding multiple stops to your route are our favorite aspects. You can also use Google Maps as an offline
-map. If there is no internet at your destination, you download the map of this place where there is the internet
+map. If there is no internet at your destination, you download the map of this place where there is internet
 and you can use this map offline while you are there. [5] Google Maps is nice, but there are no downsides.
 Sometimes he can take you off the beautiful route and take you to the mountain, to the forest. This can also
 allow you to encounter unusual things. At this point, it is suggested to look at the general route in general
