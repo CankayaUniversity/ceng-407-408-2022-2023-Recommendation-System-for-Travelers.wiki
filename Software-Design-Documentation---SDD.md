@@ -7,7 +7,7 @@ A recommendation system for travelers is a mobile application that learns the lo
 
    The purpose of this document is to determine the requirements of the project to be carried out, to determine and explain the internal and external design used in it, to define and design the layout of the system before the project has been completed.
 
-## !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1.2 Overview
+## 1.2 Overview
 
    In the introduction, information about the purpose of use of our product, what it contains, and its design is given. In the Approach section, the approach we will use while designing the product is emphasized. In the System Design section, the current class diagram, sequence diagram, and flowcharts of the product are designed.
 
