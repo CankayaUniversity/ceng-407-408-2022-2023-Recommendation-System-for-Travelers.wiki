@@ -39,7 +39,7 @@ Recommender Systems were implemented in many domains like Social websites like F
 Entertainment like Netflix, and YouTube, Ecommerce like Amazon, and Flipkart, In Travel domains like
 TripAdvisor, and Trivago. [4]
 
-## 2. Popular Recommendation Systems Overview
+## 2. Related Work Overview
 ### 2.1 Google Maps
 Navigation is the first thing that comes to mind when it comes to route planning, Google Maps is an
 indispensable part of our travels. Features such as adding your destination to the favorites on the application,
