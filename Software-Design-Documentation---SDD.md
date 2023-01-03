@@ -13,22 +13,29 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 
 ## 1.3 Definitions and Acronyms. Abbreviations
-
-•	SDD:   Software design document is a written description of the software product. The software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
+•	SDD:   Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project.
 
 •	UML:  UML (Unified Modeling Language) is an emerging language for modeling business systems. Although it is generally used in the software industry, it is used by those who want to explain business systems, a process, or any job with graphics.
 
-•	DFD:   Data flow diagram is a form of a diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
+•	DFD:   Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
 
 •	User:   Any user character that is yet to register to the system.
 
-•	Admin: The user character that supervised the system and a registered administration user.
+•	Administrator: The user character that supervised the system and a registered administration user.
 
-•	Database:  The database where the registered users of the system are stored with their personal information.
-
-•	Class Diagram:  A modeling language that is used in the software development process.
+•	Firebase:  
 
 •	GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.
+
+•	Geolocation: The process or technique of identifying the geographical location of a person or device by means of digital information processed via the internet.
+
+•	Flutter: Mobile app development platform created by Google.
+
+•	Dart: 
+
+•	UI: UI design stands for "user interface".
+
+•	UX: UX design stands for "user experience".
 
 ## 1.4 References
 
