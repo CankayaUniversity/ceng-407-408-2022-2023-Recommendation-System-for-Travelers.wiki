@@ -27,3 +27,5 @@ Hüseyin Dikbasan - 201611014
 
 
 [Software Design Documentation - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Design-Documentation---SDD)
+
+[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Project-Report)
