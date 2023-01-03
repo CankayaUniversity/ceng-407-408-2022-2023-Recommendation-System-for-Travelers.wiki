@@ -53,6 +53,7 @@ application. Especially in the comments, you can find very useful things. You ca
 Google Maps is the most important application to have on a phone. Apple and Yandex maps are also other
 alternatives. As stated, the application is good, but you should not completely give up control over the route,
 especially when it comes to the application.
+
 When we created our project we were inspired by Google Maps. However, we wanted to design our
 application by developing Google maps in slightly different directions. That's why Google maps, is one of the
 applications that most fits our original logic. We will talk about the extra features we have added here; First,
@@ -60,9 +61,10 @@ user comments, route determination, an indication of how long it will take to re
 of which vehicles can be used in our application, as well as in Google Maps. We have added interaction with
 platforms such as Facebook and Instagram to increase socialization to have socialization. Additionally, by
 selecting a specific range, the display of sights and historical monuments at a distance will again be selected.
-However, here Google maps only show all petrol offices, shopping malls, etc., including all the places in the
+However, here Google maps only shows all petrol offices, shopping malls, etc., including all the places in the
 region.
-2.2 Travel Shop Turkey
+
+#### 2.2 Travel Shop Turkey
 Three alternatives are presented here, aiming for a straightforward cultural trip without confusing people too
 much. Firstly, tours are being organized to historical monuments located in various regions of Turkey (at a
 distance that is more well-known) and places where there is a lot of interest.
@@ -77,7 +79,8 @@ range, and will also make recommendations from them, including the closest to th
 things. Additionally, it can be linked to applications such as Facebook and Instagram both in the name of
 increasing sociability. Finally, we have designed the application interface as convenient and understandable
 as possible for users to be satisfied with the application.
-2.3 City Mapper
+
+#### 2.3 City Mapper
 City Mapper is a must-have application for city transportation. The application, which has a very large
 database in which all vehicles used in public transportation are connected and synchronized, also cooperates
 with many other applications such as Google, Foursquare, and Uber. [7] It both takes you from point A to point
@@ -87,7 +90,8 @@ on the route, and their fares. There are both android and iOS-supported versions
 progressing in the same process, only different, it can be thought of as a slightly higher model. While city
 mapper provides access only to certain entered points, many places are determined according to the range
 chosen in the application, depending on the person. Then it is ranked according to its popularity.
-2.4 LiveTrekker
+
+#### 2.4 LiveTrekker
 The purpose of the LiveTrekker application is to record the route you took during your trip, then show where
 you can go for how long on the interactive map and share it on social networks. You can also create a travel
 diary by uploading photos, notes, audio recordings, and video content to the application. The application we
@@ -95,15 +99,17 @@ will develop is one of the most similar applications among the applications. The
 time, similarly, it is used in an integrated way with platforms such as Instagram and Facebook in case you
 want to share it on social networks. In the application mentioned here, many features such as photos, notes,
 voice recordings, etc. can be uploaded inside the application.
-2.5 Time Out
+
+#### 2.5 Time Out
 Time Out, an application that lists restaurants, cafes, and entertainment venues located on the route you
 designate, also calculates the distance by showing the address information of the listed places on the map. In
 addition, you can easily make plans with the Time Out application, which also shows current cultural, art, and
 music events. This application is one of the closest applications to the application we will make. However,
 unlike our application, it can interact with platforms such as Instagram and Facebook to ensure sociability.
 However, although determining places via a specific route is similar to its features, such as showing the
-popularity of these places, in addition, our application also determines historical places.
-2.6 Zomato
+popularity of these places, addition, our application also determines historical places.
+
+#### 2.6 Zomato
 In a city where you are going for the first time, you don't know where to eat and how much to pay. Zomato,
 which comes to the rescue of users in this regard, saves you from a big burden by listing the businesses closest
 to your location, their concepts, menus, and other user experiences. Which also offers the ability to make
@@ -111,15 +117,17 @@ reservations, and stands out as a very useful application. On the other hand, we
 answers more questions such as what is on the menu and where we should I eat, but our application it is a
 little different in this regard. There is no routing based on the location of the user in this application. And also,
 Zomato doesn’t integrate with any type of social networking application.
-3. Summary
-Our goal in this project is planning and developing the popular recommendation that systems examine our
-positive aspects are included in the practice, while other applications on the negative aspects and thinking
-about how we can fix it based on user feedback, develop software for developing the negative aspects.
+
+### 3. Summary
+Our goal in this project is to plan and develop the popular recommendation that systems examine our
+positive aspects are included in the practice, while other applications on the negative aspects and think
+about how we can fix it based on user feedback, and develop software for developing the negative aspects.
 Especially to provide personalization, unlike other recommendation systems.
-References
+
+### References
 [1] V.K, Muneer & K P, Dr. (2020). The evolution of travel recommender systems: A comprehensive review. Malaya Journal of Matematik.
 8. 10.26637/MJM0804/0075.
-[2] C. A. Gomez-Uribe and N. Hunt, The netflix recommender system: Algorithms, business value, and innovation, TMIS, 2016.
+[2] C. A. Gomez-Uribe and N. Hunt, The Netflix recommender system: Algorithms, business value, and innovation, TMIS, 2016.
 [3] Kenteris, Michael & Gavalas, Damianos & Mpitziopoulos, Aristides. (2010). A Mobile tourism recommender system. Proceedings -
 IEEE Symposium on Computers and Communications. 840-845. 10.1109/ISCC.2010.5546758.
 [4] L R, Roopesh & Bomatpalli, Tulasi. (2019). A Survey of Travel Recommender System. 10.13140/RG.2.2.34775.32168.
