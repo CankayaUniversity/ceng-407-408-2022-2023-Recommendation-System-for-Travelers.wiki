@@ -125,7 +125,7 @@ positive aspects are included in the practice, while other applications on the n
 about how we can fix it based on user feedback, and develop software for developing the negative aspects.
 Especially to provide personalization, unlike other recommendation systems.
 
-# 3. SOFTWARE REQUIREMENT SPECIFICATION
+# 3. SOFTWARE REQUIREMENT SPECIFICATION(SRS)
 ## 3.1 INTRODUCTION
 
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
@@ -684,7 +684,7 @@ Actors: Users, System
 
 Overview:
 
-In this use case, users can comment and rate the places they go and publish these comments and rate with other users.
+In this use case, users can comment and rate the places they go and publish these comments, and rate with other users.
 
 Related Use Cases: UC- 1, UC-3
 
@@ -857,3 +857,11 @@ Reliability is one of the key attributes of the system. Back-ups will be made re
 This application will be available on Google Play Store and also AppStore.
 #### 3.3.3.5 Security
 The system shall be designed with a level of security appropriate for the sensitivity of information enclosed in the database. More interaction is needed with the client about the volatility of the information. The only requirements that could be implemented are encrypting the database and/or making the database password-protected, by the user’s request.
+
+# 4. SOFTWARE DESIGN DOCUMENTATION(SDD)
+
+
+
+# 5. CONCLUSION
+
+## REFERENCES
