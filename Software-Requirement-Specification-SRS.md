@@ -46,7 +46,7 @@ There are two types of users that interact with the system: admin and user.
 ### 2.2.1 Admin
 •	Admin should know the system well and be able to intervene when necessary.
 •	Admin must know how to use a computer and phone.
-•	Admins must have internet access and have any mobile device to use the application.
+•	Admins must have internet access and any mobile device to use the application.
 
 ### 2.2.2 User
 •	Users must have internet access and any mobile device to use the application.
@@ -60,7 +60,7 @@ There are two types of users that interact with the system: admin and user.
 
 The user interface must be easy-to-use and clear, because the app's target users are general users, and for that reason, the possible errors should be minimized. In case of an error, error messages should be clear and understandable. The user interface should be designed in such a way that user can clearly show their current location on the map and the places they want to go or are recommended by the app. The target user of this app are people who are indecisive about where to see when traveling.
 
-Flexibility and efficiency, Aesthetic and minimalist design, Help and documentation, as well as a design for the user to better use the given design, is being applied.
+Flexibility and efficiency, Aesthetic and minimalist design, Help and documentation, as well as a design for the user to better use the given design, are being applied.
 
 
 ### 3.1.2 Hardware Interfaces 
@@ -493,7 +493,7 @@ Post-Conditions:
 
 Flow Description:
 - After logging into the application, the user should open the slider at the bottom of the map to choose the place s/he wants to go.
-- When it's slider, the user should write the location of the user and the place s/he wants to go into the spaces.
+- When it's a slider, the user should write the location of the user and the place s/he wants to go into the spaces.
 - When the locations are entered correctly the “Create Path” button should be clicked.
 - After pressing the button, the system creates the shortest route from the user’s current location to the location they want to go and displays it on the map.
 - When the user reaches the place s/he wants to go, the message that s/he has reached that place.
@@ -556,7 +556,7 @@ Actors: Users, System
 
 Overview:
 
-In this use case, users can comment and rate the places they go and publish these comments and rate with other users.
+In this use case, users can comment and rate the places they go and publish these comments, and rate with other users.
 
 Related Use Cases: UC- 1, UC-3
 
@@ -572,7 +572,7 @@ Flow Description:
 - If the user wants to comment and rate the place s/he went, s/he should press the “Comment & Rate” button.
 - After pressing the button, the user can write a comment in the box that appears.
 - The user can rate the place one to five stars.
--When the user presses the “Publish” button, their comment and rating are published so that everyone can see it.
+-When the user presses the “Publish” button, their comment and rating are published so that everyone can see them.
 Alternative Flow Description:
 -If the user has not visited that place before, they cannot make comments or give ratings.
 
@@ -685,7 +685,7 @@ Alternative Flow Description:
 
 ### 3.2.18 Adding to the Blacklist
 
-•	Add user to the Blacklist
+•	Add the user to the Blacklist
 
 Use Case Diagram:
  
