@@ -44,8 +44,8 @@ TripAdvisor, and Trivago. [4]
 Navigation is the first thing that comes to mind when it comes to route planning, Google Maps is an
 indispensable part of our travels. Features such as adding your destination to the favorites on the application,
 and adding multiple stops to your route are our favorite aspects. You can also use Google Maps as an offline
-map. If there is no internet at your destination, you download the map of this place where there is internet
-and you can use this map offline while you are there. [5] Google Maps is nice, but there are no downsides.
+map. If there is no internet at your destination, you download the map of this place where there is the internet
+and you can use this map offline while you are there. [5] Google Maps is excellent, but there are no downsides.
 Sometimes he can take you off the beautiful route and take you to the mountain, to the forest. This can also
 allow you to encounter unusual things. At this point, it is suggested to look at the general route in general
 while saying the route is OK. And sometimes he tries to change the route itself, so don't accidentally choose
@@ -62,7 +62,7 @@ user comments, route determination, an indication of how long it will take to re
 of which vehicles can be used in our application, as well as in Google Maps. We have added interaction with
 platforms such as Facebook and Instagram to increase socialization to have socialization. Additionally, by
 selecting a specific range, the display of sights and historical monuments at a distance will again be selected.
-However, here Google maps only shows all petrol offices, shopping malls, etc., including all the places in the
+However, here Google maps only show all petrol offices, shopping malls, etc., including all the places in the
 region.
 
 ### 2.2 Travel Shop Turkey
@@ -77,8 +77,7 @@ easily make their preferences and not be undecided about issues such as where wh
 are more popular. Thus, after the application users have determined the desired range, they will be informed
 about many more places such as restaurants, historical places, and entertainment venues located within that
 range, and will also make recommendations from them, including the closest to the user's age and favorite
-things. Additionally, it can be linked to applications such as Facebook and Instagram both in the name of
-increasing sociability. Finally, we have designed the application interface as convenient and understandable
+things. Additionally, it can be linked to applications such as Facebook and Instagram to increase sociability. Finally, we have designed the application interface as convenient and understandable
 as possible for users to be satisfied with the application.
 
 ### 2.3 City Mapper
