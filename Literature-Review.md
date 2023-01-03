@@ -7,7 +7,7 @@
 
 ##### c1611014@student.cankaya.edu.tr, c2011405@student.cankaya.edu.tr
 
-### Abstract
+## Abstract
 Travel has always been an innate desire of human beings. These days travel and adventure have become the most
 trending entertainment as well. With the development of information technology and social media, there are
 numerous possibilities and opportunities in fetching suited information that can yield to setting up an appropriate
@@ -25,7 +25,7 @@ and tourism sector and compared them to our project.
 
 Keywords: Recommendation system, Types of the recommendation system, Travel, and Tourism
 
-### 1. Introduction
+## 1. Introduction
 The explosive growth of online environments has made the issue of information search and selection
 increasingly cumbersome; users are overwhelmed by options that they may not have the time or knowledge
 to assess. . According to Google statistics, about 80 percent of people seek information
@@ -38,8 +38,9 @@ opportunities for the evolution of innovative personalized services.
 Recommender Systems were implemented in many domains like Social websites like Facebook,
 Entertainment like Netflix, and YouTube, Ecommerce like Amazon, and Flipkart, In Travel domains like
 TripAdvisor, and Trivago. [4]
-### 2. Popular Recommendation Systems Overview
-#### 2.1 Google Maps
+
+## 2. Popular Recommendation Systems Overview
+### 2.1 Google Maps
 Navigation is the first thing that comes to mind when it comes to route planning, Google Maps is an
 indispensable part of our travels. Features such as adding your destination to the favorites on the application,
 and adding multiple stops to your route are our favorite aspects. You can also use Google Maps as an offline
@@ -64,7 +65,7 @@ selecting a specific range, the display of sights and historical monuments at a 
 However, here Google maps only shows all petrol offices, shopping malls, etc., including all the places in the
 region.
 
-#### 2.2 Travel Shop Turkey
+### 2.2 Travel Shop Turkey
 Three alternatives are presented here, aiming for a straightforward cultural trip without confusing people too
 much. Firstly, tours are being organized to historical monuments located in various regions of Turkey (at a
 distance that is more well-known) and places where there is a lot of interest.
@@ -80,7 +81,7 @@ things. Additionally, it can be linked to applications such as Facebook and Inst
 increasing sociability. Finally, we have designed the application interface as convenient and understandable
 as possible for users to be satisfied with the application.
 
-#### 2.3 City Mapper
+### 2.3 City Mapper
 City Mapper is a must-have application for city transportation. The application, which has a very large
 database in which all vehicles used in public transportation are connected and synchronized, also cooperates
 with many other applications such as Google, Foursquare, and Uber. [7] It both takes you from point A to point
@@ -91,7 +92,7 @@ progressing in the same process, only different, it can be thought of as a sligh
 mapper provides access only to certain entered points, many places are determined according to the range
 chosen in the application, depending on the person. Then it is ranked according to its popularity.
 
-#### 2.4 LiveTrekker
+### 2.4 LiveTrekker
 The purpose of the LiveTrekker application is to record the route you took during your trip, then show where
 you can go for how long on the interactive map and share it on social networks. You can also create a travel
 diary by uploading photos, notes, audio recordings, and video content to the application. The application we
@@ -100,7 +101,7 @@ time, similarly, it is used in an integrated way with platforms such as Instagra
 want to share it on social networks. In the application mentioned here, many features such as photos, notes,
 voice recordings, etc. can be uploaded inside the application.
 
-#### 2.5 Time Out
+### 2.5 Time Out
 Time Out, an application that lists restaurants, cafes, and entertainment venues located on the route you
 designate, also calculates the distance by showing the address information of the listed places on the map. In
 addition, you can easily make plans with the Time Out application, which also shows current cultural, art, and
@@ -109,7 +110,7 @@ unlike our application, it can interact with platforms such as Instagram and Fac
 However, although determining places via a specific route is similar to its features, such as showing the
 popularity of these places, addition, our application also determines historical places.
 
-#### 2.6 Zomato
+### 2.6 Zomato
 In a city where you are going for the first time, you don't know where to eat and how much to pay. Zomato,
 which comes to the rescue of users in this regard, saves you from a big burden by listing the businesses closest
 to your location, their concepts, menus, and other user experiences. Which also offers the ability to make
@@ -118,13 +119,13 @@ answers more questions such as what is on the menu and where we should I eat, bu
 little different in this regard. There is no routing based on the location of the user in this application. And also,
 Zomato doesn’t integrate with any type of social networking application.
 
-### 3. Summary
+## 3. Summary
 Our goal in this project is to plan and develop the popular recommendation that systems examine our
 positive aspects are included in the practice, while other applications on the negative aspects and think
 about how we can fix it based on user feedback, and develop software for developing the negative aspects.
 Especially to provide personalization, unlike other recommendation systems.
 
-### References
+## References
 ###### [1] V.K, Muneer & K P, Dr. (2020). The evolution of travel recommender systems: A comprehensive review. Malaya Journal of Matematik. 8. 10.26637/MJM0804/0075.
 
 ###### [2] C. A. Gomez-Uribe and N. Hunt, The Netflix recommender system: Algorithms, business value, and innovation, TMIS, 2016.
