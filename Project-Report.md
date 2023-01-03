@@ -1,4 +1,104 @@
 # Table of Contents
+Abstract 
+1. Introduction
+1.1 Motivation
+1.2 Problem Statement
+1.3 Solution Statement
+2. Literature Review
+2.1 Introduction
+2.2 Related Work Overview
+2.2.1 Google Maps
+2.2.2 Travel Shop Turkey
+2.2.3 City Mapper
+2.2.4 LiveTrekker
+2.2.5 Time Out
+2.2.6 Zomato
+2.3. Summary
+3. Software Requirement Spesification(SRS)
+3.1 Introduction
+3.1.1 Purpose
+3.1.2 Scope of Project
+3.1.3 Glossary
+3.2 Overall Description
+3.2.1 Product Perspective
+3.2.1.1 Development Methodology
+3.2.2 User Characteristics
+3.2.2.1 Admin
+3.2.2.2 User
+3.3 Requirements Specification
+3.3.1 External Interface Requirements
+3.3.1.1 User Interface
+3.3.1.2 Hardware Interfaces
+3.3.1.3 Software Interfaces
+3.3.1.4 Communications Interfaces
+3.3.2 Functional Requirements
+3.3.2.1 Open Page
+3.3.2.2 Register Page
+3.3.2.3 Member Login Page
+3.3.2.4 Admin Login
+3.3.2.5 Setting Profile
+3.3.2.6 Recent Places
+3.3.2.7 Add Favorites To Visit
+3.3.2.8 Showing Current Location
+3.3.2.9 Setting Radius Value
+3.3.2.10 GPS Services
+3.3.2.11 Showing Recommended Places
+3.3.2.12 Creating Path
+3.3.2.13 Add Stop
+3.3.2.14 Commenting and Rating
+3.3.2.15 Deleting Comments and Ratings
+3.3.2.16 Add Place Photo
+3.3.2.17 Delete Inappropriate Content
+3.3.2.18 Adding to the Blacklist
+3.3.3 Software System Attributes
+3.3.3.1 Portability
+3.3.3.2 Usability
+3.3.3.3 Reliability
+3.3.3.4 Availability
+3.3.3.5 Security
+4. Software Design Documentation(SDD)
+4.1 Introduction
+4.1.1 Purpose
+4.1.2 Overview
+4.1.3 Definitions and Acronyms Abbreviations
+4.2 Architecture Design
+4.2.1 Approach
+4.2.2 Class Diagram
+4.2.2.1 Registration
+4.2.2.2 Account
+4.2.2.3 Profile
+4.2.2.4 Administrator
+4.2.2.5 User
+4.2.2.6 Favorites
+4.2.2.7 Message
+4.2.2.8 Recent Places
+4.2.2.9 Recommended Places
+4.2.2.10 Post
+4.2.2.11 Location Manager
+4.2.2.12 Location
+4.2.2.13 Network
+4.2.3 Sequence Diagrams
+4.2.3.1 Register Page
+4.2.3.2 Login Page
+4.2.4 Activity Diagram
+4.2.4.1 Admin
+4.2.4.2 Profile
+4.2.4.3 Visit Place
+4.3 User Interface Design
+4.3.1 Open Page
+4.3.2 Register Page
+4.3.3 Login Page
+4.3.4 Main Page Top
+4.3.5 Main Page Down
+4.3.6 Message
+4.3.7 Profile
+4.3.8 Settings
+4.4 Constraints
+4.4.1 Time
+4.4.2 Performance
+4.4.3 Application Constraints
+5. Conclusion
+References
 
 # Abstract
 
@@ -126,7 +226,7 @@ about how we can fix it based on user feedback, and develop software for develop
 Especially to provide personalization, unlike other recommendation systems.
 
 # 3. SOFTWARE REQUIREMENT SPECIFICATION(SRS)
-## 3.1 INTRODUCTION
+## 3.1 Introduction
 
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
@@ -157,7 +257,7 @@ Android- A mobile operating system created by America; Google.
 
 Dart-Dart is an Open-Source, client-side programming language.
 
-## 3.2 OVERALL DESCRIPTION
+## 3.2 Overall Description
 
 ### 3.2.1 Product Perspective
 Recommendation System for Travelers project that has the purpose of recommending places to visit such as historical places, natural environments, etc. This section will give an overview of the system. The system is made to specify and organize the details to be done in the project. 
@@ -180,7 +280,7 @@ There are two types of users that interact with the system: admin and user.
 •	Users must have internet access and any mobile device to use the application.
 •	The user must activate GPS for giving the system to the current location.
 
-## 3.3 REQUIREMENTS SPECIFICATION
+## 3.3 Requirements Specification
 
 ### 3.3.1 External Interface Requirements 
 
@@ -1033,7 +1133,7 @@ Functions:
 
 -	add_recent_places(): Function where the user adds previously visited places.
 
-### 2.2.9 Recommended Places
+#### 4.2.2.9 Recommended Places
 
 ![recomm](https://user-images.githubusercontent.com/59308946/210108263-bce7a591-8a1f-4699-a747-66b936132ac4.jpeg)
 
@@ -1098,7 +1198,7 @@ Fields:
 
 -	longitude: the longitude of the location.
 
-### 2.2.13 Network
+#### 4.2.2.13 Network
 
 ![network](https://user-images.githubusercontent.com/59308946/210108325-191f8d19-f6da-4d8e-bf02-0c8502cf93f6.jpeg)
 
