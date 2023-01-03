@@ -14,9 +14,9 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 ## 1.3 Definitions and Acronyms Abbreviations
 
-•	Android:
+•	Android: A mobile operating system based on a modified version of the Linux kernel and other open-source software.
 
-•	IOS: 
+•	IOS: A mobile operating system created and developed by Apple.
 
 •	User: Any user character that is yet to register to the system.
 
