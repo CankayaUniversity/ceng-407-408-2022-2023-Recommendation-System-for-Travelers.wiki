@@ -38,11 +38,7 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 ## 1.4 References
 
-•	https://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
-
-•	https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf
-
-•	https://lucid.app/documents#/documents?folder_id=home 
+ 
 
 # 2 ARCHITECTURE DESIGN
 
@@ -287,3 +283,10 @@ As our project is a mobile project that is going to run in Users phones our proj
 
 -The maximum distance that a map can be drawn is approximately 20 kilometers. Real value of distance to be confirmed later.
 
+## 5 References
+
+•	https://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+
+•	https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf
+
+•	https://lucid.app/documents#/documents?folder_id=home
