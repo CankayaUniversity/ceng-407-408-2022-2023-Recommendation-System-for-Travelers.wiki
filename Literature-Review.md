@@ -1,4 +1,4 @@
-# Recommendation System for Travelers
+## Recommendation System for Travelers
 ## Literature Review
 #### Taha Koyutürk, Abdullah Ömür Şenocak, Ceren Eroğlu, Hüseyin Dikbasan, Pelin Su Gök
 
