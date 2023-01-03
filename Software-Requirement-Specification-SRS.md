@@ -3,10 +3,12 @@
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
 ## 1.1 Purpose
+
 The purpose of the document is to give a detailed description of the requirements for the “Recommendation System for Travelers” project. This application aims that users who will use the application called “Travelers” can easily find the places they can visit, share and evaluate from the people who are interested in traveling. This document describes the requirement of the project in detail.
 
 
 ## 1.2 Scope of Project
+
 “Recommendation system for Travelers” is a GPS-Based mobile application that helps users to find and discover new historical places or natural areas based on the user's current GPS location and recommending places to go. There are other features such as the application drawing a route for the specified location and users can upload and share photos to the system. This information will form the basis for the recommended results displayed to the user. The administrator also uses this application to manage the system and limit inappropriate or prohibited posts by the social platform and delete users from the platform when necessary. In addition, if there is a malfunction in the application structure, the administrator can directly handle and manage the situation.
 System information is stored in a web-based data store. System information is stored in a web-based data store. The stored data is filtered and transferred to the user interface and used. In addition, the GPS of the device used by the user must be turned on for the user's instant location to be known by the system. While the GPS shows the instant location, the system suggests and shows the details of the nearby areas by taking the instant location data from the user according to the radius range determined by the user.
 
@@ -14,11 +16,17 @@ System information is stored in a web-based data store. System information is st
 ## 1.3 Glossary
 
 API –API stands for Application Programming Interface.
+
 Geolocation – the process or technique of identifying the geographical location of a person or device by means of digital information processed via the internet.
+
 User-A person who uses or operates something.
+
 Flutter-Flutter is an Open-Source UI SDK developed by Google.
+
 IOS- A mobile operating system created by Apple.
+
 Android- A mobile operating system created by America; Google.
+
 Dart-Dart is an Open-Source, client-side programming language.
 
 # 2 OVERALL DESCRIPTION
@@ -28,7 +36,7 @@ Recommendation System for Travelers project that has the purpose of recommending
 
 
 ### 2.1.1 Development Methodology
-For developing the project, we have planned to use the Waterfall software development methodology, as known as the Waterfall model. The waterfall model uses a logical progression of SDLC steps for a project, similar to the direction water flows over the edge of a cliff. The main advantages of the Waterfall Model can be summarized as follows; Simple planning and control possibilities. Using this solution, we planned to divide the project into equal parts in our group and to unite it after everyone did the task given in their field according to the determined requirements.
+For developing the project, we have planned to use the Waterfall software development methodology, as known as the Waterfall model. The waterfall model uses a logical progression, similar to the direction water flows over the edge of a cliff. We planned to divide the project into equal parts in our group and to unite it after everyone did the task given in their field according to the determined requirements.
 
 
 
