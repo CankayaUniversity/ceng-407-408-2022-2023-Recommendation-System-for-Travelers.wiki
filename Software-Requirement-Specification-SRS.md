@@ -1,4 +1,5 @@
 # 1 INTRODUCTION
+
 A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
 
 ## 1.1 Purpose
@@ -11,6 +12,7 @@ System information is stored in a web-based data store. System information is st
 
 
 ## 1.3 Glossary
+
 API –API stands for Application Programming Interface.
 Geolocation – the process or technique of identifying the geographical location of a person or device by means of digital information processed via the internet.
 User-A person who uses or operates something.
@@ -19,12 +21,7 @@ IOS- A mobile operating system created by Apple.
 Android- A mobile operating system created by America; Google.
 Dart-Dart is an Open-Source, client-side programming language.
 
-
-## 1.4 Overview of Document
-The second part of the document describes the functionalities of the Recommendation System for Travelers. Informal requirements are described, and it is a context for technical requirement specification in the Requirement Specification chapter.
-
 # 2 OVERALL DESCRIPTION
-
 
 ## 2.1 Product Perspective
 Recommendation System for Travelers project that has the purpose of recommending places to visit such as historical places, natural environments, etc. This section will give an overview of the system. The system is made to specify and organize the details to be done in the project. 
@@ -52,20 +49,27 @@ There are two types of users that interact with the system: admin and user.
 ## 3.1 External Interface Requirements 
 
 ### 3.1.1 User Interface
-The user interface must be easy-to-use and clear, because the app's target users are general users, and for that reason, the possible errors should be minimized. In case of an error, error messages should be clear and understandable. The user interface should be designed in such a way that user can clearly show their current location on the map and the places they want to go or are recommended by the app. The target user of this app are people who are indecisive about where to see when traveling. 
+
+The user interface must be easy-to-use and clear, because the app's target users are general users, and for that reason, the possible errors should be minimized. In case of an error, error messages should be clear and understandable. The user interface should be designed in such a way that user can clearly show their current location on the map and the places they want to go or are recommended by the app. The target user of this app are people who are indecisive about where to see when traveling.
+
+Flexibility and efficiency, Aesthetic and minimalist design, Help and documentation, as well as a design for the user to better use the given design is being applied.
 
 
 ### 3.1.2 Hardware Interfaces 
-The project is a mobile-based application. The client-side application will be developed as an Android and IOS application. To use the application user must have an Android or IOS-based operating system device. Also, if the user wants to add a photo of the places they visited, a camera may be needed. There will also be a database to store the places that will be recommended to the users.
+
+The project is a mobile-based application. The client-side application will be developed as an Android and IOS application. To use the application user must have an Android or IOS-based operating system device. Also, if the user wants to add a photo of the places they visited, a camera may be needed. 
 
 
 ### 3.1.3 Software Interfaces 
-To develop the application, Flutter is the main programming language for the app because the application will support Android and IOS. Also, Visual Studio Code will be used as IDE. To develop this application, Google’s own database Google API will be used. 
+
+To develop the application, Flutter is the main programming language for the app because the application will support Android and IOS. To develop this application, Google’s own database Google API will be used. Also, we are using GPS for location services.
 
 ### 3.1.4 Communications Interfaces 
-There is an internet connection and enabled GPS service is required to run this software.
+
+In order to send the user's instant location to the system, the user's internet and gps system must enabled.
 
 ## 3.2 Functional Requirements
+
 ### 3.2.1 Open Page
 
 •	Register
@@ -718,7 +722,7 @@ This application will be available on Google Play Store and also AppStore.
 ### 3.3.5 Security
 The system shall be designed with a level of security appropriate for the sensitivity of information enclosed in the database. More interaction is needed with client about the volatility of the information. The only requirements that could be implemented are encrypting the database and/or making the database password-protected, by user’s request.
 
-# 4 References
+# 4 REFERENCES
 
 	[1] Google Maps Platform | https://developers.google.com/maps/documentation
 	[2] Overview of GPS-Based Mobile Apps | https://www.cogniteq.com/blog/overview-gps-based-mobile-apps-types-features-technologies#:~:text=GPS%20technology%20in%20mobile%20app,Uber%2C%20Lyft%2C%20and%20Curb.
