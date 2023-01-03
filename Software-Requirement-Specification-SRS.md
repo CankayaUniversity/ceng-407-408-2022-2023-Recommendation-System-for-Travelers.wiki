@@ -17,7 +17,7 @@ System information is stored in a web-based data store. System information is st
 
 API –API stands for Application Programming Interface.
 
-Geolocation – the process or technique of identifying the geographical location of a person or device by means of digital information processed via the internet.
+Geolocation – the process or technique of identifying the geographical location of a person or device using digital information processed via the internet.
 
 User-A person who uses or operates something.
 
@@ -60,7 +60,7 @@ There are two types of users that interact with the system: admin and user.
 
 The user interface must be easy-to-use and clear, because the app's target users are general users, and for that reason, the possible errors should be minimized. In case of an error, error messages should be clear and understandable. The user interface should be designed in such a way that user can clearly show their current location on the map and the places they want to go or are recommended by the app. The target user of this app are people who are indecisive about where to see when traveling.
 
-Flexibility and efficiency, Aesthetic and minimalist design, Help and documentation, as well as a design for the user to better use the given design is being applied.
+Flexibility and efficiency, Aesthetic and minimalist design, Help and documentation, as well as a design for the user to better use the given design, is being applied.
 
 
 ### 3.1.2 Hardware Interfaces 
@@ -74,7 +74,7 @@ To develop the application, Flutter is the main programming language for the app
 
 ### 3.1.4 Communications Interfaces 
 
-In order to send the user's instant location to the system, the user's internet and gps system must enabled.
+In order to send the user's instant location to the system, the user's internet and GPS system must be enabled.
 
 ## 3.2 Functional Requirements
 
@@ -82,7 +82,7 @@ In order to send the user's instant location to the system, the user's internet 
 
 •	Register
 
-•	Login as User
+•	Login as a User
 
 •	Login as Admin
 
@@ -138,7 +138,7 @@ Overview:
 Related Use Cases: UC – 1
 
 Pre-Conditions:
-- Users must login to the register page.
+- Users must log in to the register page.
 - Users should not be registered in the system before
 Post-Conditions:
 - When users fill in the required information correctly, they are successfully registered in the system.
@@ -176,7 +176,7 @@ Pre-Conditions:
 Post-Conditions:
 - If the user has entered the correct “Username” and “Password”, she/he logs into the system.
 Flow Description:
-- Users fill in the username and password section that appears on the screen after pressing the login button.
+- Users fill in the username and password section on the screen after pressing the login button.
 - The system checks the information entered by the users.
 	- If there is an error, it is indicated on the screen. Re-enters user information.
 	 Alternative Flow Description:
@@ -250,7 +250,7 @@ Flow Description:
 - If the user wants to change their username, they click the “change username” button.
 -When the users make changes to their profile or add something new, they should press the save button.
 Alternative Flow Description
-- If the user does not press on the “save” button the settings they have changed, the system will continue to use the user’s default settings.
+- If the user does not press the “save” button on the settings they have changed, the system will continue to use the user’s default settings.
 
 ### 3.2.6 Recent Places 
 
@@ -493,7 +493,7 @@ Post-Conditions:
 
 Flow Description:
 - After logging into the application, the user should open the slider at the bottom of the map to choose the place s/he wants to go.
-- When its slider, the user should write the location of the user and the place s/he wants to go into the spaces.
+- When it's slider, the user should write the location of the user and the place s/he wants to go into the spaces.
 - When the locations are entered correctly the “Create Path” button should be clicked.
 - After pressing the button, the system creates the shortest route from the user’s current location to the location they want to go and displays it on the map.
 - When the user reaches the place s/he wants to go, the message that s/he has reached that place.
@@ -556,7 +556,7 @@ Actors: Users, System
 
 Overview:
 
-In this use case, users can comment and rate the places they go and publish these comments, and rate with other users.
+In this use case, users can comment and rate the places they go and publish these comments and rate with other users.
 
 Related Use Cases: UC- 1, UC-3
 
@@ -608,7 +608,7 @@ Post-Conditions:
 - When the user presses the “Delete Comment” or “Delete Rating” button, the selected content will be deleted.
 Flow Description:
 -User clicks the "Delete Comment" or "Delete Rating" button
--A message is shown to the user asking the question "Are you sure you want to delete the content".
+-A message is shown to the user asking, "Are you sure you want to delete the content".
 -The selected content will be deleted if the user confirms their choice.
 Alternative Flow Description:
 - If the user's comment has been deleted by the admin, a message should be sent to the user stating this.
@@ -698,7 +698,7 @@ Use Case Number: UC-18
 Actors: Admin, System
 
 Overview:
-In this case, Admin can delete users if user makes an inappropriate action on the system.
+In this case, Admin can delete users if the user makes an inappropriate action on the system.
 
 Related Use Cases: UC-4, UC-17
 
@@ -728,7 +728,7 @@ Reliability is one of the key attributes of the system. Back-ups will be made re
 ### 3.3.4 Availability
 This application will be available on Google Play Store and also AppStore.
 ### 3.3.5 Security
-The system shall be designed with a level of security appropriate for the sensitivity of information enclosed in the database. More interaction is needed with client about the volatility of the information. The only requirements that could be implemented are encrypting the database and/or making the database password-protected, by user’s request.
+The system shall be designed with a level of security appropriate for the sensitivity of information enclosed in the database. More interaction is needed with the client about the volatility of the information. The only requirements that could be implemented are encrypting the database and/or making the database password-protected, by the user’s request.
 
 # 4 REFERENCES
 
