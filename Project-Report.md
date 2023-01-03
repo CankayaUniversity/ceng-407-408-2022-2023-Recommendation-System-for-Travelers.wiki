@@ -698,7 +698,7 @@ Flow Description:
 - If the user wants to comment and rate the place s/he went, s/he should press the “Comment & Rate” button.
 - After pressing the button, the user can write a comment in the box that appears.
 - The user can rate the place one to five stars.
--When the user presses the “Publish” button, their comment and rating are published so that everyone can see it.
+-When the user presses the “Publish” button, their comment and rating are published so that everyone can see them.
 Alternative Flow Description:
 -If the user has not visited that place before, they cannot make comments or give ratings.
 
@@ -884,7 +884,7 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 •	Administrator: The user character that supervised the system and is a registered administration user.
 
-•	Firebase:  Provides detailed documentation and cross-platform SDKs to help you build and ship apps on Android, and iOS.
+•	Firebase:  Provides detailed documentation and cross-platform SDKs to help you build and ship apps on Android and iOS.
 
 •	GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.
 
@@ -1191,7 +1191,7 @@ As our project is a mobile project that is going to run on users' phones our pro
 
 -User can only use approximately 5000 words when giving a review. The real value of the word is to be confirmed later.
 
--The maximum distance that a map can be drawn is approximately 20 kilometers. The real value of distance is to be confirmed later.
+-The maximum distance that a map can be drawn is approximately 20 kilometers. The real value of the distance is to be confirmed later.
 
 
 # 5. CONCLUSION
