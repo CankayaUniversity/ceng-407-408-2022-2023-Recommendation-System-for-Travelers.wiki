@@ -126,24 +126,24 @@ about how we can fix it based on user feedback, and develop software for develop
 Especially to provide personalization, unlike other recommendation systems.
 
 ## References
-###### [1] V.K, Muneer & K P, Dr. (2020). The evolution of travel recommender systems: A comprehensive review. Malaya Journal of Matematik. 8. 10.26637/MJM0804/0075.
+[1] V.K, Muneer & K P, Dr. (2020). The evolution of travel recommender systems: A comprehensive review. Malaya Journal of Matematik. 8. 10.26637/MJM0804/0075.
 
-###### [2] C. A. Gomez-Uribe and N. Hunt, The Netflix recommender system: Algorithms, business value, and innovation, TMIS, 2016.
+[2] C. A. Gomez-Uribe and N. Hunt, The Netflix recommender system: Algorithms, business value, and innovation, TMIS, 2016.
 
-###### [3] Kenteris, Michael & Gavalas, Damianos & Mpitziopoulos, Aristides. (2010). A Mobile tourism recommender system. Proceedings - IEEE Symposium on Computers and Communications. 840-845. 10.1109/ISCC.2010.5546758.
+[3] Kenteris, Michael & Gavalas, Damianos & Mpitziopoulos, Aristides. (2010). A Mobile tourism recommender system. Proceedings - IEEE Symposium on Computers and Communications. 840-845. 10.1109/ISCC.2010.5546758.
 
-###### [4] L R, Roopesh & Bomatpalli, Tulasi. (2019). A Survey of Travel Recommender System. 10.13140/RG.2.2.34775.32168.
+[4] L R, Roopesh & Bomatpalli, Tulasi. (2019). A Survey of Travel Recommender System. 10.13140/RG.2.2.34775.32168.
 
-###### [5] https://bujuyollarda.com/en-iyi-seyahat-uygulamalari/
+[5] https://bujuyollarda.com/en-iyi-seyahat-uygulamalari/
 
-###### [6] https://travelshopturkey.com/
+[6] https://travelshopturkey.com/
 
-###### [7] https://www.neredekal.com/blog/her-gezginin-mutlaka-kullanmasi-gereken-16-seyahat-uygulamasi/
+[7] https://www.neredekal.com/blog/her-gezginin-mutlaka-kullanmasi-gereken-16-seyahat-uygulamasi/
 
-###### [8] https://www.bizevdeyokuz.com/en-iyi-seyahat-uygulamalari/
+[8] https://www.bizevdeyokuz.com/en-iyi-seyahat-uygulamalari/
 
-###### [9] Gavalas, Damianos & Konstantopoulos, Charalampos & Mastakas, Konstantinos & Pantziou, Grammati. (2014). Mobile Recommender Systems in Tourism. Journal of Network and Computer Applications. 39. 319–333. 10.1016/j.jnca.2013.04.006.
+[9] Gavalas, Damianos & Konstantopoulos, Charalampos & Mastakas, Konstantinos & Pantziou, Grammati. (2014). Mobile Recommender Systems in Tourism. Journal of Network and Computer Applications. 39. 319–333. 10.1016/j.jnca.2013.04.006.
 
-###### [10] Park, Deuk-Hee & Kim, Hyea-Kyeong & Choi, Il-Young & Kim, Jae Kyeong. (2011). A Literature Review and Classification of Recommender Systems on Academic Journals. Journal of Intelligence and Information Systems. 17.
+[10] Park, Deuk-Hee & Kim, Hyea-Kyeong & Choi, Il-Young & Kim, Jae Kyeong. (2011). A Literature Review and Classification of Recommender Systems on Academic Journals. Journal of Intelligence and Information Systems. 17.
 
-###### [11] Gironacci, Irene. (2021). Literature Review of Recommendation Systems. 10.4018/978-1-7998-4339-9.ch009.
+[11] Gironacci, Irene. (2021). Literature Review of Recommendation Systems. 10.4018/978-1-7998-4339-9.ch009.
