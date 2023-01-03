@@ -1,10 +1,11 @@
 # Recommendation System for Travelers
 ## Literature Review
-### Taha Koyutürk, Abdullah Ömür Şenocak, Ceren Eroğlu, Hüseyin Dikbasan, Pelin Su Gök
-### Çankaya Üniversitesi Bilgisayar Mühendisliği Bölümü
-### c1811044@student.cankaya.edu.tr, c1811403@student.cankaya.edu.tr, c1811029@student.cankaya.edu.tr,
-### c1611014@student.cankaya.edu.tr, c2011405@student.cankaya.edu.tr
-Abstract
+Taha Koyutürk, Abdullah Ömür Şenocak, Ceren Eroğlu, Hüseyin Dikbasan, Pelin Su Gök
+Çankaya Üniversitesi Bilgisayar Mühendisliği Bölümü
+c1811044@student.cankaya.edu.tr, c1811403@student.cankaya.edu.tr, c1811029@student.cankaya.edu.tr,
+c1611014@student.cankaya.edu.tr, c2011405@student.cankaya.edu.tr
+
+### Abstract
 Travel has always been an innate desire of human beings. These days travel and adventure have become the most
 trending entertainment as well. With the development of information technology and social media, there are
 numerous possibilities and opportunities in fetching suited information that can yield to setting up an appropriate
@@ -19,8 +20,10 @@ and views/ratings of peer users.
 This survey reviews mobile tourism recommendation systems and provides insights into their offered services. We
 conducted a detailed review and chronological evolutions of various methods and techniques used in the travel
 and tourism sector and compared them to our project.
+
 Keywords: Recommendation system, Types of the recommendation system, Travel, and Tourism
-1. Introduction
+
+### 1. Introduction
 The explosive growth of online environments has made the issue of information search and selection
 increasingly cumbersome; users are overwhelmed by options that they may not have the time or knowledge
 to assess. . According to Google statistics, about 80 percent of people seek information
@@ -33,8 +36,8 @@ opportunities for the evolution of innovative personalized services.
 Recommender Systems were implemented in many domains like Social websites like Facebook,
 Entertainment like Netflix, and YouTube, Ecommerce like Amazon, and Flipkart, In Travel domains like
 TripAdvisor, and Trivago. [4]
-2. Popular Recommendation Systems Overview
-2.1 Google Maps
+### 2. Popular Recommendation Systems Overview
+#### 2.1 Google Maps
 Navigation is the first thing that comes to mind when it comes to route planning, Google Maps is an
 indispensable part of our travels. Features such as adding your destination to the favorites on the application,
 and adding multiple stops to your route are our favorite aspects. You can also use Google Maps as an offline
