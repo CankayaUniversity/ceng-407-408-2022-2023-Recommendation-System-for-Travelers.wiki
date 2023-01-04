@@ -1,5 +1,11 @@
 # Abstract
 
+In general, people like to travel, see new places, explore and share the memories they have spent there with people by photographing them. We see this a lot on social media. Based on this idea, we thought to collect and develop these activities together thanks to our mobile application Dec. Users using this application can recommend the places they visit to other users by voting, sharing photos, commenting. They can photograph their memories of these places and share them with people on their profile. In addition, our application is similar to the places that users visit, it can recommend places that the user may like depending on their location and, if desired by the user, it can draw a road map so that October can easily go to the proposed location. In this way, users in the system can see more places, discover more different places and also share the locations they have visited with users.
+
+# Özet
+
+Genel olarak insanlar gezmeyi, yeni yerler görmeyi,keşfetmeyi ve oralarda geçirdikleri anıları fotoğraflayarak insanlarla paylaşmayı severler. Buna sosyal medyadada çok gez görmekteyiz. Bu düşünceden yola çıkarak bu aktiviteleri mobil uygulamamız sayesinde bir araya toplayıp geliştirmeyi düşündük. Bu uygulamayı kullanan kullanıcılar gezdiği yerleri oylayıp, fotoğraf paylaşıp, yorum yaparak diğer kullanıcılara önerebilirlerler. Bu yerlerdeki anılarını fotoğraflayıp profilinde insanlarla paylaşabilirler. Ek olarak uygulamamız kullanıcıların gezdiği yerlere benzer, kullanıcının beğenebileceği yerleri konumlarına bağlı olarak önerebilir ve eğer kullanıcı tarafından istenirse önerilen konuma rahatlıkla gidebilmesi için bir yol haritası çizebilir. Bu sayede sistemdeki kullanıcılar daha fazla yer görebilir, daha farklı yerler keşfedebilir ve ayriyeten ziyaret ettikleri konumları kullanıcılarla da paylaşabilirler.
+
 # 1. INTRODUCTION
 ## 1.1 Motivation
 Over the years, sociability among people, recommendations on the internet and interest and sharing in places evaluated, the more widespread social media, travel planning have increased a lot. In this regard, there is no mobile application that combines all these features and more. This situation made us think about the mobile application we made during the project process.
