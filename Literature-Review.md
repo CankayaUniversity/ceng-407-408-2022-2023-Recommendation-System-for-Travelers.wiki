@@ -68,15 +68,15 @@ Contrary to explicit feedback, gathering implicit input doesn't require user inv
 To improve prediction quality, hybrid feedback employs both explicit and implicit feedback. The system must be able to gather both explicit and implicit feedback from users to employ the hybrid method.
 ### 2.3 Mobile Application Development
 A mobile application, more known simply as "an app," is a category of application software created specifically to run on mobile devices like smartphones and tablets. Similar services to those accessed on PCs are routinely made available to consumers through mobile applications. Mobile devices have grown in popularity in recent years thanks to their cheaper prices and compact, stylish design. Developers now face additional challenges as a result of the rise in popularity of mobile devices, including how to handle increases in bandwidth and how to adapt old codebases to run on a screen that is ten times smaller than it was intended to.
-### 2.3.1 Java
+#### 2.3.1 Java
 A variety of apps can be created using the flexible and strong programming language Java. It can be used on any platform, including iOS and Android, because it is platform-independent. It's vital to understand that iPhones do not run the Java Virtual Machine due to iOS. Compiling the Java input to the Objective-C code allows you to get around this restriction, though.
 
-### 2.3.2 Dart
+#### 2.3.2 Dart
 Dart is a programming language that forms the basis of Flutter, it’s created for client development, including web and mobile app development. It was created by Google and may be used to create desktop and server apps.
 It is a class-based, garbage-collected, object-oriented language with C-style syntax. It supports type inference, interfaces, mixins, abstract classes, and reified generics, and can be compiled to either machine code or JavaScript.
-### 2.3.3 Objective-C
+#### 2.3.3 Objective-C
 A general-purpose, object-oriented programming language called Objective-C enhances the C programming language with Smalltalk-like messaging. Early in the 1980s, Brad Cox and Tom Love created the original version. Up to the release of the Swift programming language in 2014, Objective-C was the preferred programming language utilized, supported, and pushed by Apple for the creation of macOS and iOS applications.
-### 2.3.4 Swift
+#### 2.3.4 Swift
 Swift is a multi-paradigm, general-purpose programming language that was created by Apple Inc. and the open-source community. Swift was created as a replacement for Apple's previous programming language Objective-C, which had been mostly untouched since the early 1980s and lacked modern language capabilities. Swift was first released in 2014.
 
 ## 4. Related Work Overview
