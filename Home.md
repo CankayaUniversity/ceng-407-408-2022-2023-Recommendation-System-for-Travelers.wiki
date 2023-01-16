@@ -23,7 +23,7 @@ Hüseyin Dikbasan - 201611014
 
 [Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
 
-[Software Requirement Specification - SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Requirement-Specification)
+[Software Requirement Specification - SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Requirement-Specification-SRS)
 
 
 [Software Design Documentation - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Design-Documentation---SDD)
