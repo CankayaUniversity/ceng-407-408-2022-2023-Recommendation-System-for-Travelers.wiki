@@ -4,8 +4,7 @@
 
 #### Çankaya Üniversitesi Bilgisayar Mühendisliği Bölümü
 ##### c1811044@student.cankaya.edu.tr, c1811403@student.cankaya.edu.tr, c1811029@student.cankaya.edu.tr,
-
-##### c1611014@student.cankaya.edu.tr, c2011405@student.cankaya.edu.tr
+c1611014@student.cankaya.edu.tr, c2011405@student.cankaya.edu.tr
 
 ## Abstract
 Travel has always been an innate desire of human beings. These days travel and adventure have become the most
