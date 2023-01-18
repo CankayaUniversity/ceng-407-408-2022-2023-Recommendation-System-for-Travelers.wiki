@@ -3,7 +3,10 @@
 #### Taha Koyutürk, Abdullah Ömür Şenocak, Ceren Eroğlu, Hüseyin Dikbasan, Pelin Su Gök
 
 #### Çankaya Üniversitesi Bilgisayar Mühendisliği Bölümü
-##### c1811044@student.cankaya.edu.tr, c1811403@student.cankaya.edu.tr, c1811029@student.cankaya.edu.tr,
+#####
+c1811044@student.cankaya.edu.tr,
+c1811403@student.cankaya.edu.tr,
+c1811029@student.cankaya.edu.tr,
 c1611014@student.cankaya.edu.tr,
 c2011405@student.cankaya.edu.tr
 
