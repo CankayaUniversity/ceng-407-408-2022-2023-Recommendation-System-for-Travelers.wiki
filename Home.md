@@ -29,4 +29,4 @@ Hüseyin Dikbasan - 201611014
 
 [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/98500858037cf8f2f1d7e698b5c4b84b11c6c4bc/2022-05-RecommendationSystemforTravelers.pdf)
 
-[407-Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/298d9c79e2970fb8d1b1db21aaa1760a03f99522/407-Rec4trav.pdf)
+[407-Project Presentation]
