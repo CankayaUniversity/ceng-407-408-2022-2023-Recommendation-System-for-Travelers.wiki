@@ -17,7 +17,7 @@ Ceren Eroğlu - 201811029
 Hüseyin Dikbasan - 201611014
 # Contents:
 
-## 407-Innovative System Design and Development I
+### 407-Innovative System Design and Development I
 [407-Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Project-Work-Plan)
 
 [407-Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Literature-Review)
@@ -32,6 +32,6 @@ Hüseyin Dikbasan - 201611014
 
 [407-Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/298d9c79e2970fb8d1b1db21aaa1760a03f99522/407-Rec4trav.pdf)
 
-## 408-Innovative System Design and Development II
+### 408-Innovative System Design and Development II
 
-[408-Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers.wiki.git)
+[408-Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Project-Work-Plan)
