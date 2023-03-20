@@ -18,15 +18,15 @@ Hüseyin Dikbasan - 201611014
 # Contents:
 
 ### 407-Innovative System Design and Development I
-[407-Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Project-Work-Plan)
+[407-Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Project-Work-Plan)
 
-[407-Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Literature-Review)
+[407-Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Literature-Review)
 
 [407-Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
 
-[407-Software Requirement Specification - SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Requirement-Specification-SRS)
+[407-Software Requirement Specification - SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Software-Requirement-Specification-SRS)
 
-[407-Software Design Documentation - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Design-Documentation---SDD)
+[407-Software Design Documentation - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Software-Design-Documentation---SDD)
 
 [407-Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/98500858037cf8f2f1d7e698b5c4b84b11c6c4bc/2022-05-RecommendationSystemforTravelers.pdf)
 
