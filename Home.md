@@ -17,16 +17,16 @@ Ceren Eroğlu - 201811029
 Hüseyin Dikbasan - 201611014
 # Contents:
 
-[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Project-Work-Plan)
+[407-Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Project-Work-Plan)
 
-[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Literature-Review)
+[407-Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Literature-Review)
 
-[Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
+[407-Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
 
-[Software Requirement Specification - SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Requirement-Specification-SRS)
+[407-Software Requirement Specification - SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Requirement-Specification-SRS)
 
-[Software Design Documentation - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Design-Documentation---SDD)
+[407-Software Design Documentation - SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Design-Documentation---SDD)
 
-[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/98500858037cf8f2f1d7e698b5c4b84b11c6c4bc/2022-05-RecommendationSystemforTravelers.pdf)
+[407-Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/98500858037cf8f2f1d7e698b5c4b84b11c6c4bc/2022-05-RecommendationSystemforTravelers.pdf)
 
 [407-Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/298d9c79e2970fb8d1b1db21aaa1760a03f99522/407-Rec4trav.pdf)
