@@ -175,3 +175,68 @@ In a city where you are going for the first time, you don't know where to eat an
 Our goal in this project is to plan and develop the popular recommendation that systems examine our positive aspects are included in the practice, while other applications on the negative aspects and think about how we can fix it based on user feedback, and develop software for developing the negative aspects. Especially to provide personalization, unlike other recommendation systems.
 While developing our application, we will use hybrid filtering, and explicit feedback. As a programming language, we will use flutter for Android devices, and Swift for Apple devices. For the database of our mobile application, we will use a NoSQL database, Firebase.
 
+## 8. References
+[1] V.K, Muneer & K P, Dr. (2020). The evolution of travel recommender systems: A comprehensive review. Malaya Journal of Matematik. 8. 10.26637/MJM0804/0075.
+
+[2] C. A. Gomez-Uribe and N. Hunt, The Netflix recommender system: Algorithms, business value, and innovation, TMIS, 2016.
+
+[3] Kenteris, Michael & Gavalas, Damianos & Mpitziopoulos, Aristides. (2010). A Mobile tourism recommender system. Proceedings - IEEE Symposium on Computers and Communications. 840-845. 10.1109/ISCC.2010.5546758.
+
+[4] L R, Roopesh & Bomatpalli, Tulasi. (2019). A Survey of Travel Recommender System. 10.13140/RG.2.2.34775.32168.
+
+[5] Isinkaye, Folasade Olubusola, Yetunde O. Folajimi, and Bolande Adefowoke Ojokoh. "Recommendation systems: Principles, methods and evaluation." Egyptian informatics journal 16.3 (2015): 261-273.
+
+[6] Das, Debashis, Laxman Sahoo, and Sujoy Datta. "A survey on recommendation system." International Journal of Computer Applications 160.7 (2017).
+
+[7] Shani, Guy, and Asela Gunawardana. "Evaluating recommendation systems." Recommender systems handbook (2011): 257-297.
+
+[8] Ko, Hyeyoung, et al. "A survey of recommendation systems: recommendation models, techniques, and application fields." Electronics 11.1 (2022): 141.
+
+[9] Lee, Tong Queue, Young Park, and Yong-Tae Park. "A time-based approach to effective recommender systems using implicit feedback." Expert systems with applications 34.4 (2008): 3055-3062.
+
+[10] Mitchell, Tom Michael. Machine learning. Vol. 1. New York: McGraw-hill, 2007.
+
+[11] Zhou, Zhi-Hua. Machine learning. Springer Nature, 2021.
+
+[12] Cunningham, Pádraig, Matthieu Cord, and Sarah Jane Delany. "Supervised learning." Machine learning techniques for multimedia: case studies on organization and retrieval (2008): 21-49.
+
+[13] Singh, Amanpreet, Narina Thakur, and Aakanksha Sharma. "A review of supervised machine learning algorithms." 2016 3rd International Conference on Computing for Sustainable Global Development (INDIACom). Ieee, 2016.
+
+[14] Montgomery, Douglas C., Elizabeth A. Peck, and G. Geoffrey Vining. Introduction to linear regression analysis. John Wiley & Sons, 2021.
+[15] LaValley, Michael P. "Logistic regression." Circulation 117.18 (2008): 2395-2399.
+
+[16] Webb, Geoffrey I., Eamonn Keogh, and Risto Miikkulainen. "Naïve Bayes." Encyclopedia of machine learning 15 (2010): 713-714.
+
+[17] Sun, Shiliang, and Rongqing Huang. "An adaptive k-nearest neighbor algorithm." 2010 seventh international conference on fuzzy systems and knowledge discovery. Vol. 1. IEEE, 2010.
+
+[18] Barlow, Horace B. "Unsupervised learning." Neural computation 1.3 (1989): 295-311.
+
+[19] Xu, Rui, and Donald Wunsch. "Survey of clustering algorithms." IEEE Transactions on neural networks 16.3 (2005): 645-678.
+
+[20] Kurita, Takio. "Principal component analysis (PCA)." Computer Vision: A Reference Guide (2019): 1-4.
+
+[21] Tukey, John W. Exploratory data analysis. Vol. 2. 1977.
+
+[22] Charland, Andre, and Brian Leroux. "Mobile application development: web vs. native." Communications of the ACM 54.5 (2011): 49-53.
+
+[23] McWherter, Jeff, and Scott Gowell. Professional mobile application development. John Wiley & Sons, 2012.
+
+[24] Gavalas, Damianos, and Daphne Economou. "Development platforms for mobile applications: Status and trends." IEEE software 28.1 (2010): 77-86.
+
+[25] Moskala, Marcin, and Igor Wojda. Android Development with Kotlin. Packt Publishing Ltd, 2017.
+
+[26] Bracha, Gilad. The Dart programming language. Addison-Wesley Professional, 2015.
+
+[27] García, Cristian González, et al. "Swift vs. objective-c: A new programming language." IJIMAI 3.3 (2015): 74-81.
+
+[28] Li, Yishan, and Sathiamoorthy Manoharan. "A performance comparison of SQL and NoSQL databases." 2013 IEEE Pacific Rim conference on communications, computers and signal processing (PACRIM). IEEE, 2013.
+
+[29] Mehta, Heeket, Pratik Kanani, and Priya Lande. "Google maps." International Journal of Computer Applications 178.8 (2019): 41-46.
+
+[30] Travel Shop Turkey, https://travelshopturkey.com/. Date Accessed: March 26, 2023.
+
+[31] Gavalas, Damianos & Konstantopoulos, Charalampos & Mastakas, Konstantinos & Pantziou, Grammati. (2014). Mobile Recommender Systems in Tourism. Journal of Network and Computer Applications. 39. 319–333. 10.1016/j.jnca.2013.04.006.
+
+[32] Park, Deuk-Hee & Kim, Hyea-Kyeong & Choi, Il-Young & Kim, Jae Kyeong. (2011). A Literature Review and Classification of Recommender Systems on Academic Journals. Journal of Intelligence and Information Systems. 17.
+
+
