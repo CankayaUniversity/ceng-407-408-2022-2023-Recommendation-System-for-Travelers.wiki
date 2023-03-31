@@ -60,11 +60,14 @@ Two types of users interact with the system: admin and user.
 
 ### 2.2.1 User
 •	Users must have internet access and any mobile device to use the application.
+
 •	The user must activate GPS for giving the system to the current location.
 
 ### 2.2.2	Admin
 •	Admin should know the system well and be able to intervene when necessary. 
+
 •	Admin must know how to use a computer and phone.
+
 •	Admins must have internet access and any mobile device to use the application.
 
 # 3 REQUIREMENTS SPECIFICATION
