@@ -63,7 +63,7 @@ Two types of users interact with the system: admin and user.
 
 •	The user must activate GPS for giving the system to the current location.
 
-### 2.2.2	Admin
+### 2.2.2 Admin
 •	Admin should know the system well and be able to intervene when necessary. 
 
 •	Admin must know how to use a computer and phone.
@@ -105,7 +105,7 @@ To send the user's instant location to the system, the user's internet and GPS m
 
 Use Case Diagram:
  
-![open_page](https://user-images.githubusercontent.com/81471364/229239024-2b36e3bc-65cd-459e-98fa-4e6bb248c9cb.png)
+![open_page](https://user-images.githubusercontent.com/81471364/229243274-bbb9185c-ec13-4734-952a-a17afdc75c70.png)
 
 Use Case Name: Open Page
 
@@ -135,7 +135,7 @@ Flow Description:
 
 Use Case Diagram:
  
-![register](https://user-images.githubusercontent.com/81471364/229239270-c733b7aa-2efa-4c4d-ace8-408abb9cc04d.png)
+![register_page](https://user-images.githubusercontent.com/81471364/229243381-71b152e0-bceb-4214-be7c-6e5135c4dd13.png)
 
 Use Case Name: Register Page
 
@@ -164,7 +164,7 @@ Flow Description:
 Alternative Flow Description
 - If the user has registered in the system before, the application gives a warning and is redirected to the login page.
 
-### 3.2.3 Login Page
+### 3.2.3 User Login Page
 
 •	Login
 
@@ -174,9 +174,9 @@ Alternative Flow Description
 
 Use Case Diagram: 
  
-![login_page](https://user-images.githubusercontent.com/81471364/229239402-6d7c418d-4e7a-4481-a604-25384d04c4ae.png)
+![user_login_page](https://user-images.githubusercontent.com/81471364/229243455-a93a03f1-8b71-4476-b585-eb74bf4d901c.png)
 
-Use Case Name: Login Page
+Use Case Name: User Login Page
 
 Use Case Number: UC – 3
 
@@ -205,7 +205,39 @@ Alternative Flow Description:
 - The system sends a password change mail to the user’s e-mail.
 - The user can reset his password in line with the incoming mail.
 
-### 3.2.4 Setting Profile
+### 3.2.4 Admin Login Page
+
+•	Login as Admin
+
+•	Exit
+
+Use Case Diagram:
+
+![admin_login_page](https://user-images.githubusercontent.com/81471364/229243891-686dabdc-ac0f-4949-b05f-0a2edf6470fd.png)
+
+Use Case Name: Admin Login Page
+
+Actors: Admin
+
+Overview: 
+
+In this use case, admins log into the system.
+
+Related Use Cases: UC-1
+
+Pre-Conditions:
+-Admins must have an internet connection.
+
+Post-Conditions:
+-If the admin information is entered correctly, it logs into the admin page.
+
+Flow Description:
+- Admin must click “Login as Admin” on the login screen
+- Admin enters “Username” and “Password” correctly.
+- If there is an error, it is indicated on the screen. Re-enters admin information.
+
+
+### 3.2.5 Setting Profile
 
 •	Add Photo
 
@@ -215,11 +247,11 @@ Alternative Flow Description:
 
 Use Case Diagram: 
  
-![setting_profile](https://user-images.githubusercontent.com/81471364/229239995-50ada801-af83-4b25-b1aa-648a5f20000a.png)
+![setting_profile](https://user-images.githubusercontent.com/81471364/229244189-bc91da14-dba7-41c6-8152-859ae7ebdfab.png)
 
 Use Case Name: Setting Profile
 
-Use Case Number: UC-4
+Use Case Number: UC-5
 
 Actors: User
 
@@ -255,11 +287,11 @@ Alternative Flow Description
 
 Use Case Diagram:
  
-![recent_places](https://user-images.githubusercontent.com/81471364/229240151-abcd3d44-777c-4094-b554-a56f062fe8bc.png)
+![recent_places](https://user-images.githubusercontent.com/81471364/229244549-4e4cd4ef-f4d7-4581-b6e3-b484dd2e2ec1.png)
 
 Use Case Name: Recent Places
 
-Use Case Number: UC-5
+Use Case Number: UC-6
 
 Actors: User, System
 
@@ -288,18 +320,18 @@ Flow Description:
 Alternative Flow Description:
 - Users cannot see the last visited GPS feature and the internet connection on their phones is not turned on.
 
-### 3.2.6 Favorites
+### 3.2.7 Favorites
 
 •	Show Favorites
 •	Add to Favorites
 
 Use Case Diagram:
  
-![favorites](https://user-images.githubusercontent.com/81471364/229240422-6d4d429c-d6bd-4bfe-9d3d-57b3fdfa377d.png)
+![favorites](https://user-images.githubusercontent.com/81471364/229244643-331fb2fc-e8c8-4706-8703-3bf88242d981.png)
 
 Use Case Name: Favorites
 
-Use Case Number: UC-6
+Use Case Number: UC-7
 
 Actors: User
 
@@ -326,7 +358,7 @@ Alternative Flow Description:
 - Users cannot see the last visited GPS feature and the internet connection on their phones is not turned on.
 
 
-### 3.2.7 Map
+### 3.2.8 Map
 
 •	Current Location
 
@@ -344,13 +376,13 @@ Alternative Flow Description:
 
 Use Case Diagram: 
  
-![map](https://user-images.githubusercontent.com/81471364/229240600-fbf296d6-109e-4868-8e5e-108f533458f4.png)
+![map](https://user-images.githubusercontent.com/81471364/229244736-1cab1648-9c4e-419c-afa2-aee563a3191a.png)
 
 Use Case Name: Map
 
-Use Case Number: UC-7
+Use Case Number: UC-8
 
-Actors: User, System
+Actors: User
 
 Overview:
 In this use case, after logging into the application, users can find their location on the map on the main screen with the GPS feature on their phones. The user can set how many kilometers in diameter they want to see places around them. The system recommends places to users according to the places they visit. The system creates the route of the place where the user wants to go on the map used by the application most shortly.
@@ -386,20 +418,20 @@ Alternative Flow Description:
 - If there is no place to show within the selected radius, a warning message is shown to the user to select a wider radius.
 
 
-### 3.2.8 Commenting and Rating
+### 3.2.9 Commenting and Rating
 
 •	Comment & Rate
 •	Share Rating
 
 Use Case Diagram:
  
-![commenting_and_rating](https://user-images.githubusercontent.com/81471364/229240954-586b51c3-9ddf-4ea5-80cb-a08b648e1875.png)
+![commenting_and_rating](https://user-images.githubusercontent.com/81471364/229244846-eccbd33c-c983-4b04-ab80-32b1a5eb23ed.png)
 
 Use Case Name: Commenting and Rating
 
-Use Case Number: UC-8
+Use Case Number: UC-9
 
-Actors: User, System
+Actors: User
 
 Overview:
 
@@ -426,7 +458,7 @@ Flow Description:
 Alternative Flow Description:
 -If there is no place to show within the selected radius, a warning message is shown to the user to select a wider radius.
 
-### 3.2.9 Deleting Comments and Ratings
+### 3.2.10 Deleting Comments and Ratings
 
 •	Delete Comment
 
@@ -434,13 +466,13 @@ Alternative Flow Description:
 
 Use Case Diagram:
  
-![deleting_comment_and_rating](https://user-images.githubusercontent.com/81471364/229241149-d354699f-f53a-425a-9066-a4d6097d0061.png)
+![deleting_comments_and_ratings](https://user-images.githubusercontent.com/81471364/229244927-09a59dcb-1493-43ac-9074-3be07b6b5bc7.png)
 
 Use Case Name: Deleting Comments and Ratings
 
 Use Case Number: UC-9
 
-Actors: User, System,
+Actors: User
 
 Overview:
 
@@ -464,7 +496,7 @@ Flow Description:
 Alternative Flow Description:
 - If the user's comment has been deleted by the admin, a message should be sent to the user stating this.
 
-### 3.2.10 Adding/Removing Picture
+### 3.2.11 Adding/Removing Picture
 
 •	Add a Picture of the Place
 
@@ -472,13 +504,13 @@ Alternative Flow Description:
 
 Use Case Diagram:
  
-![add_remove_pic](https://user-images.githubusercontent.com/81471364/229241361-33abdf79-af9f-4b92-9679-adb5fcea0fd6.png)
+![add_remove_pic](https://user-images.githubusercontent.com/81471364/229245116-81e98104-f724-484b-a98e-9873ee755dea.png)
 
 Use Case Name: Adding/Removing Picture
 
-Use Case Number: UC-10
+Use Case Number: UC-11
 
-Actors: Users, System
+Actors: Users
 
 Overview:
 
@@ -505,6 +537,74 @@ Flow Description:
 
 Alternative Flow Description:
 - If the photo cannot be uploaded due to internet connection problems or the resolution of the photo an error message will appear on the screen.
+
+### 3.2.12 Delete Inappropriate Content
+
+•	Deleting inappropriate Content
+
+Use Case Diagram:
+
+![delete_inappropriate_content](https://user-images.githubusercontent.com/81471364/229246997-fe016581-70a4-48b4-97a2-3e74cde8d663.png)
+
+Use Case Number: UC-12
+
+Actors: Admin
+
+Overview: 
+
+In this use case, the admin can delete inappropriate content that may disturb other users.
+
+Related Use Cases: UC-1, UC-4
+
+Pre-Conditions:
+- Admin must be logged into the system.
+- Admin must have an internet connection.
+- When the admin clicks on the "Delete Comment" or "Delete Photo" button, the chosen content will be deleted.
+
+Post-Condition:
+- If the admin clicks the button, the selected comment or photo will be deleted, and the user will be added to the blacklist.
+
+Flow Description:
+- Admin clicks "Delete Comment/Photo"
+- The selected comment or photo will be deleted from the system.
+- The user will be added to the blacklist.
+Alternative Flow Description: 
+- If the user has already been blacklisted, the user’s account will be deleted.
+
+### 3.2.13 Blacklist User
+
+•	Add the user to the Blacklist 
+•	Remove the user from Blacklist
+
+Use Case Diagram:
+
+![blacklist_user](https://user-images.githubusercontent.com/81471364/229247113-f34a17a6-7891-4134-b9f2-eb87f83775ad.png)
+
+Use Case Number: UC-13
+
+Actors: Admin
+
+Overview: 
+
+In this case, Admin can delete users if the user makes an inappropriate action on the system.
+
+Related Use Cases: UC-1, UC-4
+
+Pre-Conditions:
+- Admin must be logged into the system.
+- Admin must have an internet connection.
+- The admin must have previously deleted the user's inappropriate content, or the user must have been reported to the admin.
+
+Post-Condition:
+- If the admin clicks the "Blacklist User" button, the user's account will be suspended.
+
+Flow Description:
+- Admin clicks the “Blacklist User” button.
+- The admin specifies why the user's account wants to be blacklisted.
+- The user's account is suspended. 
+
+Alternative Flow Description:
+- If the user's account has already been suspended, the admin will be shown an error message indicating this.
 
 ## 3.3 Software System Attributes
 
