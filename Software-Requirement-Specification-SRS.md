@@ -62,6 +62,11 @@ Two types of users interact with the system: admin and user.
 •	Users must have internet access and any mobile device to use the application.
 •	The user must activate GPS for giving the system to the current location.
 
+### 2.2.2	Admin
+•	Admin should know the system well and be able to intervene when necessary. 
+•	Admin must know how to use a computer and phone.
+•	Admins must have internet access and any mobile device to use the application.
+
 # 3 REQUIREMENTS SPECIFICATION
 
 ## 3.1 External Interface Requirements 
@@ -75,11 +80,11 @@ Flexibility and efficiency, Aesthetic and minimalist design, Help and documentat
 
 ### 3.1.2 Hardware Interfaces 
 
-The project is a mobile-based application. The client-side application will be developed as an Android and IOS application. To use the application user must have an Android or IOS-based operating system device. Since the application will work on the map, location permission must be given from the device used. Also, if the user wants to add a photo of the places they visited, camera and gallery access are needed.
+The project is a mobile-based application. The client-side application will be developed as an Android and IOS application. To use the application user must have an Android or IOS-based operating system device. Since the application will work on the map, location permission must be given from the d used. Also, if the user wants to add a photo of the places they visited, camera and gallery access are needed.
 
 ### 3.1.3 Software Interfaces 
 
-To develop the application, Flutter is the main programming language for the Android devices, and for IOS devices, Swift programming language will be used. The application will support Android and IOS. To develop this application, Google’s own database Google API will be used. Also, we are using GPS for location services.
+To develop the application, Flutter is the main programming language for Android devices, and for IOS devices, Swift programming language will be used. The application will support Android and IOS. To develop this application, Google’s database Google API will be used. Also, we are using GPS for location services.
 
 ### 3.1.4 Communications Interfaces 
 
