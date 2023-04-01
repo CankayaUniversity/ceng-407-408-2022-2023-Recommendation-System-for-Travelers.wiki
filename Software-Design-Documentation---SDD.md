@@ -65,6 +65,8 @@ Briefly:
 
 ### 2.2.1 Class Diagram-Andorid
 
+![android](https://user-images.githubusercontent.com/81471364/229322498-7326fd90-0bad-4c96-acd5-305364f13af3.png)
+
 #### 2.2.1.1 User
 
 ![android-user](https://user-images.githubusercontent.com/81471364/229320064-17ae120b-ffbd-4c91-bf3f-f63567ca02bb.png)
