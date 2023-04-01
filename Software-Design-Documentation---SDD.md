@@ -254,6 +254,58 @@ Functions:
 
 ![class_diagram_ml](https://user-images.githubusercontent.com/81471364/229302324-b9585fd0-2d40-493d-ab79-a37ae64acc5e.png)
 
+Fields:
+
+Functions: 
+
+#### 2.2.3.1 Google Maps Dataset
+
+![ml_google_maps_dataset](https://user-images.githubusercontent.com/81471364/229302696-da028e6b-0d67-4ef0-92e0-c7863affb7d2.png)
+
+Fields:
+
+Functions: 
+
+#### 2.2.3.2 User Class
+
+![ml_user_class](https://user-images.githubusercontent.com/81471364/229302734-082a22b4-2c57-44e2-b1b4-5be312196115.png)
+
+Fields:
+
+Functions: 
+
+#### 2.2.3.3 Evaluation Class
+
+![ml_evaluation_class](https://user-images.githubusercontent.com/81471364/229302749-15a93bd0-feda-446a-a201-e48dc436b0be.png)
+
+Fields:
+
+Functions: 
+
+#### 2.2.3.4 Cluster Class
+
+![ml_cluster_class](https://user-images.githubusercontent.com/81471364/229302756-e0fe8fef-f82c-430e-8151-cc41e6d9a0fe.png)
+
+Fields:
+
+Functions: 
+
+#### 2.2.3.5 Places Class
+
+![ml_places_class](https://user-images.githubusercontent.com/81471364/229302774-300c1e62-df56-4b26-b508-959f8581c64f.png)
+
+Fields:
+
+Functions: 
+
+#### 2.2.3.6 Prediction Class
+
+![ml_prediction_class](https://user-images.githubusercontent.com/81471364/229302780-5e4cdc34-49f1-49b9-b303-620676120268.png)
+
+Fields:
+
+Functions: 
+
 ## 2.3 Sequence Diagrams
 
 ### 2.3.1 Register Page
