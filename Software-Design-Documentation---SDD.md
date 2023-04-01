@@ -204,7 +204,6 @@ Functions:
 -	post_message(): The function of the user-submitted message inside the user-submitted post.
 
 
-
 #### 2.2.1.11 Location Manager
 
 ![locationManager](https://user-images.githubusercontent.com/59308946/210108296-4c00900f-d7b0-40c1-bdd9-71324a477a0c.jpeg)
@@ -253,10 +252,6 @@ Functions:
 ### 2.2.3 Class Diagram-Machine Learning
 
 ![class_diagram_ml](https://user-images.githubusercontent.com/81471364/229302324-b9585fd0-2d40-493d-ab79-a37ae64acc5e.png)
-
-Fields:
-
-Functions: 
 
 #### 2.2.3.1 Google Maps Dataset
 
@@ -423,23 +418,23 @@ Functions:
 
 ## 4.1 Time
 
-We got limited Time to Create this project so we will be using 3 step to finish method.
+We got limited Time to Create this project so we will be using 3 steps finish method.
 
--1st step is creating the general parts of project (Creating UI, adding new user activating mail system etc..) which should take 1 week,
+-1st step is creating the general parts of the project (Creating UI, adding new users activating the mail system, etc..) which should take 1 week,
 
--2nd step is Adding details step which is Creating under layers of project (Giving votes, calculating average, banning user etc.) which should again take 1 week,
+-2nd step is Adding details step which is Creating under layers of the project (Giving votes, calculating the average, banning user,s etc.) which should again take 1 week,
 
--3rd step is Completing the hardest part (which is Creating a map, showing restaurants and places around user, etc...) and completing the project which should take around 2 weeks.
+-3rd step is Completing the hardest part (which is Creating a map, showing restaurants and places around users, etc...) and completing the project which should take around 2 weeks.
 
 ## 4.2 Performance
 
-As our project is a mobile project that is going to run in Users phones our project's performance will be dependent on User's internet, and Android, IOS phone's Memory and Their Android, IOS version.
+As our project is a mobile project that is going to run on Users' phones our project's performance will be dependent on User's internet, Android, IOS phone Memory, and Android, IOS version.
 
 ## 4.3 Application Constraints
 
--User can only use approximately 5000 words when giving a review. Real value of word to be confirmed later.
+-User can only use approximately 5000 words when giving a review. The real value of the word is to be confirmed later.
 
--The maximum distance that a map can be drawn is approximately 20 kilometers. Real value of distance to be confirmed later.
+-The maximum distance that a map can be drawn is approximately 20 kilometers. The real value of the distance is to be confirmed later.
 
 # 5 REFERENCES
 
