@@ -91,7 +91,7 @@ Functions:
 -	addUser(): This function is used for adding users.
 -	editUser(): This function is used for editing user information.
 -	deleteUser(): This function is used for deleting users.
--	searchUser(): This function is used for searching users by…
+-	searchUser(): This function is used for searching users by their ID.
 
 
 #### 2.2.3.3 Evaluation Class
@@ -109,7 +109,7 @@ Functions:
 -	add_new_rate(): This function is used for adding a new rate to a place.
 -	edit_rate(): This function is used for the editing rate of a place.
 -	delete_rate(): This function is used for deleting the rate of the place.
--	search_rate(): This function is used for searching a rate of place by ...
+-	search_rate(): This function is used for searching a rate of place by their ID.
 
 
 #### 2.2.3.4 Cluster Class
@@ -120,8 +120,8 @@ Fields:
 
 -	cluster_id: ID value of the cluster.
 -	k_num: How many clusters the data will be divided into is determined by the k value.
--	clusters_places: 
--	clusters_rate:
+-	clusters_places: Places of the elements of the cluster.
+-	clusters_rate: Rate of the cluster value.
 
 Functions: 
 
@@ -256,8 +256,8 @@ As our project is a mobile project that is going to run on Users' phones our pro
 
 # 5 REFERENCES
 
-•	IEEE Standard for Information Technology - Systems Design - Software Design Descriptions | https://cengproject.cankaya.edu.tr/wpcontent/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+-	IEEE Standard for Information Technology - Systems Design - Software Design Descriptions | https://cengproject.cankaya.edu.tr/wpcontent/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
 
-•	SOFTWARE DESIGN DOCUMENT | https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf
+-	SOFTWARE DESIGN DOCUMENT | https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf
 
-•	Lucid | https://lucid.app/documents#/documents?folder_id=home
+-	Lucid | https://lucid.app/documents#/documents?folder_id=home
