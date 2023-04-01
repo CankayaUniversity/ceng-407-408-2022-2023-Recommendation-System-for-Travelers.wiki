@@ -262,17 +262,24 @@ Functions:
 
 ![ml_google_maps_dataset](https://user-images.githubusercontent.com/81471364/229302696-da028e6b-0d67-4ef0-92e0-c7863affb7d2.png)
 
-Fields:
-
-Functions: 
-
 #### 2.2.3.2 User Class
 
 ![ml_user_class](https://user-images.githubusercontent.com/81471364/229302734-082a22b4-2c57-44e2-b1b4-5be312196115.png)
 
 Fields:
 
+-	user_id: ID of the user.
+-	user_name: Name of the user.
+-	user_in: User’s registration date.
+-	user_address: User’s address.
+
 Functions: 
+
+-	addUser(): This function is used for adding users.
+-	editUser(): This function is used for editing user information.
+-	deleteUser(): This function is used for deleting users.
+-	searchUser(): This function is used for searching users by…
+
 
 #### 2.2.3.3 Evaluation Class
 
@@ -280,7 +287,17 @@ Functions:
 
 Fields:
 
+-	rate_num: 
+-	rate_avg_num: 
+-	most_pop_place_rate:
+
 Functions: 
+
+-	add_new_rate(): This function is used for adding a new rate to a place.
+-	edit_rate(): This function is used for the editing rate of a place.
+-	delete_rate(): This function is used for deleting the rate of the place.
+-	search_rate(): This function is used for searching a rate of place by ...
+
 
 #### 2.2.3.4 Cluster Class
 
@@ -288,7 +305,18 @@ Functions:
 
 Fields:
 
+-	cluster_id: ID value of the cluster.
+-	k_num: How many clusters the data will be divided into is determined by the k value.
+-	clusters_places: 
+-	clusters_rate:
+
 Functions: 
+
+-	searchCluster(): This function is used for searching a cluster.
+-	addCluster(): This function is used for adding clusters.
+-	editCluster(): This function is used for editing a cluster.
+-	deleteCluster(): This function is used for deleting a cluster.
+
 
 #### 2.2.3.5 Places Class
 
@@ -296,7 +324,18 @@ Functions:
 
 Fields:
 
+-	places_name: Name of the place.
+-	places_address: Address of the place.
+-	places_id: ID value of the place.
+-	places_rate: Rate value of the place.
+-	most_pop_places: Most popular places.
+
 Functions: 
+
+-	addPlaces(): This function is used for adding a place.
+-	editPlaces(): This function is used for editing a place.
+-	deletePlaces(): This function is used for deleting a place.
+-	searchPlaces(): This function is used for searching a place.
 
 #### 2.2.3.6 Prediction Class
 
@@ -304,7 +343,16 @@ Functions:
 
 Fields:
 
+-	users_rate_places: User’s rating of the place.
+-	places_avg_rate: Places average rate.
+-	top_list: Most liked places.
+-	top_list_rate: Most liked places rates.
+
 Functions: 
+
+-	editPrediction(): This function is used for editing prediction.
+-	searchPrediction(): This function is used for searching a prediction.
+-	deletePrediction(): This function is used for deleting a prediction.
 
 ## 2.3 Sequence Diagrams
 
