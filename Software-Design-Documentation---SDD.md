@@ -79,7 +79,7 @@ Fields:
 -	username: Username of the user.
 -	fullname: Name of the user.
 -	followers: Followers of the user.
--	following: Following of the user.
+-	following: List of other users the user follows.
 
 Functions:
 -	User(): Constructor of the User class.
@@ -96,8 +96,8 @@ Fields:
 
 Functions:
 
--	getUser(): 
--	refreshUser():
+-	getUser(): This function is used for getting a user.
+-	refreshUser(): This function is used to refresh the user.
 
 #### 2.2.1.3 Post
 
@@ -105,18 +105,18 @@ Functions:
 
 Fields:
 
--	description:
--	uid:
--	username:
--	likes:
--	postId:
--	postUrl:
--	profilImage:
--	datePublished:
+-	description: Post’s description.
+-	uid: The ID of the user who shared the post.
+-	username: The username of the user who shared the post.
+-	likes: Number of likes of the post. 
+-	postId: ID of the post.
+-	postUrl: Url of the post.
+-	profImage: The profile picture of the user who shared the post.
+-	datePublished: Date of the publication of the post.
 
 Functions:
 
--	Post():
+-	Post(): Constructor of the Post class.
 -	toJson():
 
 #### 2.2.1.4 Widget Tree
@@ -141,14 +141,14 @@ Functions:
 
 Fields:
 
--	currentUser: 
+-	currentUser: The user object of the user who has logged in to the application.
 
 Functions:
 
--	getUserDetail():
--	signUpUser():
--	loginUser():
--	signOut():
+-	getUserDetail(): This function is used for getting details of the user who has logged in to the application.
+-	signUpUser(): This function is used when a user registers to the system.
+-	loginUser(): This function is used when the user logs in to the system.
+-	signOut(): This function is used when the user logs out of the system.
 
 #### 2.2.1.8 Auth Page
 
@@ -156,14 +156,14 @@ Functions:
 
 Fields:
 
--	errorMessage:
--	isLogin:
+-	errorMessage: Error message displayed in case of an error during authentication.
+-	isLogin: The value that holds whether the user is logged in to the application or not.
 -	image:
 
 Functions:
 
--	registerUser():
--	login():
+-	registerUser(): This function is used when a user registers to the system.
+-	login(): This function is used for when the user logs in to the system.
 
 #### 2.2.1.9 FireStore Methods
 
@@ -175,11 +175,11 @@ Fields:
 
 Functions:
 
--	uploadPost():
--	likePost():
--	postComment():
--	deletePost():
--	followUser():
+-	uploadPost(): This function is used for uploading a post.
+-	likePost(): This function is used for liking a post.
+-	postComment(): This function is used for posting a comment on a post.
+-	deletePost(): This function is used for deleting a post.
+-	followUser(): This function is used for following an user.
 
 #### 2.2.1.10 Storage Methods
 
@@ -192,7 +192,7 @@ Fields:
 
 Functions:
 
--	uploadImageToStorage():
+-	uploadImageToStorage(): This function is used for uploading an image to storage.
 
 #### 2.2.1.11 Routes
 
@@ -204,7 +204,7 @@ Fields:
 
 Functions:
 
--	Routes():
+-	Routes(): Constructor for Routes class.
 -	pageList():
 
 #### 2.2.1.12 Main Home Page
@@ -213,8 +213,8 @@ Functions:
 
 Functions:
 
--	buildButton():
--	buildHeader():
+-	buildButton(): This function is used for building buttons.
+-	buildHeader(): This function is used for building headers.
 
 
 #### 2.2.1.13 Wish List
@@ -228,27 +228,27 @@ Fields:
 
 -	controller:
 -	debounce:
--	radiusSlider:
+-	radiusSlider: : Slider for setting radius value.
 -	getDirections:
 -	markers:
 -	markersDupe:
--	radiusValue:
--	allFavoritePlaces:
+-	radiusValue: It determines how many meters of border places will be shown to the user.
+-	allFavoritePlaces: List of favorite places of the user.
 -	tokenKey:
--	pageController:
--	placeImage:
+-	pageController: Controller for PageController class.
+-	placeImage: Image of the place.
 -	key:
 -	circle:
 
 Functions:
 
 -	kPlex():
--	setCircle():
+-	setCircle(): This function is used for setting a circle based on radius value.
 -	setNearMarker():
 -	label():
 -	getByteFromAsset():
 -	initState():
--	fetchImage():
+-	fetchImage(): This function is used for getting the image of the place.
 
 #### 2.2.1.17 Map Service
 
@@ -257,15 +257,15 @@ Functions:
 Fields:
 
 -	key:
--	types:
+-	types: Type of the place.
 
 Functions:
 
--	searchPlaces():
--	getPlace():
--	getDirections():
--	getPlaceDetails():
--	getMorePlaceDetails():
+-	searchPlaces(): This function is used for searching places.
+-	getPlace(): This function is used for getting places.
+-	getDirections(): This function is used for getting directions.
+-	getPlaceDetails(): This function is used for getting place details.
+-	getMorePlaceDetails(): This function is used for getting extra information about the place.
 
 #### 2.2.1.18 Auto-Complete Result
 
@@ -274,12 +274,12 @@ Functions:
 Fields:
 
 -	description:
--	placeId:
+-	placed: ID of the place.
 -	reference:
 
 Functions:
 
--	AutoCompleteResult():
+-	AutoCompleteResult(): Constructor for AutoCompleteResult class.
 -	toJson():
 
 #### 2.2.1.19 Place Result
@@ -288,7 +288,7 @@ Functions:
 
 Functions:
 
--	setResult():
+-	setResult(): This function is used for setting result.
 
 #### 2.2.1.20 Activity Page
 #### 2.2.1.21 Discover Page
@@ -299,12 +299,12 @@ Functions:
 
 Fields:
 
--	uid:
+-	uid: The ID of the user who has logged in to the application.
 
 Functions:
 
--	ProfilePage():
--	getData():
+-	ProfilePage(): Constructor for Profile Page class.
+-	getData(): This function is used for getting data.
 
 ### 2.2.2 Class Diagram-IOS
 
