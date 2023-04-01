@@ -70,51 +70,60 @@ Briefly:
 ![android-user](https://user-images.githubusercontent.com/81471364/229320064-17ae120b-ffbd-4c91-bf3f-f63567ca02bb.png)
 
 Fields:
-•	email: E-mail of the user.
-•	uid: ID of the user.
-•	photoUrl: Url of the profile picture of the user.
-•	username: Username of the user.
-•	fullname: Name of the user.
-•	followers: Followers of the user.
-•	following: Following of the user.
+
+-	email: E-mail of the user.
+-	uid: ID of the user.
+-	photoUrl: Url of the profile picture of the user.
+-	username: Username of the user.
+-	fullname: Name of the user.
+-	followers: Followers of the user.
+-	following: Following of the user.
+
 Functions:
-•	User(): Constructor of the User class.
-•	toJson(): Converts 
+-	User(): Constructor of the User class.
+-	toJson(): Converts...
 
 #### 2.2.1.2 User Provider
 
 ![android-user-provider](https://user-images.githubusercontent.com/81471364/229320082-2a48ce12-2440-43e2-b534-2758a2c36f52.png)
 
 Fields:
-•	user: 
-•	authMethods: 
+
+-	user: 
+-	authMethods: 
+
 Functions:
-•	getUser(): 
-•	refreshUser():
+
+-	getUser(): 
+-	refreshUser():
 
 #### 2.2.1.3 Post
 
 ![android-post](https://user-images.githubusercontent.com/81471364/229320093-edd1b616-02b2-4831-97a7-4beca372f04d.png)
 
 Fields:
-•	description:
-•	uid:
-•	username:
-•	likes:
-•	postId:
-•	postUrl:
-•	profilImage:
-•	datePublished:
+
+-	description:
+-	uid:
+-	username:
+-	likes:
+-	postId:
+-	postUrl:
+-	profilImage:
+-	datePublished:
+
 Functions:
-•	Post():
-•	toJson():
+
+-	Post():
+-	toJson():
 
 #### 2.2.1.4 Widget Tree
 
 ![android-widget-tree](https://user-images.githubusercontent.com/81471364/229320118-d4bd2482-0cb6-42b6-9d59-e7c4c9e246c5.png)
 
 Functions:
-•	hasData(): 
+
+-	hasData(): 
 
 #### 2.2.1.5 Splash Page
 
@@ -129,65 +138,81 @@ Functions:
 ![android-auth-methods](https://user-images.githubusercontent.com/81471364/229320156-7c206c36-d9a4-4369-9113-8082f0b8dcf0.png)
 
 Fields:
-•	currentUser: 
+
+-	currentUser: 
+
 Functions:
-•	getUserDetail():
-•	signUpUser():
-•	loginUser():
-•	signOut():
+
+-	getUserDetail():
+-	signUpUser():
+-	loginUser():
+-	signOut():
 
 #### 2.2.1.8 Auth Page
 
 ![android-auth-page](https://user-images.githubusercontent.com/81471364/229320166-2aa171ad-3c27-4477-83ca-e310444313f7.png)
 
 Fields:
-•	errorMessage:
-•	isLogin:
-•	image:
+
+-	errorMessage:
+-	isLogin:
+-	image:
+
 Functions:
-•	registerUser():
-•	login():
+
+-	registerUser():
+-	login():
 
 #### 2.2.1.9 FireStore Methods
 
 ![android-firestore-methods](https://user-images.githubusercontent.com/81471364/229320208-bf63b838-1973-49ac-b954-d9beae961b9a.png)
 
 Fields:
-•	firestore: 
+
+-	firestore: 
+
 Functions:
-•	uploadPost():
-•	likePost():
-•	postComment():
-•	deletePost():
-•	followUser():
+
+-	uploadPost():
+-	likePost():
+-	postComment():
+-	deletePost():
+-	followUser():
 
 #### 2.2.1.10 Storage Methods
 
 ![android-storage-methods](https://user-images.githubusercontent.com/81471364/229320216-05c774ea-a43b-4845-bc16-e2ab78d760c0.png)
 
 Fields:
-•	auth:
-•	storage:
+
+-	auth:
+-	storage:
+
 Functions:
-•	uploadImageToStorage():
+
+-	uploadImageToStorage():
 
 #### 2.2.1.11 Routes
 
 ![android-routes](https://user-images.githubusercontent.com/81471364/229320227-414dfe0d-c893-42da-adbc-820aae9b6c72.png)
 
 Fields:
-•	index:
+
+-	index:
+
 Functions:
-•	Routes():
-•	pageList():
+
+-	Routes():
+-	pageList():
 
 #### 2.2.1.12 Main Home Page
 
 ![android-main-home-page](https://user-images.githubusercontent.com/81471364/229320293-fe2c3a3a-29a9-4365-a4d7-5e644c5ba4cf.png)
 
 Functions:
-•	buildButton():
-•	buildHeader():
+
+-	buildButton():
+-	buildHeader():
 
 
 #### 2.2.1.13 Wish List
@@ -198,60 +223,70 @@ Functions:
 ![android-maps](https://user-images.githubusercontent.com/81471364/229320453-c243b61e-9186-4c80-bd40-558749b32b06.png)
 
 Fields:
-•	controller:
-•	debounce:
-•	radiusSlider:
-•	getDirections:
-•	markers:
-•	markersDupe:
-•	radiusValue:
-•	allFavoritePlaces:
-•	tokenKey:
-•	pageController:
-•	placeImage:
-•	key:
-•	circle:
+
+-	controller:
+-	debounce:
+-	radiusSlider:
+-	getDirections:
+-	markers:
+-	markersDupe:
+-	radiusValue:
+-	allFavoritePlaces:
+-	tokenKey:
+-	pageController:
+-	placeImage:
+-	key:
+-	circle:
+
 Functions:
-•	kPlex():
-•	setCircle():
-•	setNearMarker():
-•	label():
-•	getByteFromAsset():
-•	initState():
-•	fetchImage():
+
+-	kPlex():
+-	setCircle():
+-	setNearMarker():
+-	label():
+-	getByteFromAsset():
+-	initState():
+-	fetchImage():
 
 #### 2.2.1.17 Map Service
 
 ![android-map-service](https://user-images.githubusercontent.com/81471364/229320569-919aed23-ec34-4006-87b7-42d055938c90.png)
 
 Fields:
-•	key:
-•	types:
+
+-	key:
+-	types:
+
 Functions:
-•	searchPlaces():
-•	getPlace():
-•	getDirections():
-•	getPlaceDetails():
-•	getMorePlaceDetails():
+
+-	searchPlaces():
+-	getPlace():
+-	getDirections():
+-	getPlaceDetails():
+-	getMorePlaceDetails():
 
 #### 2.2.1.18 Auto-Complete Result
 
 ![android-auto-complete-result](https://user-images.githubusercontent.com/81471364/229320642-87c0c6cd-4c95-4f21-891f-261190ad8b32.png)
 
 Fields:
-•	description:
-•	placeId:
-•	reference:
+
+-	description:
+-	placeId:
+-	reference:
+
 Functions:
-•	AutoCompleteResult():
-•	toJson():
+
+-	AutoCompleteResult():
+-	toJson():
 
 #### 2.2.1.19 Place Result
 
 ![android-place-result](https://user-images.githubusercontent.com/81471364/229320765-b586e05d-12b5-404e-a623-7f793b2c6511.png)
 
 Functions:
-•	setResult():
+
+-	setResult():
 
 #### 2.2.1.20 Activity Page
 #### 2.2.1.21 Discover Page
@@ -261,10 +296,13 @@ Functions:
 ![android-profile-page](https://user-images.githubusercontent.com/81471364/229320927-d8ab017d-c3cb-4d0f-a934-1d8cb82fb18c.png)
 
 Fields:
-•	uid:
+
+-	uid:
+
 Functions:
-•	ProfilePage():
-•	getData():
+
+-	ProfilePage():
+-	getData():
 
 ### 2.2.2 Class Diagram-IOS
 
