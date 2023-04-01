@@ -256,8 +256,8 @@ As our project is a mobile project that is going to run on Users' phones our pro
 
 # 5 REFERENCES
 
--	IEEE Standard for Information Technology - Systems Design - Software Design Descriptions | https://cengproject.cankaya.edu.tr/wpcontent/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+	[1] IEEE Standard for Information Technology - Systems Design - Software Design Descriptions | https://cengproject.cankaya.edu.tr/wpcontent/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
 
--	SOFTWARE DESIGN DOCUMENT | https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf
+	[2] SOFTWARE DESIGN DOCUMENT | https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf
 
--	Lucid | https://lucid.app/documents#/documents?folder_id=home
+	[3] Lucid | https://lucid.app/documents#/documents?folder_id=home
