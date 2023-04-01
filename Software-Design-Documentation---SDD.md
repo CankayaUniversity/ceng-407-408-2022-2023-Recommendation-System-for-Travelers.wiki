@@ -57,13 +57,214 @@ Briefly:
 
 •	When the user is going somewhere, GPS must be turned on.
 
-•	The user can evaluate and write a comment about that place according to where he actually went.
+•	The user can evaluate and write a comment about that place according to where he went.
 
 •	The user can post comments and reviews about a particular place. It can also provide photo sharing related to that place.
 
 ## 2.2 Class Diagram
 
 ### 2.2.1 Class Diagram-Andorid
+
+#### 2.2.1.1 User
+
+![android-user](https://user-images.githubusercontent.com/81471364/229320064-17ae120b-ffbd-4c91-bf3f-f63567ca02bb.png)
+
+Fields:
+•	email: E-mail of the user.
+•	uid: ID of the user.
+•	photoUrl: Url of the profile picture of the user.
+•	username: Username of the user.
+•	fullname: Name of the user.
+•	followers: Followers of the user.
+•	following: Following of the user.
+Functions:
+•	User(): Constructor of the User class.
+•	toJson(): Converts 
+
+#### 2.2.1.2 User Provider
+
+![android-user-provider](https://user-images.githubusercontent.com/81471364/229320082-2a48ce12-2440-43e2-b534-2758a2c36f52.png)
+
+Fields:
+•	user: 
+•	authMethods: 
+Functions:
+•	getUser(): 
+•	refreshUser():
+
+#### 2.2.1.3 Post
+
+![android-post](https://user-images.githubusercontent.com/81471364/229320093-edd1b616-02b2-4831-97a7-4beca372f04d.png)
+
+Fields:
+•	description:
+•	uid:
+•	username:
+•	likes:
+•	postId:
+•	postUrl:
+•	profilImage:
+•	datePublished:
+Functions:
+•	Post():
+•	toJson():
+
+#### 2.2.1.4 Widget Tree
+
+![android-widget-tree](https://user-images.githubusercontent.com/81471364/229320118-d4bd2482-0cb6-42b6-9d59-e7c4c9e246c5.png)
+
+Functions:
+•	hasData(): 
+
+#### 2.2.1.5 Splash Page
+
+![android-splash-page](https://user-images.githubusercontent.com/81471364/229320147-a22ea256-c03d-48c8-8443-c8686cf266d0.png)
+
+#### 2.2.1.6 Introduction Page
+
+![android-introduction-page](https://user-images.githubusercontent.com/81471364/229320152-2263e293-1e87-4699-95b1-6db7faaafabe.png)
+
+#### 2.2.1.7 Auth Methods
+
+![android-auth-methods](https://user-images.githubusercontent.com/81471364/229320156-7c206c36-d9a4-4369-9113-8082f0b8dcf0.png)
+
+Fields:
+•	currentUser: 
+Functions:
+•	getUserDetail():
+•	signUpUser():
+•	loginUser():
+•	signOut():
+
+#### 2.2.1.8 Auth Page
+
+![android-auth-page](https://user-images.githubusercontent.com/81471364/229320166-2aa171ad-3c27-4477-83ca-e310444313f7.png)
+
+Fields:
+•	errorMessage:
+•	isLogin:
+•	image:
+Functions:
+•	registerUser():
+•	login():
+
+#### 2.2.1.9 FireStore Methods
+
+![android-firestore-methods](https://user-images.githubusercontent.com/81471364/229320208-bf63b838-1973-49ac-b954-d9beae961b9a.png)
+
+Fields:
+•	firestore: 
+Functions:
+•	uploadPost():
+•	likePost():
+•	postComment():
+•	deletePost():
+•	followUser():
+
+#### 2.2.1.10 Storage Methods
+
+![android-storage-methods](https://user-images.githubusercontent.com/81471364/229320216-05c774ea-a43b-4845-bc16-e2ab78d760c0.png)
+
+Fields:
+•	auth:
+•	storage:
+Functions:
+•	uploadImageToStorage():
+
+#### 2.2.1.11 Routes
+
+![android-routes](https://user-images.githubusercontent.com/81471364/229320227-414dfe0d-c893-42da-adbc-820aae9b6c72.png)
+
+Fields:
+•	index:
+Functions:
+•	Routes():
+•	pageList():
+
+#### 2.2.1.12 Main Home Page
+
+![android-main-home-page](https://user-images.githubusercontent.com/81471364/229320293-fe2c3a3a-29a9-4365-a4d7-5e644c5ba4cf.png)
+
+Functions:
+•	buildButton():
+•	buildHeader():
+
+
+#### 2.2.1.13 Wish List
+#### 2.2.1.14 Photos
+#### 2.2.1.15 Recent Places
+#### 2.2.1.16 Maps
+
+![android-maps](https://user-images.githubusercontent.com/81471364/229320453-c243b61e-9186-4c80-bd40-558749b32b06.png)
+
+Fields:
+•	controller:
+•	debounce:
+•	radiusSlider:
+•	getDirections:
+•	markers:
+•	markersDupe:
+•	radiusValue:
+•	allFavoritePlaces:
+•	tokenKey:
+•	pageController:
+•	placeImage:
+•	key:
+•	circle:
+Functions:
+•	kPlex():
+•	setCircle():
+•	setNearMarker():
+•	label():
+•	getByteFromAsset():
+•	initState():
+•	fetchImage():
+
+#### 2.2.1.17 Map Service
+
+![android-map-service](https://user-images.githubusercontent.com/81471364/229320569-919aed23-ec34-4006-87b7-42d055938c90.png)
+
+Fields:
+•	key:
+•	types:
+Functions:
+•	searchPlaces():
+•	getPlace():
+•	getDirections():
+•	getPlaceDetails():
+•	getMorePlaceDetails():
+
+#### 2.2.1.18 Auto-Complete Result
+
+![android-auto-complete-result](https://user-images.githubusercontent.com/81471364/229320642-87c0c6cd-4c95-4f21-891f-261190ad8b32.png)
+
+Fields:
+•	description:
+•	placeId:
+•	reference:
+Functions:
+•	AutoCompleteResult():
+•	toJson():
+
+#### 2.2.1.19 Place Result
+
+![android-place-result](https://user-images.githubusercontent.com/81471364/229320765-b586e05d-12b5-404e-a623-7f793b2c6511.png)
+
+Functions:
+•	setResult():
+
+#### 2.2.1.20 Activity Page
+#### 2.2.1.21 Discover Page
+#### 2.2.1.22 Post Page
+#### 2.2.1.23 Profile Page
+
+![android-profile-page](https://user-images.githubusercontent.com/81471364/229320927-d8ab017d-c3cb-4d0f-a934-1d8cb82fb18c.png)
+
+Fields:
+•	uid:
+Functions:
+•	ProfilePage():
+•	getData():
 
 ### 2.2.2 Class Diagram-IOS
 
