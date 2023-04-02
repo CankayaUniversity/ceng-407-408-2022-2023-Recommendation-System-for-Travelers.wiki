@@ -1,6 +1,6 @@
 # 1 INTRODUCTION
 
-A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.
+A recommendation system for travelers is a mobile application that learns the location of the user, is located in the area between the distance values entered by the user, shows and informs the location of the place or places that the travelers want to go, and if desired, guides the user to the place accepted in the system. This system includes Live Location Tracking and Navigator. Additionally, the system uses Google API.[1][2]
 
 ## 1.1 Purpose
 
@@ -21,7 +21,7 @@ API Key: This is the key required to use the API.
 
 Geolocation: The process or technique of identifying the geographical location of a person or device using digital information processed via the internet.
 
-Machine Learning: ML is a subset of AI (artificial intelligence) that focuses on creating systems based on data they have learned. 
+Machine Learning: ML is a subset of AI (artificial intelligence) that focuses on creating systems based on data they have learned.[3]
 
 User: A person who uses or operates something.
 
@@ -29,11 +29,11 @@ IOS: A mobile operating system created by Apple.
 
 Android: A mobile operating system created by America; Google.
 
-Flutter: Flutter is an Open-Source UI SDK developed by Google.
+Flutter: Flutter is an Open-Source UI SDK developed by Google.[4]
 
-Dart: Dart is an Open-Source, client-side programming language.
+Dart: Dart is an Open-Source, client-side programming language.[5]
 
-Swift: A programming language created by Apple to develop applications for iOS, Mac, Apple TV, and Apple Watch.
+Swift: A programming language created by Apple to develop applications for iOS, Mac, Apple TV, and Apple Watch.[6]
 
 SwiftUI: SwiftUI is a framework designed to be used with Swift.
 
@@ -41,7 +41,7 @@ Emulator: An emulator is a special software that allows you to use computers lik
 
 Provider: It provides that the created components can be accessed by the contexts and that the rendering process is performed again when these contexts are updated. 
 
-Firebase: Provides detailed documentation and cross-platform SDKs to help you build and ship apps on Android and iOS.
+Firebase: Provides detailed documentation and cross-platform SDKs to help you build and ship apps on Android and iOS.[7]
 
 
 # 2 OVERALL DESCRIPTION
@@ -51,7 +51,7 @@ Recommendation System for Travelers project that has the purpose of recommending
 
 
 ### 2.1.1 Development Methodology
-For developing the project, we have planned to use the Waterfall software development methodology, as known as the Waterfall model. The waterfall model uses a logical progression, similar to the direction water flows over the edge of a cliff. We planned to divide the project into equal parts in our group and to unite it after everyone did the task given in their field according to the determined requirements.
+For developing the project, we have planned to use the Waterfall software development methodology, as known as the Waterfall model.[8] The waterfall model uses a logical progression, similar to the direction water flows over the edge of a cliff. We planned to divide the project into equal parts in our group and to unite it after everyone did the task given in their field according to the determined requirements.
 
 
 
@@ -621,10 +621,14 @@ The system shall be designed with a level of security appropriate for the sensit
 
 # 4 REFERENCES
 
-	[1] Google Maps Platform | https://developers.google.com/maps/documentation
-	[2] Overview of GPS-Based Mobile Apps | https://www.cogniteq.com/blog/overview-gps-based-mobile-apps-types-features-technologies#:~:text=GPS%20technology%20in%20mobile%20app,Uber%2C%20Lyft%2C%20and%20Curb.
-	[3] SDLC Waterfall Model | https://www.projectmanager.com/guides/waterfall-methodology
-	[4] Flutter Documentation | https://docs.flutter.dev/
+	[1] Mehta, Heeket, Pratik Kanani, and Priya Lande. "Google maps." International Journal of Computer Applications 178.8 (2019): 41-46.
+	[2] Google Maps Platform | https://developers.google.com/maps/documentation, Date Accessed: March 26, 2023.
+	[3] Mitchell, Tom Michael. Machine learning. Vol. 1. New York: McGraw-hill, 2007.
+	[4] Flutter Documentation | https://docs.flutter.dev/, Date Accessed: March 26, 2023.
+	[5] Bracha, Gilad. The Dart programming language. Addison-Wesley Professional, 2015.
+	[6] García, Cristian González, et al. "Swift vs. objective-c: A new programming language." IJIMAI 3.3 (2015): 74-81.
+	[7] Li, Yishan, and Sathiamoorthy Manoharan. "A performance comparison of SQL and NoSQL databases." 2013 IEEE Pacific Rim conference on communications, computers and signal processing (PACRIM). IEEE, 2013.
+	[8] Adenowo, Adetokunbo AA, and Basirat A. Adenowo. "Software engineering methodologies: a review of the waterfall model and object-oriented approach." International Journal of Scientific & Engineering Research 4.7 (2013): 427-434.
 
 
 
