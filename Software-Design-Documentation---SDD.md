@@ -63,7 +63,7 @@ Briefly:
 
 ## 2.2 Class Diagram
 
-### 2.2.1 Class Diagram-Andorid
+### 2.2.1 Andorid
 
 ![android](https://user-images.githubusercontent.com/81471364/229322498-7326fd90-0bad-4c96-acd5-305364f13af3.png)
 
@@ -306,9 +306,9 @@ Functions:
 -	ProfilePage(): Constructor for Profile Page class.
 -	getData(): This function is used for getting data.
 
-### 2.2.2 Class Diagram-IOS
+### 2.2.2 IOS
 
-### 2.2.3 Class Diagram-Machine Learning
+### 2.2.3 Machine Learning
 
 ![class_diagram_ml](https://user-images.githubusercontent.com/81471364/229302324-b9585fd0-2d40-493d-ab79-a37ae64acc5e.png)
 
