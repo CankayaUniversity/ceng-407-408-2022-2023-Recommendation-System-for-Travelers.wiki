@@ -83,7 +83,7 @@ Fields:
 
 Functions:
 -	User(): Constructor of the User class.
--	toJson(): Converts json to list
+-	toJson(): Converts json to list.
 
 #### 2.2.1.2 User Provider
 
@@ -91,8 +91,8 @@ Functions:
 
 Fields:
 
--	user: userprovider gets all the user data to there.
--	authMethods: authenticator checks the user data.
+-	user: Userprovider gets all the user data to there.
+-	authMethods: Authenticator checks the user data.
 
 Functions:
 
@@ -117,7 +117,7 @@ Fields:
 Functions:
 
 -	Post(): Constructor of the Post class.
--	toJson(): Converts Json file to the list for Posts.
+-	toJson(): Converts Json file to the list for posts.
 
 #### 2.2.1.4 Widget Tree
 
@@ -188,7 +188,7 @@ Functions:
 Fields:
 
 -	auth: Calls the auth methods to check whether there is a compatiable user.
--	storage:
+-	storage: Firebase storage.
 
 Functions:
 
@@ -226,18 +226,18 @@ Functions:
 
 Fields:
 
--	controller: Controlling google api datas.
--	debounce : Google api asyncron method control.
+-	controller: Controlling Google API datas.
+-	debounce : Google API asyncron method control.
 -	radiusSlider: : Slider for setting radius value.
--	getDirections: Drawing and controlling polylines for google maps.
--	markers: The icon for google maps.
+-	getDirections: Drawing and controlling polylines for Google maps.
+-	markers: The icon for Google maps.
 -	markersDupe: The dupe of the marker.
 -	radiusValue: It determines how many meters of border places will be shown to the user.
 -	allFavoritePlaces: List of favorite places of the user.
--	tokenKey: Allows us to take place api.
+-	tokenKey: Allows us to take place API.
 -	pageController: Controller for PageController class.
 -	placeImage: Image of the place.
--	key: The actual google api key.
+-	key: The actual Google API key.
 -	circle: The shape that we use for getting scale.
 
 Functions:
@@ -246,7 +246,7 @@ Functions:
 -	setCircle(): This function is used for setting a circle based on radius value.
 -	setNearMarker(): The parsing place datas and getting details.
 -	label(): Label for map.
--	getByteFromAsset(): Receiving images from google api.
+-	getByteFromAsset(): Receiving images from Google API.
 -	initState(): Initial start function.
 -	fetchImage(): This function is used for getting the image of the place.
 
@@ -256,7 +256,7 @@ Functions:
 
 Fields:
 
--	key: The actual api key.
+-	key: The actual API key.
 -	types: Type of the place.
 
 Functions:
@@ -273,9 +273,9 @@ Functions:
 
 Fields:
 
--	description: The description that gets from the google api location.
+-	description: The description that gets from the Google API location.
 -	placed: ID of the place.
--	reference: The link we use for receiving reference.
+-	reference: The link used for receiving reference.
 
 Functions:
 
