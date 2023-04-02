@@ -83,7 +83,7 @@ Fields:
 
 Functions:
 -	User(): Constructor of the User class.
--	toJson(): Converts...
+-	toJson(): Converts json to list
 
 #### 2.2.1.2 User Provider
 
@@ -91,8 +91,8 @@ Functions:
 
 Fields:
 
--	user: 
--	authMethods: 
+-	user: userprovider gets all the user data to there.
+-	authMethods: authenticator checks the user data.
 
 Functions:
 
@@ -117,7 +117,7 @@ Fields:
 Functions:
 
 -	Post(): Constructor of the Post class.
--	toJson():
+-	toJson(): Converts Json file to the list for Posts.
 
 #### 2.2.1.4 Widget Tree
 
@@ -125,7 +125,7 @@ Functions:
 
 Functions:
 
--	hasData(): 
+-	hasData(): If the user is entered the application.
 
 #### 2.2.1.5 Splash Page
 
@@ -158,7 +158,7 @@ Fields:
 
 -	errorMessage: Error message displayed in case of an error during authentication.
 -	isLogin: The value that holds whether the user is logged in to the application or not.
--	image:
+-	image: It gets the image input from the user and sends to the firebase.
 
 Functions:
 
@@ -171,7 +171,7 @@ Functions:
 
 Fields:
 
--	firestore: 
+-	firestore: Gets the firestore details.
 
 Functions:
 
@@ -187,7 +187,7 @@ Functions:
 
 Fields:
 
--	auth:
+-	auth: Calls the auth methods to check whether there is a compatiable user.
 -	storage:
 
 Functions:
@@ -200,12 +200,12 @@ Functions:
 
 Fields:
 
--	index:
+-	index: Gets the current page index.
 
 Functions:
 
 -	Routes(): Constructor for Routes class.
--	pageList():
+-	pageList(): Gets all the included pages.
 
 #### 2.2.1.12 Main Home Page
 
@@ -226,28 +226,28 @@ Functions:
 
 Fields:
 
--	controller:
--	debounce:
+-	controller: Controlling google api datas.
+-	debounce : Google api asyncron method control.
 -	radiusSlider: : Slider for setting radius value.
--	getDirections:
--	markers:
--	markersDupe:
+-	getDirections: Drawing and controlling polylines for google maps.
+-	markers: The icon for google maps.
+-	markersDupe: The dupe of the marker.
 -	radiusValue: It determines how many meters of border places will be shown to the user.
 -	allFavoritePlaces: List of favorite places of the user.
--	tokenKey:
+-	tokenKey: Allows us to take place api.
 -	pageController: Controller for PageController class.
 -	placeImage: Image of the place.
--	key:
--	circle:
+-	key: The actual google api key.
+-	circle: The shape that we use for getting scale.
 
 Functions:
 
--	kPlex():
+-	kPlex(): Starting location function.
 -	setCircle(): This function is used for setting a circle based on radius value.
--	setNearMarker():
--	label():
--	getByteFromAsset():
--	initState():
+-	setNearMarker(): The parsing place datas and getting details.
+-	label(): Label for map.
+-	getByteFromAsset(): Receiving images from google api.
+-	initState(): Initial start function.
 -	fetchImage(): This function is used for getting the image of the place.
 
 #### 2.2.1.17 Map Service
@@ -256,7 +256,7 @@ Functions:
 
 Fields:
 
--	key:
+-	key: The actual api key.
 -	types: Type of the place.
 
 Functions:
@@ -273,14 +273,14 @@ Functions:
 
 Fields:
 
--	description:
+-	description: The description that gets from the google api location.
 -	placed: ID of the place.
--	reference:
+-	reference: The link we use for receiving reference.
 
 Functions:
 
 -	AutoCompleteResult(): Constructor for AutoCompleteResult class.
--	toJson():
+-	toJson(): Converting function that json to list.
 
 #### 2.2.1.19 Place Result
 
