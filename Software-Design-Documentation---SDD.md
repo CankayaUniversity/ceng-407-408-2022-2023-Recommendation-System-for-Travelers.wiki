@@ -24,19 +24,21 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 •	Administrator: The user character that supervised the system and a registered administration user.
 
-•	Firebase:  Provides detailed documentation and cross-platform SDKs to help you build and ship apps on Android, iOS.
+•	Firebase:  Provides detailed documentation and cross-platform SDKs to help you build and ship apps on Android, iOS.[1]
 
-•	GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.
+•	GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.[2]
 
 •	Geolocation: The process or technique of identifying the geographical location of a person or device by means of digital information processed via the internet.
 
-•	Flutter: Mobile app development platform created by Google.
+•	Flutter: Mobile app development platform created by Google.[3]
 
-•	Dart: Client-optimized language for developing fast apps on any platform.
+•	Dart: Client-optimized language for developing fast apps on any platform.[3]
 
-•	UI: UI design stands for "user interface".
+•	Swift- A programming language created by Apple to develop applications for iOS, Mac, Apple TV and Apple Watch.[4]
 
-•	UX: UX design stands for "user experience".
+•	UI: UI design stands for "user interface".[5]
+
+•	UX: UX design stands for "user experience".[5]
 
 
 # 2 ARCHITECTURE DESIGN
@@ -497,8 +499,18 @@ As our project is a mobile project that is going to run on Users' phones our pro
 
 # 5 REFERENCES
 
-	[1] IEEE Standard for Information Technology - Systems Design - Software Design Descriptions | https://cengproject.cankaya.edu.tr/wpcontent/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+	[1] Li, Yishan, and Sathiamoorthy Manoharan. "A performance comparison of SQL and NoSQL databases." 2013 IEEE Pacific Rim conference on communications, computers and signal processing (PACRIM). IEEE, 2013.
 
-	[2] SOFTWARE DESIGN DOCUMENT | https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf
+	[2] Aughey, Robert J. "Applications of GPS technologies to field sports." International journal of sports physiology and performance 6.3 (2011): 295-310.
 
-	[3] Lucid | https://lucid.app/documents#/documents?folder_id=home
+	[3] Flutter Documentation | https://docs.flutter.dev/, Date Accessed: March 26, 2023.
+
+	[4] García, Cristian González, et al. "Swift vs. objective-c: A new programming language." IJIMAI 3.3 (2015): 74-81.
+
+	[5] Indriana, Marcelli, and Muhammad Leyri Adzani. "UI/UX analysis & design for mobile e-commerce application prototype on Gramedia. com." 2017 4th International Conference on New Media Studies (CONMEDIA). IEEE, 2017.
+
+	[6] IEEE Standard for Information Technology - Systems Design - Software Design Descriptions | https://cengproject.cankaya.edu.tr/wpcontent/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf, Date Accessed: March 26, 2023.
+
+	[7] SOFTWARE DESIGN DOCUMENT | https://senior.ceng.metu.edu.tr/2014/such/documents/SDD.pdf, Date Accessed: March 26, 2023.
+
+	[8] Lucid | https://lucid.app/documents#/documents?folder_id=home, Date Accessed: March 26, 2023.
