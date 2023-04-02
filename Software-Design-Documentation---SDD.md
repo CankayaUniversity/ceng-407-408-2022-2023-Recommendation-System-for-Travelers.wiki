@@ -343,9 +343,9 @@ Functions:
 
 Fields:
 
--	rate_num: 
--	rate_avg_num: 
--	most_pop_place_rate:
+-	rate_num: Rating given by the user to a place.
+-	rate_avg_num: Rating of the place.
+-	most_pop_place_rate: The rank of the place in popular places list.
 
 Functions: 
 
