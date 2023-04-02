@@ -24,7 +24,7 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 •	Administrator: The user character that supervised the system and a registered administration user.
 
-•	Firebase:  Provides detailed documentation and cross-platform SDKs to help you build and ship apps on Android, iOS.[1]
+•	Firebase: Offers comprehensive documentation and cross-platform SDKs to make it easier for developers to create and publish apps for iOS and Android. [1]
 
 •	GPS: The Global Positioning System is a satellite-based radio navigation system owned by the US government.[2]
 
