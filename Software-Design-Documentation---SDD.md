@@ -312,15 +312,15 @@ Functions:
 
 ### 2.2.3 Machine Learning
 
-![class_diagram_ml](https://user-images.githubusercontent.com/81471364/229302324-b9585fd0-2d40-493d-ab79-a37ae64acc5e.png)
+![ml_class_diagram](https://user-images.githubusercontent.com/81471364/229530961-c82337e4-391e-460d-94bb-8076259d1385.png)
 
 #### 2.2.3.1 Google Maps Dataset
 
-![ml_google_maps_dataset](https://user-images.githubusercontent.com/81471364/229302696-da028e6b-0d67-4ef0-92e0-c7863affb7d2.png)
+![ml_google_maps_dataset](https://user-images.githubusercontent.com/81471364/229533839-b5661df6-8b9a-4877-bbfd-27aa4c8ba4da.png)
 
 #### 2.2.3.2 User Class
 
-![ml_user_class](https://user-images.githubusercontent.com/81471364/229302734-082a22b4-2c57-44e2-b1b4-5be312196115.png)
+![ml_user_class](https://user-images.githubusercontent.com/81471364/229533706-5002f34a-41f6-41ed-97f7-a7dda9f48ed4.png)
 
 Fields:
 
@@ -339,13 +339,13 @@ Functions:
 
 #### 2.2.3.3 Evaluation Class
 
-![ml_evaluation_class](https://user-images.githubusercontent.com/81471364/229302749-15a93bd0-feda-446a-a201-e48dc436b0be.png)
+![ml_evaluation_class](https://user-images.githubusercontent.com/81471364/229533497-aebb669e-99ed-4d21-948f-ecae905327c2.png)
 
 Fields:
 
 -	rate_num: Rating given by the user to a place.
--	rate_avg_num: Rating of the place.
--	most_pop_place_rate: The rank of the place in popular places list.
+-	rate_avg: Rating of the place.
+-	most_pop_place_rate: The rank of the place in the popular places list.
 
 Functions: 
 
@@ -357,7 +357,7 @@ Functions:
 
 #### 2.2.3.4 Cluster Class
 
-![ml_cluster_class](https://user-images.githubusercontent.com/81471364/229302756-e0fe8fef-f82c-430e-8151-cc41e6d9a0fe.png)
+![ml_cluster_class](https://user-images.githubusercontent.com/81471364/229531915-058df3fd-4a40-4aba-9be9-87e0e2e409ad.png)
 
 Fields:
 
@@ -376,7 +376,7 @@ Functions:
 
 #### 2.2.3.5 Places Class
 
-![ml_places_class](https://user-images.githubusercontent.com/81471364/229302774-300c1e62-df56-4b26-b508-959f8581c64f.png)
+![ml_places_class](https://user-images.githubusercontent.com/81471364/229533364-e9bafe6f-24a2-4321-8f9c-96a91fa97643.png)
 
 Fields:
 
@@ -385,6 +385,7 @@ Fields:
 -	places_id: ID value of the place.
 -	places_rate: Rate value of the place.
 -	most_pop_places: Most popular places.
+-	users_place_rate: Rating given by the user.
 
 Functions: 
 
@@ -395,7 +396,7 @@ Functions:
 
 #### 2.2.3.6 Prediction Class
 
-![ml_prediction_class](https://user-images.githubusercontent.com/81471364/229302780-5e4cdc34-49f1-49b9-b303-620676120268.png)
+![ml_prediction_class](https://user-images.githubusercontent.com/81471364/229533060-11a9ca83-60b0-4518-9b7d-ea4af95d7fb8.png)
 
 Fields:
 
@@ -403,9 +404,11 @@ Fields:
 -	places_avg_rate: Places average rate.
 -	top_list: Most liked places.
 -	top_list_rate: Most liked places rates.
+-	users_places_avg_rates: Average of ratings given by users.
 
 Functions: 
 
+-	addPrediction(): This function is used for adding prediction.
 -	editPrediction(): This function is used for editing prediction.
 -	searchPrediction(): This function is used for searching a prediction.
 -	deletePrediction(): This function is used for deleting a prediction.
