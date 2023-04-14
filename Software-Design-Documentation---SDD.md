@@ -530,9 +530,9 @@ Functions:
 
 Fields:
 
--	gridItems: 
--	width:
--	PostGridConfiguration:
+-	gridItems: Grid items.
+-	width: Width of the grid.
+-	PostGridConfiguration: Post grid view model object.
 -	body: Body of the view.
 
 Functions:
@@ -545,8 +545,8 @@ Functions:
 
 Fields:
 
--	posts:
--	PostGridConfiguration:
+-	posts: Posts.
+-	config: Configuration for post grid.
 
 Functions:
 
@@ -561,13 +561,13 @@ Functions:
 
 Fields:
 
--	users:
--	posts:
+-	users: Users.
+-	posts: Posts.
 
 Functions:
 
 -	fetchUsers(): This function is for fetching users.
--	filteredUsers():
+-	filteredUsers(): Lists of filtered users.
 -	init(): Initialization function.
 
 #### 2.2.2.21 Search View
@@ -576,8 +576,8 @@ Functions:
 
 Fields:
 
--	searchText:
--	inSearchMode:
+-	searchText: Searched text.
+-	inSearchMode: Whether view is in search mode or not.
 -	viewModel: View model object.
 -	body: Body of the view.
 
@@ -598,8 +598,8 @@ Fields:
 Fields:
 
 -	viewModel: Seach view model object.
--	searchText:
--	users:
+-	searchText: Searched text.
+-	users: Users list.
 -	body: Body of the view.
 
 #### 2.2.2.24 User Cell
@@ -608,8 +608,8 @@ Fields:
 
 Fields:
 
--	user: 
--	body:
+-	user: User object.
+-	body: Body of the view.
 
 #### 2.2.2.25 User
 
@@ -632,7 +632,7 @@ Fields:
 
 Fields:
 
--	user:
+-	user: User object.
 
 Functions: 
 
@@ -719,9 +719,9 @@ Fields:
 Fields:
 
 -	viewModel: Auth view model object.
--	selectedIndex:
+-	selectedIndex: Selected index.
 -	body: Body of the view.
--	user:
+-	user: User.
 
 #### 2.2.2.34 Main Tab View
 
@@ -730,7 +730,7 @@ Fields:
 Fields:
 
 -	user: User object.
--	selectedIndex:
+-	selectedIndex: Selected index.
 -	body: Body of the view.
 -	logoutButton: Logout button.
 -	tabTitle: Title of the tab.
@@ -769,7 +769,7 @@ Fields:
 
 -	text:
 -	placeholder:
--	imageName:
+-	imageName: Name of the image.
 -	body: Body of the view.
 
 #### 2.2.2.38 Custom Secure Field
@@ -866,7 +866,7 @@ Functions:
 
 Fields:
 
--	parent:
+-	parent: Image picker object.
 
 Functions:
 
