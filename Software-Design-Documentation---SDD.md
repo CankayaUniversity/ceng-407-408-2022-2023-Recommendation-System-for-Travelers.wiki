@@ -318,11 +318,11 @@ Functions:
 
 Fields:
 
--	placemark:
--	id:
--	name:
--	title:
--	coordinate:
+-	placemark: Includes information about the place.
+-	id: ID of the place.
+-	name: Name of the place.
+-	title: Title of the place.
+-	coordinate: Coordination of the place.
 
 #### 2.2.2.2 MK Coordinate Region
 
@@ -330,7 +330,7 @@ Fields:
 
 Functions:
 
--	defaultRegion():
+-	defaultRegion(): 
 -	regionFromLandmark():
 
 #### 2.2.2.3 Location Manager-Extension
@@ -354,7 +354,7 @@ Fields:
 
 Functions:
 
--	init():
+-	init(): Initialization function.
 
 #### 2.2.2.5 Location Search Service
 
@@ -371,7 +371,7 @@ Fields:
 Functions:
 
 -	search():
--	init():
+-	init(): Initialization function.
 
 #### 2.2.2.6 Map View
 
@@ -398,13 +398,13 @@ Fields:
 
 Fields:
 
--	id:
--	username:
--	postOwnerUid:
--	profileImageUrl:
--	commentText:
--	timestamp:
--	uid:
+-	id: ID of the comment.
+-	username: Username of the user who made the comment.
+-	postOwnerUid: ID of the user who owns the post.
+-	profileImageUrl: Profile image of the user who made the comment.
+-	commentText: The content of the comment.
+-	timestamp: The date the comment was made.
+-	uid: ID of the user who made the comment.
 
 #### 2.2.2.9 Comment View Model
 
@@ -412,26 +412,29 @@ Fields:
 
 Fields:
 
--	post:
--	comments:
+-	post: The post that was commented about.
+-	comments: All comments of the post.
+
 Functions:
 
--	fetch():
--	init():
+-	uploadComment(): This function is for uploading the comment.
+-	fetch(): This function is for fetching all the comments of the post.
+-	init(): Initialization function.
 
 #### 2.2.2.10 Comments View
 
 ![ios-comments-view](https://user-images.githubusercontent.com/81471364/231916493-1ec8b2d8-7780-4703-89a6-0a718382ccc6.png)
 
 Fields:
+
 -	viewModel:
--	commentText:
-•	body:
+-	commentText: The content of the comment.
+-	body:
 
 Functions:
 
--	uploadComment():
--	init():
+-	uploadComment(): This function is for uploading the comment.
+-	init(): Initialization function.
 
 #### 2.2.2.11 Comments Cell
 
@@ -439,46 +442,435 @@ Functions:
 
 Fields:
 
--	comment:
+-	comment: Comment object.
 -	body:
 
 #### 2.2.2.12 Custom Input View
+
+![ios-custom-input-view](https://user-images.githubusercontent.com/81471364/231919070-9c67e7f8-f132-44e7-a04a-f86c09dda8fa.png)
+
+Fields:
+
+-	inputText:
+-	action:
+-	body:
+
 #### 2.2.2.13 Post
+
+![ios-post](https://user-images.githubusercontent.com/81471364/231921127-c37a14fa-c85d-48b9-b95b-4c87779a96cd.png)
+
+Fields:
+
+-	id: ID of the post.
+-	ownerUid: ID of owner of the post.
+-	ownerUsername: Username of owner of the post.
+-	caption: Caption of the post.
+-	likes: Amount of likes of the post.
+-	imageUrl: URL of the image of the post.
+-	timestamp: The date of the post was shared.
+-	ownerImageUrl: The URL of the profile picture of owner of the post. 
+-	didlike: Whether the post is liked or not.
+	
 #### 2.2.2.14 Feed View Model-Class
+
+![ios-feed-view-model-class](https://user-images.githubusercontent.com/81471364/231922223-da8f3d33-277b-49b4-92e1-e4a0ee286f29.png)
+
+Fields:
+
+-	posts: Posts.
+
+Functions:
+
+-	fetchPosts(): This function is for fetching the posts.
+-	init(): Initialization function.
+
 #### 2.2.2.15 Feed View
+
+![ios-feed-view](https://user-images.githubusercontent.com/81471364/231922325-8186c24a-fa8e-4560-9bc4-7af656554c66.png)
+
+Fields:
+
+-	viewModel:
+-	body:
+
 #### 2.2.2.16 Feed Cell
+
+![ios-feed-cell](https://user-images.githubusercontent.com/81471364/231922409-862121a5-852d-4931-8a92-68e50552b95f.png)
+
+Fields:
+
+-	viewModel:
+-	didLike:
+-	body:
+
+Functions:
+
+-	init(): Initialization function.
+
 #### 2.2.2.17 Feed Cell View Model
+
+![ios-feed-cell-view-model](https://user-images.githubusercontent.com/81471364/231922451-d1ab1b76-c2a6-4a09-a73d-7786d5f31e13.png)
+
+Fields:
+
+-	post:
+-	likeString:
+-	label:
+
+Functions:
+
+-	like(): This function is for liking the post.
+-	unlike(): This function is for unliking the post.
+-	checkIfUserLikedPost(): This function checks whether the user has liked the post before.
+-	init(): Initialization function.
+
 #### 2.2.2.18 Post Grid View
+
+![ios-post-grid-view](https://user-images.githubusercontent.com/81471364/231922713-ec9f7aac-3274-48f2-a7b7-846b05e1aff5.png)
+
+Fields:
+
+-	gridItems: 
+-	width:
+-	PostGridConfiguration:
+-	body:
+
+Functions:
+
+-	init(): Initialization function.
+
 #### 2.2.2.19 Post Grid View Model
+
+![ios-post-grid-view-model](https://user-images.githubusercontent.com/81471364/231922755-6cd369af-cd97-4cea-bbea-3facd6fcebbd.png)
+
+Fields:
+
+-	posts:
+-	PostGridConfiguration:
+
+Functions:
+
+-	fetchPosts():
+-	fetchProfilePagePosts():
+-	init(): Initialization function.
+
 #### 2.2.2.20 Search View Model
+
+![ios-search-view-model](https://user-images.githubusercontent.com/81471364/231922814-7eb2d2e7-763b-43d4-ba3b-b1ed584a856c.png)
+
+Fields:
+
+-	users:
+-	posts:
+
+Functions:
+
+-	fetchUsers():
+-	filteredUsers():
+-	init(): Initialization function.
+
 #### 2.2.2.21 Search View
+
+![ios-search-view](https://user-images.githubusercontent.com/81471364/231922851-93376c40-99c6-4c0d-81ef-c7cfcf6d30fa.png)
+
+Fields:
+
+-	searchText:
+-	inSearchMode:
+-	viewModel:
+-	body:
+
 #### 2.2.2.22 Search Bar
+
+![ios-search-bar](https://user-images.githubusercontent.com/81471364/231922876-57a7d505-f768-458c-92a3-e5dd83af75fe.png)
+
+Fields:
+
+-	text: The content written into the search bar to search.
+-	isEditing:
+-	body:
+
 #### 2.2.2.23 User List View
+
+![ios-user-list-view](https://user-images.githubusercontent.com/81471364/231922900-32db4083-ee5b-4d0f-83fe-055e0903c7f8.png)
+
+Fields:
+
+-	viewModel:
+-	searchText:
+-	users:
+-	body:
+
 #### 2.2.2.24 User Cell
+
+![ios-user-cell](https://user-images.githubusercontent.com/81471364/231922924-e1965c12-9f87-4564-b183-d79a27baf7f3.png)
+
+Fields:
+
+-	user: 
+-	body:
+
 #### 2.2.2.25 User
+
+![ios-user](https://user-images.githubusercontent.com/81471364/231922963-fe21be1e-1bfd-4b4d-9268-b23c007e6c1b.png)
+
+Fields:
+
+-	username: Username of the user.
+-	email: Email of the user.
+-	profileImageUrl: URL of the profile picture of the user.
+-	uid: User ID.
+-	fullname: Fullname of the user.
+-	id:
+-	isFollowed:
+-	isCurrentUser: 
+
 #### 2.2.2.26 Profile View Model
+
+![ios-profile-view-model](https://user-images.githubusercontent.com/81471364/231922980-cee4e3f6-4e16-4626-b62c-af38eb18dfa9.png)
+
+Fields:
+
+-	user:
+
+Functions: 
+
+-	follow(): This function is for following the user.
+-	unfollow(): This function is for unfollowing the user.
+-	checkIfUserIsFollowing(): This function checks whether the user has followed the user before or not.
+-	init(): Initialization function.
+
 #### 2.2.2.27 Profile Action Button View
+
+![ios-profile-action-button-view](https://user-images.githubusercontent.com/81471364/231923014-13f49bc6-916b-4008-b9e8-4fd425bdeb7c.png)
+
+Fields:
+
+-	viewModel:
+-	isFollowed:
+-	body:
+
 #### 2.2.2.28 Profile View
+
+![ios-profile-view](https://user-images.githubusercontent.com/81471364/231923040-fa21066b-89f9-4f8b-b5a4-003d773a08b0.png)
+
+Fields:
+
+-	user:
+-	viewModel:
+-	body:
+
+Functions:
+
+-	init(): Initialization function.
+
 #### 2.2.2.29 Profile Header View
+
+![ios-profile-header-view](https://user-images.githubusercontent.com/81471364/231923138-62e910bf-25b8-4fa2-9113-10180a592ecb.png)
+
+Fields:
+
+-	viewModel:
+-	body:
+
 #### 2.2.2.30 User Stat View
+
+![ios-user-stat-view](https://user-images.githubusercontent.com/81471364/231923166-567f28e8-603b-4b14-aa27-9204364cb37f.png)
+
+Fields:
+
+-	value:
+-	title:
+-	body:
+
 #### 2.2.2.31 Auth View Model
+
+![ios-auth-view-model](https://user-images.githubusercontent.com/81471364/231923177-1f833d5e-52a1-403f-98a6-4908b16441eb.png)
+
+Fields:
+
+-	userSession:
+-	currentUser:
+-	shared:
+
+Functions:
+
+-	login(): This function is for logging in.
+-	register(): This function is for registering.
+-	signOut(): This function is for signing out.
+-	fetchUser(): This function is for fetching user.
+-	resetPassword(): This function is for resetting the users password.
+-	init(): Initialization function.
+
 #### 2.2.2.32 Reset Password View
+
+![ios-reset-password-view](https://user-images.githubusercontent.com/81471364/231923198-0ca0eda8-6539-4152-b86d-f4762ca00773.png)
+
+Fields:
+
+-	viewModel:
+-	body:
+
 #### 2.2.2.33 Content View
+
+![ios-content-view](https://user-images.githubusercontent.com/81471364/231923202-2951f387-64cc-47fa-a8c9-68b2cf6f01d4.png)
+
+Fields:
+
+-	viewModel:
+-	selectedIndex:
+-	body:
+-	user:
+
 #### 2.2.2.34 Main Tab View
+
+![ios-main-tab-view](https://user-images.githubusercontent.com/81471364/231923217-59e2560c-8d8e-456b-874b-369168613a70.png)
+
+Fields:
+
+-	user:
+-	selectedIndex:
+-	body:
+-	logoutButton:
+-	tabTitle:
+
 #### 2.2.2.35 Register View-Struct
+
+![ios-register-view-struct](https://user-images.githubusercontent.com/81471364/231923226-74607347-3143-46ca-8a39-c8e3aceaf221.png)
+
+Fields:
+
+-	email: Email of the user.
+-	username: Username of the user.
+-	fullname: Fullname of the user.
+-	password: Password of the user.
+-	selectedImage: Selected image by the user.
+-	profileImage: Profile image of the user.
+-	isImagePickedPresented:
+-	viewModel:
+-	mode:
+-	body:
+-	profileImage:
+
 #### 2.2.2.36 Register View-Extension
+
+![ios-register-view-exntension](https://user-images.githubusercontent.com/81471364/231923236-a6af3c6f-754e-4159-ab5c-ea997d1909a3.png)
+
+Functions:
+
+-	loadImage():
+
 #### 2.2.2.37 Custom Text Field
+
+![ios-custom-text-field](https://user-images.githubusercontent.com/81471364/231923252-c8eb0574-ece3-44c6-982f-7630361a7225.png)
+
+Fields:
+
+-	text:
+-	placeholder:
+-	imageName:
+-	body:
+
 #### 2.2.2.38 Custom Secure Field
+
+![ios-custom-secure-field](https://user-images.githubusercontent.com/81471364/231923266-a5c39fc1-d548-4dc3-b494-ec14bddf614f.png)
+
+Fields:
+
+-	text:
+-	placeholder:
+-	body:
+
 #### 2.2.2.39 Login View
+
+![ios-login-view](https://user-images.githubusercontent.com/81471364/231923277-d3693c82-5f7c-49b3-87cb-ff5e91ad820e.png)
+
+Fields:
+
+-	email: Email of the user.
+-	password: Password of the user.
+-	viewModel:
+-	body:
+
 #### 2.2.2.40 Upload Post View Model
+
+![ios-upload-post-view-model](https://user-images.githubusercontent.com/81471364/231923284-52dd3f45-139f-4536-bcad-424dbd98ee36.png)
+
+Functions:
+
+-	uploadPost(): This function is for uploading a post.
+
 #### 2.2.2.41 Image Uploader
+
+![ios-image-uploader](https://user-images.githubusercontent.com/81471364/231923293-0ad385e9-3f80-4113-b2b9-f4ec0076de9c.png)
+
+Functions:
+
+-	uploadImage(): This function is for uploading an image.
+
 #### 2.2.2.42 Upload Post View-Struct
+
+![ios-upload-post-view-struct](https://user-images.githubusercontent.com/81471364/231923300-a19cfe45-4aff-4440-812c-3dd205f4a98c.png)
+
+Fields:
+
+-	selectedImage: 
+-	postImage:
+-	captionText:
+-	isImagePickerPresented:
+-	tabIndex:
+-	viewModel:
+-	body:
+-	image:
+
 #### 2.2.2.43 Upload Post View-Extension
+
+![ios-upload-post-view-extension](https://user-images.githubusercontent.com/81471364/231923312-3ea15d9f-659d-4c53-8750-02372bb204b4.png)
+
+Functions:
+
+-	loadImage(): This function is for loading an image.
+
 #### 2.2.2.44 Text Area
+
+![ios-text-area](https://user-images.githubusercontent.com/81471364/231923318-c6035034-414a-45de-b0cf-352e272466e5.png)
+
+Fields:
+
+-	text:
+-	placeholder:
+-	body: 
+
+Functions:
+
+-	init(): Initialization function.
+
 #### 2.2.2.45 Image Picker
+
+![ios-image-picker](https://user-images.githubusercontent.com/81471364/231923329-62db459f-a6b5-4c4a-89f9-2b2ad7784af7.png)
+
+Fields:
+
+-	image:
+
+Functions:
+
+-	makeUIViewController():
+-	makeCoordinator():
+-	updateUIViewController():
+
 #### 2.2.2.46 Coordinator
 
+![ios-controller](https://user-images.githubusercontent.com/81471364/231923341-59831106-b9f2-4efa-989c-591a0ad83676.png)
 
+Fields:
+
+-	parent:
+
+Functions:
+
+-	imagePickerController():
+-	init(): Initialization function. 
 
 ### 2.2.3 Machine Learning
 
