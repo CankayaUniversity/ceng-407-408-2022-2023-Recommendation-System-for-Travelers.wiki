@@ -309,430 +309,175 @@ Functions:
 -	getData(): This function is used for getting data.
 
 ### 2.2.2 IOS
-#### 2.2.2.
+
+![ios-class-diagram](https://user-images.githubusercontent.com/81471364/231915574-b0e763f7-3a79-4b4c-89c1-2e39b807acaf.png)
+
+#### 2.2.2.1 Landmark
+
+![iod-landmark](https://user-images.githubusercontent.com/81471364/231915601-82bc2ef2-b0be-4446-9374-1f05863a3f70.png)
 
 Fields:
 
+-	placemark:
+-	id:
+-	name:
+-	title:
+-	coordinate:
 
-Functions:
-#### 2.2.2.
+#### 2.2.2.2 MK Coordinate Region
 
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
+![ios-mk-coordinate-region](https://user-images.githubusercontent.com/81471364/231915730-1f07d621-dd17-4875-8f76-074482baa577.png)
 
 Functions:
 
-#### 2.2.2.
+-	defaultRegion():
+-	regionFromLandmark():
 
-Fields:
-#### 2.2.2.
+#### 2.2.2.3 Location Manager-Extension
 
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
+![ios-location-manager-extension](https://user-images.githubusercontent.com/81471364/231915797-1000b2fc-4e11-4f1d-8e76-2fec4d4f9678.png)
 
 Functions:
 
-#### 2.2.2.
+-	checkAuthorization():
+-	locationManagerDidChangeAuthorization():
+-	locationManager():
+
+#### 2.2.2.4 Location Manager-Class
+
+![ios-location-manager-class](https://user-images.githubusercontent.com/81471364/231915900-30c5a092-efdf-472e-9a17-b5985ff4f0ae.png)
 
 Fields:
 
+-	locationManager:
+-	region:
 
 Functions:
 
-#### 2.2.2.
+-	init():
+
+#### 2.2.2.5 Location Search Service
+
+![ios-location-search-service](https://user-images.githubusercontent.com/81471364/231915976-b6ee7124-76e3-4f96-a71a-a6c42b9e9689.png)
 
 Fields:
 
+-	region:
+-	locationManager:
+-	cancellables:
+-	landmarks:
+-	landmark:
 
 Functions:
 
-#### 2.2.2.
+-	search():
+-	init():
 
-Fields:
-#### 2.2.2.
+#### 2.2.2.6 Map View
 
-Fields:
-
-
-Functions:
-#### 2.2.2.
+![ios-map-view](https://user-images.githubusercontent.com/81471364/231916043-48e85d45-e335-42ec-870c-3b59c98321c5.png)
 
 Fields:
 
+-	localSearchService:
+-	search:
+-	body:
 
-Functions:
+#### 2.2.2.7 Landmark List View
 
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
+![ios-lanmdmark-list-view](https://user-images.githubusercontent.com/81471364/231916110-35d5e6af-f250-47fa-bea0-099a4ca39108.png)
 
 Fields:
 
+-	localSearchService:
+-	body:
 
-Functions:
+#### 2.2.2.8 Comment
 
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
+![ios-comment](https://user-images.githubusercontent.com/81471364/231916160-7f140a1d-4ae2-42a7-94d7-3a234c5a5471.png)
 
 Fields:
 
+-	id:
+-	username:
+-	postOwnerUid:
+-	profileImageUrl:
+-	commentText:
+-	timestamp:
+-	uid:
 
-Functions:
+#### 2.2.2.9 Comment View Model
 
-#### 2.2.2.
+![ios-comment-view-model](https://user-images.githubusercontent.com/81471364/231916405-edf61a86-5856-4f29-a30f-204ac6b5de36.png)
 
 Fields:
 
-
+-	post:
+-	comments:
 Functions:
 
-#### 2.2.2.
+-	fetch():
+-	init():
+
+#### 2.2.2.10 Comments View
+
+![ios-comments-view](https://user-images.githubusercontent.com/81471364/231916493-1ec8b2d8-7780-4703-89a6-0a718382ccc6.png)
 
 Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
+-	viewModel:
+-	commentText:
+•	body:
 
 Functions:
 
-#### 2.2.2.
+-	uploadComment():
+-	init():
+
+#### 2.2.2.11 Comments Cell
+
+![ios-comments-cell](https://user-images.githubusercontent.com/81471364/231916591-e5e0a71b-bfe4-4d91-8b98-5da83553c359.png)
 
 Fields:
 
+-	comment:
+-	body:
+
+#### 2.2.2.12 Custom Input View
+#### 2.2.2.13 Post
+#### 2.2.2.14 Feed View Model-Class
+#### 2.2.2.15 Feed View
+#### 2.2.2.16 Feed Cell
+#### 2.2.2.17 Feed Cell View Model
+#### 2.2.2.18 Post Grid View
+#### 2.2.2.19 Post Grid View Model
+#### 2.2.2.20 Search View Model
+#### 2.2.2.21 Search View
+#### 2.2.2.22 Search Bar
+#### 2.2.2.23 User List View
+#### 2.2.2.24 User Cell
+#### 2.2.2.25 User
+#### 2.2.2.26 Profile View Model
+#### 2.2.2.27 Profile Action Button View
+#### 2.2.2.28 Profile View
+#### 2.2.2.29 Profile Header View
+#### 2.2.2.30 User Stat View
+#### 2.2.2.31 Auth View Model
+#### 2.2.2.32 Reset Password View
+#### 2.2.2.33 Content View
+#### 2.2.2.34 Main Tab View
+#### 2.2.2.35 Register View-Struct
+#### 2.2.2.36 Register View-Extension
+#### 2.2.2.37 Custom Text Field
+#### 2.2.2.38 Custom Secure Field
+#### 2.2.2.39 Login View
+#### 2.2.2.40 Upload Post View Model
+#### 2.2.2.41 Image Uploader
+#### 2.2.2.42 Upload Post View-Struct
+#### 2.2.2.43 Upload Post View-Extension
+#### 2.2.2.44 Text Area
+#### 2.2.2.45 Image Picker
+#### 2.2.2.46 Coordinator
 
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
-
-#### 2.2.2.
-
-Fields:
-
-
-Functions:
 
 
 ### 2.2.3 Machine Learning
