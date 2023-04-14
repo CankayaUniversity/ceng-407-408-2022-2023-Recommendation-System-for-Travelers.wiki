@@ -330,8 +330,8 @@ Fields:
 
 Functions:
 
--	defaultRegion(): 
--	regionFromLandmark():
+-	defaultRegion(): This function is for setting default region.
+-	regionFromLandmark(): This function is for finding region from the landmark.
 
 #### 2.2.2.3 Location Manager-Extension
 
@@ -339,9 +339,9 @@ Functions:
 
 Functions:
 
--	checkAuthorization():
--	locationManagerDidChangeAuthorization():
--	locationManager():
+-	checkAuthorization(): This funtction is for checking authorization.
+-	locationManagerDidChangeAuthorization(): This function is for checking whether the manager made a change the authorization or not.
+-	locationManager(): Constructor for location manager.
 
 #### 2.2.2.4 Location Manager-Class
 
@@ -349,8 +349,8 @@ Functions:
 
 Fields:
 
--	locationManager:
--	region:
+-	locationManager: Location manager.
+-	region: Region of the location.
 
 Functions:
 
@@ -362,15 +362,15 @@ Functions:
 
 Fields:
 
--	region:
--	locationManager:
--	cancellables:
--	landmarks:
--	landmark:
+-	region: Region.
+-	locationManager: Location manager.
+-	cancellables: 
+-	landmarks: Landmarks lists.
+-	landmark: Landmark.
 
 Functions:
 
--	search():
+-	search(): This function is for searching.
 -	init(): Initialization function.
 
 #### 2.2.2.6 Map View
@@ -379,9 +379,9 @@ Functions:
 
 Fields:
 
--	localSearchService:
--	search:
--	body:
+-	localSearchService: Location search service object.
+-	search: Searched content.
+-	body: Body of the view.
 
 #### 2.2.2.7 Landmark List View
 
@@ -389,8 +389,8 @@ Fields:
 
 Fields:
 
--	localSearchService:
--	body:
+-	localSearchService: Local search service object.
+-	body: Body of the view.
 
 #### 2.2.2.8 Comment
 
@@ -427,9 +427,9 @@ Functions:
 
 Fields:
 
--	viewModel:
+-	viewModel: Comment view model.
 -	commentText: The content of the comment.
--	body:
+-	body: Body of the view.
 
 Functions:
 
@@ -443,7 +443,7 @@ Functions:
 Fields:
 
 -	comment: Comment object.
--	body:
+-	body: Body of the view.
 
 #### 2.2.2.12 Custom Input View
 
@@ -453,7 +453,7 @@ Fields:
 
 -	inputText:
 -	action:
--	body:
+-	body: Body of the view.
 
 #### 2.2.2.13 Post
 
@@ -490,8 +490,8 @@ Functions:
 
 Fields:
 
--	viewModel:
--	body:
+-	viewModel: View model object.
+-	body: Body of the view.
 
 #### 2.2.2.16 Feed Cell
 
@@ -499,9 +499,9 @@ Fields:
 
 Fields:
 
--	viewModel:
+-	viewModel: Feed cell view model object.
 -	didLike:
--	body:
+-	body: Body of the view.
 
 Functions:
 
@@ -533,7 +533,7 @@ Fields:
 -	gridItems: 
 -	width:
 -	PostGridConfiguration:
--	body:
+-	body: Body of the view.
 
 Functions:
 
@@ -550,8 +550,9 @@ Fields:
 
 Functions:
 
--	fetchPosts():
--	fetchProfilePagePosts():
+-	fetchPosts(): This function is for fetching posts.
+-	fetchExplorePagePosts(): This function is for fetching explore page posts.
+-	fetchProfilePagePosts(): This function is for fetching profile page posts.
 -	init(): Initialization function.
 
 #### 2.2.2.20 Search View Model
@@ -565,7 +566,7 @@ Fields:
 
 Functions:
 
--	fetchUsers():
+-	fetchUsers(): This function is for fetching users.
 -	filteredUsers():
 -	init(): Initialization function.
 
@@ -577,8 +578,8 @@ Fields:
 
 -	searchText:
 -	inSearchMode:
--	viewModel:
--	body:
+-	viewModel: View model object.
+-	body: Body of the view.
 
 #### 2.2.2.22 Search Bar
 
@@ -587,8 +588,8 @@ Fields:
 Fields:
 
 -	text: The content written into the search bar to search.
--	isEditing:
--	body:
+-	isEditing: Whether the user is editing the text or not.
+-	body: Body of the view.
 
 #### 2.2.2.23 User List View
 
@@ -596,10 +597,10 @@ Fields:
 
 Fields:
 
--	viewModel:
+-	viewModel: Seach view model object.
 -	searchText:
 -	users:
--	body:
+-	body: Body of the view.
 
 #### 2.2.2.24 User Cell
 
@@ -646,9 +647,9 @@ Functions:
 
 Fields:
 
--	viewModel:
--	isFollowed:
--	body:
+-	viewModel: Profile view model object.
+-	isFollowed: This function checks whether the user has already followed the user or not.
+-	body: Body of the view.
 
 #### 2.2.2.28 Profile View
 
@@ -656,9 +657,9 @@ Fields:
 
 Fields:
 
--	user:
--	viewModel:
--	body:
+-	user: User object.
+-	viewModel: Profile view model object.
+-	body: Body of the view.
 
 Functions:
 
@@ -670,8 +671,8 @@ Functions:
 
 Fields:
 
--	viewModel:
--	body:
+-	viewModel: Profile view model object.
+-	body: Body of the view.
 
 #### 2.2.2.30 User Stat View
 
@@ -681,7 +682,7 @@ Fields:
 
 -	value:
 -	title:
--	body:
+-	body: Body of the view.
 
 #### 2.2.2.31 Auth View Model
 
@@ -689,8 +690,8 @@ Fields:
 
 Fields:
 
--	userSession:
--	currentUser:
+-	userSession: Users session.
+-	currentUser: User object belongs to current user.
 -	shared:
 
 Functions:
@@ -708,8 +709,8 @@ Functions:
 
 Fields:
 
--	viewModel:
--	body:
+-	viewModel: Auth view model object.
+-	body: Body of the view.
 
 #### 2.2.2.33 Content View
 
@@ -717,9 +718,9 @@ Fields:
 
 Fields:
 
--	viewModel:
+-	viewModel: Auth view model object.
 -	selectedIndex:
--	body:
+-	body: Body of the view.
 -	user:
 
 #### 2.2.2.34 Main Tab View
@@ -728,11 +729,11 @@ Fields:
 
 Fields:
 
--	user:
+-	user: User object.
 -	selectedIndex:
--	body:
--	logoutButton:
--	tabTitle:
+-	body: Body of the view.
+-	logoutButton: Logout button.
+-	tabTitle: Title of the tab.
 
 #### 2.2.2.35 Register View-Struct
 
@@ -747,9 +748,9 @@ Fields:
 -	selectedImage: Selected image by the user.
 -	profileImage: Profile image of the user.
 -	isImagePickedPresented:
--	viewModel:
+-	viewModel: Auth view model object.
 -	mode:
--	body:
+-	body: Body of the view.
 -	profileImage:
 
 #### 2.2.2.36 Register View-Extension
@@ -758,7 +759,7 @@ Fields:
 
 Functions:
 
--	loadImage():
+-	loadImage(): This function is for loading an image.
 
 #### 2.2.2.37 Custom Text Field
 
@@ -769,7 +770,7 @@ Fields:
 -	text:
 -	placeholder:
 -	imageName:
--	body:
+-	body: Body of the view.
 
 #### 2.2.2.38 Custom Secure Field
 
@@ -779,7 +780,7 @@ Fields:
 
 -	text:
 -	placeholder:
--	body:
+-	body: Body of the view.
 
 #### 2.2.2.39 Login View
 
@@ -789,8 +790,8 @@ Fields:
 
 -	email: Email of the user.
 -	password: Password of the user.
--	viewModel:
--	body:
+-	viewModel: Auth view model object.
+-	body: Body of the view.
 
 #### 2.2.2.40 Upload Post View Model
 
@@ -816,11 +817,11 @@ Fields:
 
 -	selectedImage: 
 -	postImage:
--	captionText:
+-	captionText: Caption of the post.
 -	isImagePickerPresented:
 -	tabIndex:
--	viewModel:
--	body:
+-	viewModel: View model object.
+-	body: Body of the view.
 -	image:
 
 #### 2.2.2.43 Upload Post View-Extension
@@ -839,7 +840,7 @@ Fields:
 
 -	text:
 -	placeholder:
--	body: 
+-	body: Body of the view.
 
 Functions:
 
