@@ -310,6 +310,41 @@ Functions:
 
 ### 2.2.2 IOS
 
+#### 2.2.2.
+
+Fields:
+
+
+Functions:
+#### 2.2.2.
+
+Fields:
+
+
+Functions:
+
+#### 2.2.2.
+
+Fields:
+
+
+Functions:
+
+#### 2.2.2.
+
+Fields:
+
+
+Functions:
+
+#### 2.2.2.
+
+Fields:
+
+
+Functions:
+
+
 ### 2.2.3 Machine Learning
 
 ![ml_class_diagram](https://user-images.githubusercontent.com/81471364/229530961-c82337e4-391e-460d-94bb-8076259d1385.png)
