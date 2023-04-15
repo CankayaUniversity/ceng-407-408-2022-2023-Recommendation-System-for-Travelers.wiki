@@ -25,7 +25,7 @@ Machine Learning: ML is a subset of AI (artificial intelligence) that focuses on
 
 User: A person who uses or operates something.
 
-IOS: A mobile operating system created by Apple.
+iOS: A mobile operating system created by Apple.
 
 Android: A mobile operating system created by America; Google.
 
@@ -83,11 +83,11 @@ Flexibility and efficiency, Aesthetic and minimalist design, Help and documentat
 
 ### 3.1.2 Hardware Interfaces 
 
-The project is a mobile-based application. The client-side application will be developed as an Android and IOS application. To use the application user must have an Android or IOS-based operating system device. Since the application will work on the map, location permission must be given from the d used. Also, if the user wants to add a photo of the places they visited, camera and gallery access are needed.
+The project is a mobile-based application. The client-side application will be developed as an Android and iOS application. To use the application user must have an Android or iOS-based operating system device. Since the application will work on the map, location permission must be given from the d used. Also, if the user wants to add a photo of the places they visited, camera and gallery access are needed.
 
 ### 3.1.3 Software Interfaces 
 
-To develop the application, Flutter is the main programming language for Android devices, and for IOS devices, Swift programming language will be used. The application will support Android and IOS. To develop this application, Google’s database Google API will be used. Also, we are using GPS for location services.
+To develop the application, Flutter is the main programming language for Android devices, and for iOS devices, Swift programming language will be used. The application will support Android and iOS. To develop this application, Google’s database Google API will be used. Also, we are using GPS for location services.
 
 ### 3.1.4 Communications Interfaces 
 
