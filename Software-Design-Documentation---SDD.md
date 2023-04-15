@@ -18,7 +18,7 @@ A recommendation system for travelers is a mobile application that learns the lo
 
 •	Android: A mobile operating system based on a modified version of the Linux kernel and other open-source software.
 
-•	IOS: A mobile operating system created and developed by Apple.
+•	iOS: A mobile operating system created and developed by Apple.
 
 •	User: Any user character that is yet to register to the system.
 
@@ -1055,7 +1055,7 @@ We got limited Time to Create this project so we will be using 3 steps finish me
 
 ## 4.2 Performance
 
-As our project is a mobile project that is going to run on Users' phones our project's performance will be dependent on User's internet, Android, IOS phone Memory, and Android, IOS version.
+As our project is a mobile project that is going to run on Users' phones our project's performance will be dependent on User's internet, Android, iOS phone Memory, and Android, iOS version.
 
 ## 4.3 Application Constraints
 
