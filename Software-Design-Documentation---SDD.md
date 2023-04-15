@@ -308,7 +308,7 @@ Functions:
 -	ProfilePage(): Constructor for Profile Page class.
 -	getData(): This function is used for getting data.
 
-### 2.2.2 IOS
+### 2.2.2 iOS
 
 ![ios-class-diagram](https://user-images.githubusercontent.com/81471364/231915574-b0e763f7-3a79-4b4c-89c1-2e39b807acaf.png)
 
@@ -364,7 +364,7 @@ Fields:
 
 -	region: Region.
 -	locationManager: Location manager.
--	cancellables: 
+-	cancellables: Temporary variable for location.
 -	landmarks: Landmarks lists.
 -	landmark: Landmark.
 
@@ -451,8 +451,8 @@ Fields:
 
 Fields:
 
--	inputText:
--	action:
+-	inputText: Placeholder text.
+-	action: Action button.
 -	body: Body of the view.
 
 #### 2.2.2.13 Post
@@ -500,7 +500,7 @@ Fields:
 Fields:
 
 -	viewModel: Feed cell view model object.
--	didLike:
+-	didLike: Whether the post is liked or not.
 -	body: Body of the view.
 
 Functions:
@@ -513,9 +513,9 @@ Functions:
 
 Fields:
 
--	post:
--	likeString:
--	label:
+-	post: Post object.
+-	likeString: Controls the string "like" or "likes" based on the amount of likes.
+-	label: Label of the string.
 
 Functions:
 
@@ -622,9 +622,9 @@ Fields:
 -	profileImageUrl: URL of the profile picture of the user.
 -	uid: User ID.
 -	fullname: Fullname of the user.
--	id:
--	isFollowed:
--	isCurrentUser: 
+-	id: Document ID of the posts in profile view.
+-	isFollowed: Bool variable for whether the user has already followed the user or not.
+-	isCurrentUser: Bool variable for whether the user is the current user or not.
 
 #### 2.2.2.26 Profile View Model
 
@@ -680,8 +680,8 @@ Fields:
 
 Fields:
 
--	value:
--	title:
+-	value: Amount of posts.
+-	title: Text below the amount of posts.
 -	body: Body of the view.
 
 #### 2.2.2.31 Auth View Model
@@ -692,7 +692,7 @@ Fields:
 
 -	userSession: Users session.
 -	currentUser: User object belongs to current user.
--	shared:
+-	shared: AuthViewModel object.
 
 Functions:
 
@@ -749,7 +749,7 @@ Fields:
 -	profileImage: Profile image of the user.
 -	isImagePickedPresented:
 -	viewModel: Auth view model object.
--	mode:
+-	mode: Screen movement animation oriantation between register and login screen.
 -	body: Body of the view.
 -	profileImage:
 
@@ -767,8 +767,8 @@ Functions:
 
 Fields:
 
--	text:
--	placeholder:
+-	text: Input text. 
+-	placeholder: Placeholder.
 -	imageName: Name of the image.
 -	body: Body of the view.
 
@@ -778,8 +778,8 @@ Fields:
 
 Fields:
 
--	text:
--	placeholder:
+-	text: Input text.
+-	placeholder: Placeholder.
 -	body: Body of the view.
 
 #### 2.2.2.39 Login View
@@ -815,14 +815,14 @@ Functions:
 
 Fields:
 
--	selectedImage: 
--	postImage:
+-	selectedImage: Selected image.
+-	postImage: Image of the post.
 -	captionText: Caption of the post.
--	isImagePickerPresented:
--	tabIndex:
+-	isImagePickerPresented: A bool that controls image picker.
+-	tabIndex: The order of the posts.
 -	viewModel: View model object.
 -	body: Body of the view.
--	image:
+-	image: Image.
 
 #### 2.2.2.43 Upload Post View-Extension
 
@@ -838,8 +838,8 @@ Functions:
 
 Fields:
 
--	text:
--	placeholder:
+-	text: Input text.
+-	placeholder: Placeholder.
 -	body: Body of the view.
 
 Functions:
@@ -852,13 +852,13 @@ Functions:
 
 Fields:
 
--	image:
+-	image: Image.
 
 Functions:
 
--	makeUIViewController():
--	makeCoordinator():
--	updateUIViewController():
+-	makeUIViewController(): Function that controls image picker.
+-	makeCoordinator(): Function that controls coordinator.
+-	updateUIViewController(): Function that controls choosing image.
 
 #### 2.2.2.46 Coordinator
 
@@ -870,7 +870,7 @@ Fields:
 
 Functions:
 
--	imagePickerController():
+-	imagePickerController(): Function that controls image picker.
 -	init(): Initialization function. 
 
 ### 2.2.3 Machine Learning
