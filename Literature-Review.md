@@ -1,4 +1,4 @@
-## Recommendation System for Travelers
+## Recommendation System for TravelersI
 ## Literature Review
 #### Taha Koyutürk, Abdullah Ömür Şenocak, Ceren Eroğlu, Hüseyin Dikbasan, Pelin Su Gök
 
@@ -128,7 +128,7 @@ Java is a network-centric, object-oriented, and multi-platform language of progr
 It first appeared in 2011. It was statically written by JetBrains company to be fully compatible with Java and was fully accepted by Google in 2017. It is free and open source with an Apache 2.0 license, and can also be used together with JavaScript and in HTML pages. Java and Kotlin can be defined as programming languages that complement each other, the biggest difference and advantage from Java is that the probability of receiving a null warning is close to impossible.[25] Although it can be used in server and client-side developments, the most widely used area is to develop Android applications.
 
 ## 4.3 Dart
-It is a programming language developed by Google in 2011 and has become standardized by ECMA for the development of mobile applications, web applications, servers, and IoT devices.[26] It is largely similar to C as a syntax, it can be compiled using machine code or JavaScript, along with supporting features such as type inference, interface, etc. Dart is a programming language that forms the basis of Flutter. Flutter is an SDK (Software Development Kit) developed by Google to help with mobile application development. The biggest advantage of Flutter is that it allows you to develop a single application instead of developing separate applications for both operating systems (Android and IOS).
+It is a programming language developed by Google in 2011 and has become standardized by ECMA for the development of mobile applications, web applications, servers, and IoT devices.[26] It is largely similar to C as a syntax, it can be compiled using machine code or JavaScript, along with supporting features such as type inference, interface, etc. Dart is a programming language that forms the basis of Flutter. Flutter is an SDK (Software Development Kit) developed by Google to help with mobile application development. The biggest advantage of Flutter is that it allows you to develop a single application instead of developing separate applications for both operating systems (Android and iOS).
 
 ## 4.4 Objective-C
 Objective-C is an object-oriented programming language written based on C that began development in 1983 and was continued to be developed by Apple in 2007. It was developed by Brad Cox and Tom Love under the Stepstone company. Its syntax is almost identical to the C programming language, but it does not support custom libraries. Objective-C was the preferred programming language utilized, supported, and mandated by Apple for the development of macOS and iOS applications until the release of Swift in 2014.[27]
