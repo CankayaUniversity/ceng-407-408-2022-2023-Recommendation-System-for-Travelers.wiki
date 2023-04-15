@@ -356,9 +356,9 @@ Functions:
 
 -	init(): Initialization function.
 
-#### 2.2.2.5 Location Search Service
+#### 2.2.2.5 Local Search Service
 
-![ios-location-search-service](https://user-images.githubusercontent.com/81471364/231915976-b6ee7124-76e3-4f96-a71a-a6c42b9e9689.png)
+![ios-local-search-service](https://user-images.githubusercontent.com/81471364/231915976-b6ee7124-76e3-4f96-a71a-a6c42b9e9689.png)
 
 Fields:
 
