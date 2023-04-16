@@ -71,7 +71,7 @@ Briefly:
 
 #### 2.2.1.1 User
 
-![android-user](https://user-images.githubusercontent.com/81471364/229320064-17ae120b-ffbd-4c91-bf3f-f63567ca02bb.png)
+![android-user](https://user-images.githubusercontent.com/81471364/232263598-8b7c0493-1b40-4dd1-bb1c-a917ed01e7f7.png)
 
 Fields:
 
@@ -89,7 +89,7 @@ Functions:
 
 #### 2.2.1.2 User Provider
 
-![android-user-provider](https://user-images.githubusercontent.com/81471364/229320082-2a48ce12-2440-43e2-b534-2758a2c36f52.png)
+![android-user-provider](https://user-images.githubusercontent.com/81471364/232263606-a3992e9c-ca81-4f1a-a799-4606d078d1cd.png)
 
 Fields:
 
@@ -103,7 +103,7 @@ Functions:
 
 #### 2.2.1.3 Post
 
-![android-post](https://user-images.githubusercontent.com/81471364/229320093-edd1b616-02b2-4831-97a7-4beca372f04d.png)
+![android-post](https://user-images.githubusercontent.com/81471364/232263613-6a648dae-2697-4cd6-83b9-fcba21b41da7.png)
 
 Fields:
 
@@ -123,7 +123,7 @@ Functions:
 
 #### 2.2.1.4 Widget Tree
 
-![android-widget-tree](https://user-images.githubusercontent.com/81471364/229320118-d4bd2482-0cb6-42b6-9d59-e7c4c9e246c5.png)
+![android-widget-tree](https://user-images.githubusercontent.com/81471364/232263623-c329ecc5-dcba-418f-8507-307a15eccc50.png)
 
 Functions:
 
@@ -131,15 +131,15 @@ Functions:
 
 #### 2.2.1.5 Splash Page
 
-![android-splash-page](https://user-images.githubusercontent.com/81471364/229320147-a22ea256-c03d-48c8-8443-c8686cf266d0.png)
+![android-splash-page](https://user-images.githubusercontent.com/81471364/232263633-5890df21-c6d1-4335-a694-a6ea0caf819e.png)
 
 #### 2.2.1.6 Introduction Page
 
-![android-introduction-page](https://user-images.githubusercontent.com/81471364/229320152-2263e293-1e87-4699-95b1-6db7faaafabe.png)
+![android-introduction-page](https://user-images.githubusercontent.com/81471364/232263640-d5a66c0e-8614-491a-a4e0-cd06c8f8f6c7.png)
 
 #### 2.2.1.7 Auth Methods
 
-![android-auth-methods](https://user-images.githubusercontent.com/81471364/229320156-7c206c36-d9a4-4369-9113-8082f0b8dcf0.png)
+![android-auth-methods](https://user-images.githubusercontent.com/81471364/232263648-29776929-965a-4e23-a0b5-bfb9d03a60f5.png)
 
 Fields:
 
@@ -154,7 +154,7 @@ Functions:
 
 #### 2.2.1.8 Auth Page
 
-![android-auth-page](https://user-images.githubusercontent.com/81471364/229320166-2aa171ad-3c27-4477-83ca-e310444313f7.png)
+![android-auth-page](https://user-images.githubusercontent.com/81471364/232263654-37c415a6-c357-45bc-8ac4-2b0c03b9b9fd.png)
 
 Fields:
 
@@ -169,7 +169,7 @@ Functions:
 
 #### 2.2.1.9 FireStore Methods
 
-![android-firestore-methods](https://user-images.githubusercontent.com/81471364/229320208-bf63b838-1973-49ac-b954-d9beae961b9a.png)
+![android-firestore-methods](https://user-images.githubusercontent.com/81471364/232263656-4408d568-4f92-47a4-a8e0-be7a6be0e5d2.png)
 
 Fields:
 
@@ -185,7 +185,7 @@ Functions:
 
 #### 2.2.1.10 Storage Methods
 
-![android-storage-methods](https://user-images.githubusercontent.com/81471364/229320216-05c774ea-a43b-4845-bc16-e2ab78d760c0.png)
+![android-storage-methods](https://user-images.githubusercontent.com/81471364/232263660-4d9962c4-7660-45bb-acbf-fe8ca6ca7767.png)
 
 Fields:
 
@@ -198,7 +198,7 @@ Functions:
 
 #### 2.2.1.11 Routes
 
-![android-routes](https://user-images.githubusercontent.com/81471364/229320227-414dfe0d-c893-42da-adbc-820aae9b6c72.png)
+![android-routes](https://user-images.githubusercontent.com/81471364/232263664-022b7caf-daeb-4355-8ca3-de61927cf2d8.png)
 
 Fields:
 
@@ -211,7 +211,7 @@ Functions:
 
 #### 2.2.1.12 Main Home Page
 
-![android-main-home-page](https://user-images.githubusercontent.com/81471364/229320293-fe2c3a3a-29a9-4365-a4d7-5e644c5ba4cf.png)
+![android-main-home-page](https://user-images.githubusercontent.com/81471364/232263667-a497d890-19b3-4ac3-aac6-c1cc16f059c5.png)
 
 Functions:
 
@@ -224,7 +224,7 @@ Functions:
 #### 2.2.1.15 Recent Places
 #### 2.2.1.16 Maps
 
-![android-maps](https://user-images.githubusercontent.com/81471364/229320453-c243b61e-9186-4c80-bd40-558749b32b06.png)
+![android-maps](https://user-images.githubusercontent.com/81471364/232263672-9b8946c6-8e99-4af6-94b3-07d15b005e5f.png)
 
 Fields:
 
@@ -254,7 +254,7 @@ Functions:
 
 #### 2.2.1.17 Map Service
 
-![android-map-service](https://user-images.githubusercontent.com/81471364/229320569-919aed23-ec34-4006-87b7-42d055938c90.png)
+![android-map-service](https://user-images.githubusercontent.com/81471364/232263675-7a8f36c7-4e6c-40e9-8819-22b2d6412daf.png)
 
 Fields:
 
@@ -271,7 +271,7 @@ Functions:
 
 #### 2.2.1.18 Auto-Complete Result
 
-![android-auto-complete-result](https://user-images.githubusercontent.com/81471364/229320642-87c0c6cd-4c95-4f21-891f-261190ad8b32.png)
+![android-auto-complete-result](https://user-images.githubusercontent.com/81471364/232263680-d8591d56-2335-48ae-a841-87601aea70cf.png)
 
 Fields:
 
@@ -286,7 +286,7 @@ Functions:
 
 #### 2.2.1.19 Place Result
 
-![android-place-result](https://user-images.githubusercontent.com/81471364/229320765-b586e05d-12b5-404e-a623-7f793b2c6511.png)
+![android-place-result](https://user-images.githubusercontent.com/81471364/232263685-5556c905-0156-4578-819a-4c161db9eb82.png)
 
 Functions:
 
@@ -297,7 +297,7 @@ Functions:
 #### 2.2.1.22 Post Page
 #### 2.2.1.23 Profile Page
 
-![android-profile-page](https://user-images.githubusercontent.com/81471364/229320927-d8ab017d-c3cb-4d0f-a934-1d8cb82fb18c.png)
+![android-profile-page](https://user-images.githubusercontent.com/81471364/232263691-be0e95e7-d820-429f-b841-562baf5f26d3.png)
 
 Fields:
 
@@ -880,11 +880,11 @@ Functions:
 
 #### 2.2.3.1 Google Maps Dataset
 
-![ml_google_maps_dataset](https://user-images.githubusercontent.com/81471364/229533839-b5661df6-8b9a-4877-bbfd-27aa4c8ba4da.png)
+![ml_google_maps_dataset](https://user-images.githubusercontent.com/81471364/232263737-ebb4a37b-0a9d-4b4e-88a4-21188c962fc0.png)
 
 #### 2.2.3.2 User Class
 
-![ml_user_class](https://user-images.githubusercontent.com/81471364/229533706-5002f34a-41f6-41ed-97f7-a7dda9f48ed4.png)
+![ml_user_class](https://user-images.githubusercontent.com/81471364/232263744-9f703699-6a58-4ee5-b2ec-2c9ca6813836.png)
 
 Fields:
 
@@ -903,7 +903,7 @@ Functions:
 
 #### 2.2.3.3 Evaluation Class
 
-![ml_evaluation_class](https://user-images.githubusercontent.com/81471364/229533497-aebb669e-99ed-4d21-948f-ecae905327c2.png)
+![ml_evaluation_class](https://user-images.githubusercontent.com/81471364/232263748-9439e549-d883-4f33-8bd9-754a1b160fa9.png)
 
 Fields:
 
@@ -921,7 +921,7 @@ Functions:
 
 #### 2.2.3.4 Cluster Class
 
-![ml_cluster_class](https://user-images.githubusercontent.com/81471364/229531915-058df3fd-4a40-4aba-9be9-87e0e2e409ad.png)
+![ml_cluster_class]!(https://user-images.githubusercontent.com/81471364/232263753-8310d6fd-172c-4530-839d-af005af12ca9.png)
 
 Fields:
 
@@ -940,7 +940,7 @@ Functions:
 
 #### 2.2.3.5 Places Class
 
-![ml_places_class](https://user-images.githubusercontent.com/81471364/229533364-e9bafe6f-24a2-4321-8f9c-96a91fa97643.png)
+![ml_places_class](https://user-images.githubusercontent.com/81471364/232263756-20cb3dcd-3c3b-4621-bb5d-1c987fb81513.png)
 
 Fields:
 
@@ -960,7 +960,7 @@ Functions:
 
 #### 2.2.3.6 Prediction Class
 
-![ml_prediction_class](https://user-images.githubusercontent.com/81471364/229533060-11a9ca83-60b0-4518-9b7d-ea4af95d7fb8.png)
+![ml_prediction_class](https://user-images.githubusercontent.com/81471364/232263762-0f341c44-d59c-457c-a0e3-8503100016d8.png)
 
 Fields:
 
