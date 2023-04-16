@@ -154,7 +154,7 @@ Firebase developed by Google provides login authorization and data storage in a 
 ### 5.2.2 MongoDB
 MongoDB is developed in 2009 as, NoSQL, an open-source database. It is among the most popular NoSQL databases. All data and records are stored as documents in JSON format. The table structure is called a collection, the row structure is called a document, and the column structure is called a field. It is based on a document, key/value, graph, and column. In general, it is used in applications where performance is important. It can create multiple copies of the original data and thus prevents data loss. As well as allowing the processing of big data, it can also perform collection operations and provides driver support for most of the current programming languages.
 
-### 5.3 Differences Between SQL and NoSQL
+## 5.3 Differences Between SQL and NoSQL
 While SQL database is used in the relational and structured query language, NoSQL database is not relational and has dynamic schemas for structured data. SQL databases are used vertically, as tables, and in multi-row operations, while NoSQL databases are used horizontally to perform operations with documents, keys/values, graphs, or large columns and documents.[29] The advantages of NoSQL are that it processes data at high speed, can store various types of data, and easily updates schemas and fields. The disadvantages are that standardization is not possible, and database backup and consistency are low. The advantages of SQL are that it is easier to use than NoSQL, it is secure, scalable, and at the same time, they are versatile.
 
 # 6. Related Work Overview
