@@ -6,18 +6,19 @@ Prof. Dr. Ahmet Coşar
 
 # Team Members:
 
-Pelin Su Gök - 202011405 - Project Coordinator
+Pelin Su Gök - 202011405 - Project Coordinator - Android
 
-Taha Koyutürk - 201811044 - Project Manager 
+Taha Koyutürk - 201811044 - Project Manager - Android
 
-Abdullah Ömür Şenocak - 201811403
+Abdullah Ömür Şenocak - 201811403 - iOS
 
 Hüseyin Dikbasan - 201611014
 
-Ceren Eroğlu - 201811029
+Ceren Eroğlu - 201811029 - Machine Learning
+
 # Contents:
 
-[407-Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Project-Work-Plan)
+[407 - Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Project-Work-Plan)
 
 [Literature Review - Updated](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Literature-Review)
 
@@ -27,10 +28,12 @@ Ceren Eroğlu - 201811029
 
 [Software Design Documentation - SDD - Updated](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Design-Documentation---SDD)
 
-[407-Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/98500858037cf8f2f1d7e698b5c4b84b11c6c4bc/2022-05-RecommendationSystemforTravelers.pdf)
+[408 - Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Test-Plan-Document)
 
-[407-Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/298d9c79e2970fb8d1b1db21aaa1760a03f99522/407-Rec4trav.pdf)
+[407 - Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/98500858037cf8f2f1d7e698b5c4b84b11c6c4bc/2022-05-RecommendationSystemforTravelers.pdf)
 
-[408-Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Project-Work-Plan)
+[407 - Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/298d9c79e2970fb8d1b1db21aaa1760a03f99522/407-Rec4trav.pdf)
 
-[Data Set-Google Review Ratings](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Data-Set-Google-Review-Ratings)
+[408 - Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Project-Work-Plan)
+
+[Data Set - Google Review Ratings](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Data-Set-Google-Review-Ratings)
