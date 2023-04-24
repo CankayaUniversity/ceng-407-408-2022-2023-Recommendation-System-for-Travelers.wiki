@@ -1011,27 +1011,77 @@ Functions:
 ## 3.1. Android
 
 ### 3.1.1 Open Page
+
+![Open Page](https://user-images.githubusercontent.com/81471364/234117449-1baf84cb-655a-406e-a1c0-30e344460880.jpg)
+
 ### 3.1.2 Login Page
+
+![Login](https://user-images.githubusercontent.com/81471364/234117770-b9b383c0-7cb6-418d-9365-8adcc404cb04.jpg)
+
 ### 3.1.3 Sign Up Page
+
+![Sign Up](https://user-images.githubusercontent.com/81471364/234117806-5295ea0f-f589-4f16-9016-78b406e5bd48.jpg)
+
 ### 3.1.4 Main Page
+
+![Main ](https://user-images.githubusercontent.com/81471364/234117822-73e3d797-3b0e-4171-85c8-eb965326bd8e.jpg)
+
 ### 3.1.5 New Post Page
+
+![Post](https://user-images.githubusercontent.com/81471364/234117926-7e5f2a46-eefb-4f11-b686-3b49940635da.jpg)
+
 ### 3.1.6 Map Page
+
+![Map2](https://user-images.githubusercontent.com/81471364/234117946-196dd5cb-42d4-4b77-bcbe-56f861b6bf6f.jpg)
+
+![Map](https://user-images.githubusercontent.com/81471364/234117967-0bbe3111-87fa-45d4-ba79-5550db684855.jpg)
+
 ### 3.1.7 Profile Page 
-### 3.1.7 Search Page
-### 3.1.8 Another Users Profile Page
+
+![Profile](https://user-images.githubusercontent.com/81471364/234117994-ba246525-968e-4d93-840a-f838d5f52626.jpg)
 
 ## 3.2 Apple
 
 ### 3.2.1 Login Page
+
+![Sign In](https://user-images.githubusercontent.com/81471364/234118689-b0310d3b-e0ec-4d7e-a30e-af014ac50214.jpg)
+
 ### 3.2.2 Sign Up Page
+
+![Sign Up](https://user-images.githubusercontent.com/81471364/234118703-86b20d45-ce6a-4351-95e3-4153ee2264ed.jpg)
+
 ### 3.2.3 Feed
+
+![Feed](https://user-images.githubusercontent.com/81471364/234118718-aa3b205d-9aef-4987-83a9-a3a5d9eb24a5.jpg)
+
 ### 3.2.4 Explore Page
+
+![Explore](https://user-images.githubusercontent.com/81471364/234118735-a80ae0a6-7f0d-4868-ac72-c45576439156.jpg)
+
 ### 3.2.5 New Post Page
+
+![New Post](https://user-images.githubusercontent.com/81471364/234118775-c164f3f5-7e05-43dc-965d-acbb365e96b6.jpg)
+
 ### 3.2.6 Map Page
+
+![Places](https://user-images.githubusercontent.com/81471364/234118823-3e3784f5-6eb4-4b2d-ad4e-7cafce30a909.jpg)
+
 ### 3.2.7 Profile Page
+
+![Profile](https://user-images.githubusercontent.com/81471364/234118845-a172e824-90db-4b7f-b684-9ce37124c218.jpg)
+
 ### 3.2.8 Search Page
+
+![Search](https://user-images.githubusercontent.com/81471364/234118860-2373e21d-7ac3-46cf-b7b6-85cc4b6d0964.jpg)
+
 ### 3.2.9 Another Users Profile Page
+
+![Another Profile](https://user-images.githubusercontent.com/81471364/234118876-5476858a-daf9-4e2c-ad2f-c164d340f469.jpg)
+
 ### 3.2.10 Comments Page
+
+![Comment](https://user-images.githubusercontent.com/81471364/234118890-f976a621-b2cb-4356-b4e1-b54dab8089e1.jpg)
+
 # 4 CONSTRAINTS
 
 ## 4.1 Time
