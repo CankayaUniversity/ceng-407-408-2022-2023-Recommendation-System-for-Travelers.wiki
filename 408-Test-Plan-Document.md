@@ -103,7 +103,7 @@ In this document, “H” refers to Highest priority and “M” refers to Mediu
 
 ![7 7](https://user-images.githubusercontent.com/81471364/234076240-fc4eb5f7-2cd2-48d0-a64a-dfae1925dd5a.png)
 
-### 7.8 SUUS4
+### 7.8 SUUS04
 
 ![7 8](https://user-images.githubusercontent.com/81471364/234076357-20b4ec45-0aa9-4ffa-bdfa-f3a5aae672fa.png)
 
