@@ -1010,44 +1010,28 @@ Functions:
 
 ## 3.1. Android
 
-### 3.1 Open Page 
-
-![enterpage](https://user-images.githubusercontent.com/59308946/210110907-9735b42e-432c-4052-b2b7-a33700b2af6b.jpg)
-
-### 3.2 Register Page
-
-![register](https://user-images.githubusercontent.com/59308946/210111029-5f67881c-f716-428a-82a7-f0685c15c6d6.jpg)
-
-### 3.3 Login Page
-
-![login](https://user-images.githubusercontent.com/59308946/210111039-32cbfe5c-d893-4730-85be-1ae7bd502de2.jpg)
-
-### 3.4 Main Page Top
-
-![MainPageTop](https://user-images.githubusercontent.com/59308946/210111050-fd4b546b-f36f-4148-bf8b-4e8ee402cb19.jpg)
-
-### 3.5 Main Page Down
-
-![MainPageDown](https://user-images.githubusercontent.com/59308946/210111065-e2a802a5-126a-4000-aeb8-4d6f8bcea193.jpg)
-
-### 3.6 Message
-
-![Messages](https://user-images.githubusercontent.com/59308946/210111079-8aec5a3d-fac1-423c-9772-c99ca737e808.jpg)
-
-### 3.7 Profile
-
-![Profile](https://user-images.githubusercontent.com/59308946/210111081-da306c1f-0cc9-4515-9dfa-e83516dd5c6d.jpg)
-
-### 3.8 Settings
-
-![Settings](https://user-images.githubusercontent.com/59308946/210111090-937e7685-3140-47b0-ab85-753157fe1571.jpg)
+### 3.1.1 Open Page
+### 3.1.2 Login Page
+### 3.1.3 Sign Up Page
+### 3.1.4 Main Page
+### 3.1.5 New Post Page
+### 3.1.6 Map Page
+### 3.1.7 Profile Page 
+### 3.1.7 Search Page
+### 3.1.8 Another Users Profile Page
 
 ## 3.2 Apple
 
-###
-###
-###
-###
+### 3.2.1 Login Page
+### 3.2.2 Sign Up Page
+### 3.2.3 Feed
+### 3.2.4 Explore Page
+### 3.2.5 New Post Page
+### 3.2.6 Map Page
+### 3.2.7 Profile Page
+### 3.2.8 Search Page
+### 3.2.9 Another Users Profile Page
+### 3.2.10 Comments Page
 # 4 CONSTRAINTS
 
 ## 4.1 Time
