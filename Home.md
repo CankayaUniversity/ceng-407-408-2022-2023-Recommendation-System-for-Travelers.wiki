@@ -18,11 +18,7 @@ Ceren Eroğlu - 201811029 - Machine Learning
 
 # Contents:
 
-[407 - Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Project-Work-Plan)
-
 [Literature Review - Updated](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Literature-Review)
-
-[Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
 
 [Software Requirement Specification - SRS - Updated](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Software-Requirement-Specification-SRS)
 
@@ -30,10 +26,14 @@ Ceren Eroğlu - 201811029 - Machine Learning
 
 [408 - Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Test-Plan-Document)
 
+[408 - Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Project-Work-Plan)
+
+[407 - Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Project-Work-Plan)
+
+[Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
+
 [407 - Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/98500858037cf8f2f1d7e698b5c4b84b11c6c4bc/2022-05-RecommendationSystemforTravelers.pdf)
 
 [407 - Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/298d9c79e2970fb8d1b1db21aaa1760a03f99522/407-Rec4trav.pdf)
-
-[408 - Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Project-Work-Plan)
 
 [Data Set - Google Review Ratings](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Data-Set-Google-Review-Ratings)
