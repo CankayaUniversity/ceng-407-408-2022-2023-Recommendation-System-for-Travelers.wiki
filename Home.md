@@ -6,9 +6,9 @@ Prof. Dr. Ahmet Coşar
 
 # Team Members:
 
-Pelin Su Gök - 202011405 - Project Manager 
+Pelin Su Gök - 202011405 - Project Coordinator
 
-Taha Koyutürk - 201811044 - Project Manager Assistant
+Taha Koyutürk - 201811044 - Project Manager 
 
 Abdullah Ömür Şenocak - 201811403
 
