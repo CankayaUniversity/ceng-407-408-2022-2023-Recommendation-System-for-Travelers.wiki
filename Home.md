@@ -32,7 +32,7 @@ Ceren Eroğlu - 201811029 - Machine Learning
 
 [407 - Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/407-Project-Work-Plan)
 
-[Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
+[407 - Project Web Page](https://tahakoyuturk99.wixsite.com/rec4trav)
 
 [407 - Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/98500858037cf8f2f1d7e698b5c4b84b11c6c4bc/2022-05-RecommendationSystemforTravelers.pdf)
 
