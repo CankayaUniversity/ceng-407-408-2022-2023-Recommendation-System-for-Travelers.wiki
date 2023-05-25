@@ -876,7 +876,7 @@ Functions:
 
 ### 2.2.3 Machine Learning
 
-![ml_final_project_2023](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/10d6787e-8af3-4627-8b41-41a1dd7866ec)
+![ml_final_project_2023](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/52bc7c24-10a8-4977-abd0-33e133d2b2db)
 
 
 #### 2.2.3.1 Google Review Rating Dataset
@@ -982,8 +982,7 @@ Functions:
 
 #### 2.2.3.7 Recommendation Class
 
-
-![Recommendation_part_of_star_uml](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/1d326152-5778-4df2-a57a-1c2fdffa1363)
+![Recommendation_part_of_star_uml](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/1545f072-d841-45b7-902a-ccf416bd2188)
 
 
 Fields:
