@@ -629,6 +629,9 @@ The system shall be designed with a level of security appropriate for the sensit
 	[6] García, Cristian González, et al. "Swift vs. objective-c: A new programming language." IJIMAI 3.3 (2015): 74-81.
 	[7] Li, Yishan, and Sathiamoorthy Manoharan. "A performance comparison of SQL and NoSQL databases." 2013 IEEE Pacific Rim conference on communications, computers and signal processing (PACRIM). IEEE, 2013.
 	[8] Adenowo, Adetokunbo AA, and Basirat A. Adenowo. "Software engineering methodologies: a review of the waterfall model and object-oriented approach." International Journal of Scientific & Engineering Research 4.7 (2013): 427-434.
-
+        [9] Dataset_1 used in the machine learning (recommendation) part of the project: https://www.kaggle.com/datasets/gaurav146/tourist?select=User.csv
+	[10] Dataset_2 used in the machine learning (recommendation) part of the project: https://www.kaggle.com/datasets/gaurav146/tourist?select=data_collaborative.csv
+	[11] Dataset_3 used in the machine learning (recommendation) part of the project: https://www.kaggle.com/datasets/gaurav146/tourist?select=data_content.csv
+	
 
 
