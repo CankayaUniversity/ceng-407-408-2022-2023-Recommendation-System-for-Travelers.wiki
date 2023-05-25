@@ -923,7 +923,7 @@ Functions:
 
 #### 2.2.3.4 Cluster Class
 
-![ml_cluster_class]!(https://user-images.githubusercontent.com/81471364/232263753-8310d6fd-172c-4530-839d-af005af12ca9.png)
+![ml_cluster_class](https://user-images.githubusercontent.com/81471364/232263753-8310d6fd-172c-4530-839d-af005af12ca9.png)
 
 Fields:
 
