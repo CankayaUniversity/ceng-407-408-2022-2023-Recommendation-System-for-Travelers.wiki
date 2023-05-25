@@ -876,7 +876,7 @@ Functions:
 
 ### 2.2.3 Machine Learning
 
-![ml_final_project_2023](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/0348d6cd-3250-46b0-96e2-f93225b8f879)
+![ml_final_project_2023](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/10d6787e-8af3-4627-8b41-41a1dd7866ec)
 
 
 #### 2.2.3.1 Google Review Rating Dataset
@@ -982,7 +982,8 @@ Functions:
 
 #### 2.2.3.7 Recommendation Class
 
-![Recommendation_part_of_star_uml](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/99cf31c2-bf3c-4097-aa62-492e1d1c39ed)
+
+![Recommendation_part_of_star_uml](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/1d326152-5778-4df2-a57a-1c2fdffa1363)
 
 
 Fields:
@@ -995,6 +996,8 @@ Fields:
 -	recommend_places: Recommendation of users which rating and visiting places.
 -	user_id: Users have an id. 
 -	activeUser: The recommend the places for specific user.
+-	N: User number to recommend places.
+-	metric: Which one select methods or theorems.
 
 Functions: 
 
