@@ -876,11 +876,13 @@ Functions:
 
 ### 2.2.3 Machine Learning
 
-![ml_class_diagram](https://user-images.githubusercontent.com/81471364/229530961-c82337e4-391e-460d-94bb-8076259d1385.png)
+![ml_final_project_2023](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/0348d6cd-3250-46b0-96e2-f93225b8f879)
 
-#### 2.2.3.1 Google Maps Dataset
 
-![ml_google_maps_dataset](https://user-images.githubusercontent.com/81471364/232263737-ebb4a37b-0a9d-4b4e-88a4-21188c962fc0.png)
+#### 2.2.3.1 Google Review Rating Dataset
+
+![google_review_dataset_star_uml_model](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/24f05bc3-67c8-4316-b084-3471d35e1e5f)
+
 
 #### 2.2.3.2 User Class
 
@@ -976,6 +978,39 @@ Functions:
 -	editPrediction(): This function is used for editing prediction.
 -	searchPrediction(): This function is used for searching a prediction.
 -	deletePrediction(): This function is used for deleting a prediction.
+
+
+#### 2.2.3.7 Recommendation Class
+
+![Recommendation_part_of_star_uml](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/99cf31c2-bf3c-4097-aa62-492e1d1c39ed)
+
+
+Fields:
+
+-	users_places_rate: User’s rating of the place.
+-	places_avg_rate: Places average rate.
+-	top_list: Most liked places.
+-	top_list_rate: Most liked places rates.
+-	users_places_avg_rates: Average of ratings given by users.
+-	recommend_places: Recommendation of users which rating and visiting places.
+-	user_id: Users have an id. 
+-	activeUser: The recommend the places for specific user.
+
+Functions: 
+
+-	recommendation_cosine(): This function is recommend for user to cosine theorem.
+-	recommendation_correlation(): This function is recommend user of correlation 
+        theorem.
+-	recommendation_euclidean(): This function is recommend user for euclidean 
+        theorem.
+-	nearestNeighbourRating(): This function is used the nearest neighbor method, it 
+        calculates users' pre-evaluations for more optimized and realistically.
+-	topNRecommendations(): This function is used for the most highest 
+        recommendation part of users.
+-	similarity(): This function is used for similarity calculator.
+-	favoritePlace(): This function is used for places where users are most frequent 
+        and have the highest ratings.
+
 
 ## 2.3 Sequence Diagrams
 
