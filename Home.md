@@ -26,7 +26,7 @@ Ceren Eroğlu - 201811029 - Machine Learning
 
 [408 - Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Test-Plan-Document)
 
-[408 - Test Plan Results](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Test-Results)
+[408 - Test Results](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/Test-Results)
 
 [408 - Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/wiki/408-Project-Work-Plan)
 
