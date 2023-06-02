@@ -606,6 +606,45 @@ Flow Description:
 Alternative Flow Description:
 - If the user's account has already been suspended, the admin will be shown an error message indicating this.
 
+### 3.2.14 Recommendation System
+
+•       Recommending the most suitable places to users.
+
+Use Case Diagram:
+
+![user_case_ml](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/80061493/9997b5da-0804-4e8d-8edc-fcc23ea9c42c)
+
+Use Case Number: UC-14
+
+Actors: User, System
+
+Overview:
+
+In this case, Users provide ratings and comments for the places they have visited, the system utilizes this feedback to generate personalized recommendations from its extensive database. These recommendations are tailored to the users' preferences based on the ratings and comments provided by other users.
+
+Related Use Cases: UC-1, UC-4, UC-6, UC-7, UC-9
+
+Pre-Conditions:
+
+- Admin must be logged into the system.
+- Admin must have an internet connection.
+- The user must have gone places to give compliments and ratings.
+
+Post-Condition:
+
+- If the user clicks the rating with stars button, the user will be recommend places are designed.
+
+Flow Description:
+
+- User clicks the rating with stars button.
+- The system receives the high ratings and positive comments the user gives to certain places and classifications/categorizes the places according to these choices.
+- The system will suggest different places for users, but these places will be similar to places with high ratings and positive comments from users' previous visits.
+
+Alternative Flow Description:
+
+- If the user is already making comments and ratings for the places they go. The recommendation system will start working for that user and the most appropriate selections will be shown to the user.
+
+
 ## 3.3 Software System Attributes
 
 ### 3.3.1 Portability
