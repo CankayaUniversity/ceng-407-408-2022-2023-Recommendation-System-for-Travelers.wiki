@@ -5,10 +5,9 @@
 
 ## Summary of Test Results
 
-![Test Results_pages-to-jpg-0002 - Kopya](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/81471364/7bd9117d-370b-45d2-80ae-b22618cae455)
+![Test Results_pages-to-jpg-0002](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/81471364/142fcb70-b856-414e-a286-6ffdc36096bf)
 
 ## Exit Criteria
 
-![Test Results_pages-to-jpg-0002](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/81471364/142fcb70-b856-414e-a286-6ffdc36096bf)
-
+![Test Results_pages-to-jpg-0002 - Kopya](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/assets/81471364/7bd9117d-370b-45d2-80ae-b22618cae455)
 
