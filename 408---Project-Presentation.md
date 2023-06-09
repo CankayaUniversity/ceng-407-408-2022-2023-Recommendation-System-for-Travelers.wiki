@@ -1,1 +1,1 @@
-[PDF Link:](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/main/408-Rec4TravPresentation.pdf)
+[PDF Link](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Recommendation-System-for-Travelers/blob/main/408-Rec4TravPresentation.pdf)
